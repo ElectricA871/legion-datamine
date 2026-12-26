@@ -1,0 +1,103 @@
+<div class="back" @click=…}></div>
+      <div class="box" role="dialog" aria-modal="true" aria-labelledby="h" @keydown=…>
+        <h3 id="h">…</h3>
+        <div class="it"><span class="ic" data-drag=… data-id=…><lg-item-art item=… size="52"></lg-item-art></span><span><b>…</b><small>…: …</small></span></div>
+        <div class="num">……
+          <input type="number" inputmode="numeric" min=… max=… step="1" .value=… aria-label="Сколько" @input=…}>
+          ……</div>
+        <button class="all" type="button" @click=…}>… (…)</button>
+        ${this.free?s.$:(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+}
+        <div class="acts">
+          <button class="btn" type="button" ?disabled=… @click=…}>…</button>
+          ${this.removable?(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="back" @click=…}></div>
+      <div class="box" role="dialog" aria-modal="true" aria-labelledby="h" @keydown=…>
+        <h3 id="h">…</h3>
+        <div class="have"><span>…</span><lg-coins short .n=…></lg-coins></div>
+        <div class="f">………</div>
+        <button class="all" type="button" @click=…}>Всё</button>
+        <div class="tot"><span>Итого</span><lg-coins short .n=…></lg-coins></div>
+        <div class="acts">
+          <button class="btn" type="button" ?disabled=… @click=…}>…</button>
+          <button class="btn ghost" type="button" @click=…}>Отмена</button>
+        </div>
+      </div>
+
+<!-- ===== fragment ===== -->
+
+<div class="keeper"><div class=${
+
+<!-- ===== fragment ===== -->
+
+<div class="money">…<span class="lb">Монеты на складе <lg-coins short .n=…></lg-coins></span>
+      <div class="btns"><button class="key" type="button" ?disabled=… @click=…}>Положить</button>
+        <button class="key" type="button" ?disabled=… @click=…}>Забрать</button></div></div>
+
+<!-- ===== fragment ===== -->
+
+<aside class="side" aria-label="Кладовщик"><div class="stagebox">……</div>
+      <div class="desk">………</div></aside>
+
+<!-- ===== fragment ===== -->
+
+<section class="panel left rack" aria-label="Склад">…<div class="in">
+      <lg-hero-bag class="store" simple store twin scroll ?compact=… heading="Склад" src="store" cap=… .bag=… note="Нажми или перетащи в сумку"
+        @lg-item-pick=…}
+        @lg-bag-sort=…}></lg-hero-bag>
+      ${this._phone?s.$:(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="tools">
+        <button class="key grow" type="button" ?disabled=… aria-label=${o?"Склад больше не растёт":
+
+<!-- ===== fragment ===== -->
+
+<section class="shelf" aria-label="Руда на складе"><h4>Руда на складе<small>…</small></h4>
+        <div class="heaps">${e.ores.length?e.ores.map(e=>{let a=g.P(e.item);return(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+<section class="panel rack more" aria-label="Склад: стеллажи и руда"><div class="in">……</div></section>
+
+<!-- ===== fragment ===== -->
+
+<div class="mid">
+      <button class="mv" type="button" ?disabled=… @click=…}><span class="ar" aria-hidden="true">←</span>Положить всё</button>
+      <button class="mv ghost" type="button" ?disabled=… @click=…}>Взять всё<span class="ar" aria-hidden="true">→</span></button>
+    </div>
+
+<!-- ===== fragment ===== -->
+
+<section class="panel right chest" aria-label="Сумка">…<div class="in">
+      <lg-hero-bag class="bag" simple ore twin scroll ?compact=… .bag=… .locked=… note="Нажми или перетащи на склад"
+        @lg-item-pick=…}></lg-hero-bag>
+      ${this._phone?s.$:(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="veil" @click=…}>
+      <div class="ask grow-ask" role="alertdialog" aria-modal="true" aria-label="Новый стеллаж?"><h3>Новый стеллаж?</h3>
+        <p>Ещё … ячеек: было …, станет …</p>
+        <span class="price">Цена: <lg-coins short .n=…></lg-coins></span>
+        <p>Останется: <lg-coins short .n=…></lg-coins></p>
+        ${a?(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+:s.$}
+        <div class="yn"><button class="btn yes" type="button" ?disabled=… @click=…}>Да</button><button class="btn ghost" type="button" @click=…}>Нет</button></div></div></div>
+
+<!-- ===== fragment ===== -->
+
+<div class="room" data-room=… role="dialog" aria-modal="true" aria-label="Склад" tabindex="-1">
+      …
+      <div class="bar"><div class="sign">Склад<small>вещи, монеты, руда</small></div>
+        ${t?(0,s.q)

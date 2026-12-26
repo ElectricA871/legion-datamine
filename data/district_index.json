@@ -1,0 +1,2079 @@
+﻿{
+    "files":  {
+                  "edge":  "maps/95/5e/district-m1-edge-955e57b4f1b3ab07.json",
+                  "tower":  "maps/bd/9a/district-m1-tower-bd9aa03980237cda.json",
+                  "d02":  "maps/f5/e7/district-m1-d02-f5e79f9a6bbf18f9.json",
+                  "d03":  "maps/54/76/district-m1-d03-5476135efcf8f5d9.json",
+                  "d04":  "maps/01/07/district-m1-d04-01072f486873e09c.json",
+                  "d05":  "maps/ad/c0/district-m1-d05-adc0dd5665192ef4.json",
+                  "d06":  "maps/0a/11/district-m1-d06-0a11f4b7d2138fac.json",
+                  "d07":  "maps/36/68/district-m1-d07-3668cfb6c400494a.json",
+                  "tree":  "maps/10/1d/district-m1-tree-101d3ab4dcc77243.json",
+                  "d09":  "maps/3d/fe/district-m1-d09-3dfeefb12932820b.json",
+                  "d10":  "maps/ce/25/district-m1-d10-ce25939a5465a2fb.json",
+                  "d11":  "maps/9d/41/district-m1-d11-9d417e691d7733e9.json",
+                  "d12":  "maps/ba/85/district-m1-d12-ba85f7fd55182e3e.json",
+                  "d13":  "maps/59/e0/district-m1-d13-59e03866b859a0f9.json",
+                  "d14":  "maps/01/3b/district-m1-d14-013ba96bb25dbbf8.json",
+                  "d15":  "maps/dd/ab/district-m1-d15-ddab512e04dcfac0.json",
+                  "d16":  "maps/29/57/district-m1-d16-2957949617f8a7c3.json",
+                  "d17":  "maps/5a/7b/district-m1-d17-5a7b273209f52c82.json",
+                  "d18":  "maps/d9/60/district-m1-d18-d960501f46ee9b28.json",
+                  "d19":  "maps/36/a2/district-m1-d19-36a217e7bec027c0.json",
+                  "d20":  "maps/08/19/district-m1-d20-0819dc44f6f9c438.json",
+                  "d21":  "maps/8c/ae/district-m1-d21-8cae34e1b7851952.json",
+                  "d22":  "maps/73/24/district-m1-d22-7324ff641697f3e5.json",
+                  "d23":  "maps/6e/8c/district-m1-d23-6e8cb93f065cc4c6.json",
+                  "d24":  "maps/4a/72/district-m1-d24-4a72b067bfc5766b.json",
+                  "d25":  "maps/41/b6/district-m1-d25-41b6a22365f242df.json",
+                  "d26":  "maps/13/bb/district-m1-d26-13bb555f6af87f48.json",
+                  "d27":  "maps/69/ca/district-m1-d27-69caea5b686913f7.json",
+                  "d28":  "maps/8f/2b/district-m1-d28-8f2b47174e7a1a81.json",
+                  "d29":  "maps/06/95/district-m1-d29-0695e720bb668ac5.json",
+                  "d30":  "maps/8d/21/district-m1-d30-8d21fa3d46962b70.json",
+                  "d31":  "maps/60/62/district-m1-d31-6062d58ff9018fb9.json",
+                  "d32":  "maps/de/02/district-m1-d32-de02141b1662c04c.json",
+                  "d33":  "maps/53/a7/district-m1-d33-53a79010f2c546f9.json",
+                  "d34":  "maps/4c/42/district-m1-d34-4c42ec056881aae4.json",
+                  "d35":  "maps/4b/f0/district-m1-d35-4bf022b13b21c325.json",
+                  "d36":  "maps/05/4c/district-m1-d36-054ceda143e52ef7.json",
+                  "d37":  "maps/38/f6/district-m1-d37-38f6d0f6855f926d.json",
+                  "d38":  "maps/7e/da/district-m1-d38-7eda32f3e2a77885.json",
+                  "d39":  "maps/7d/c6/district-m1-d39-7dc6cf909e783152.json",
+                  "d40":  "maps/48/e9/district-m1-d40-48e9552e8d6f928f.json",
+                  "d41":  "maps/6a/f5/district-m1-d41-6af5683476fe598d.json",
+                  "d42":  "maps/cb/5a/district-m1-d42-cb5a29ed4d29baa5.json",
+                  "d43":  "maps/8a/06/district-m1-d43-8a0623ad4dcf0a38.json",
+                  "d44":  "maps/a7/e0/district-m1-d44-a7e06edf71d6e2c2.json",
+                  "d45":  "maps/3b/54/district-m1-d45-3b545261493addcc.json",
+                  "d46":  "maps/0e/ff/district-m1-d46-0effb1ffd58f10af.json",
+                  "d47":  "maps/ae/66/district-m1-d47-ae667e53fd3f5442.json",
+                  "d48":  "maps/fb/d4/district-m1-d48-fbd43143b24febf2.json",
+                  "d49":  "maps/bf/86/district-m1-d49-bf86506233cf5704.json",
+                  "d50":  "maps/fd/f1/district-m1-d50-fdf12f1527ca459c.json",
+                  "d51":  "maps/af/b7/district-m1-d51-afb7605e34727db1.json",
+                  "d52":  "maps/36/ea/district-m1-d52-36ead156dd92eb54.json",
+                  "d53":  "maps/e2/29/district-m1-d53-e229122f5ce0dbe4.json",
+                  "d54":  "maps/0e/b1/district-m1-d54-0eb11e4166f077b7.json",
+                  "d55":  "maps/5a/a6/district-m1-d55-5aa67c654e81f96b.json",
+                  "d56":  "maps/e8/8d/district-m1-d56-e88d484f4e411980.json",
+                  "d57":  "maps/7f/54/district-m1-d57-7f5423d268491abd.json",
+                  "d58":  "maps/54/a6/district-m1-d58-54a68e6f51866391.json",
+                  "d59":  "maps/5a/36/district-m1-d59-5a36dbdd511fed12.json",
+                  "d60":  "maps/eb/f6/district-m1-d60-ebf6b2cb34bf0015.json",
+                  "d61":  "maps/d0/0b/district-m1-d61-d00b053de2fd6df3.json",
+                  "d62":  "maps/97/1b/district-m1-d62-971bb09a80b95aac.json",
+                  "d63":  "maps/d5/ab/district-m1-d63-d5abfae70f66cab5.json",
+                  "d64":  "maps/83/b1/district-m1-d64-83b107dd06514aac.json",
+                  "d65":  "maps/71/63/district-m1-d65-7163f7a73d5f9eff.json",
+                  "d66":  "maps/0e/c8/district-m1-d66-0ec8a1d2dc90c552.json",
+                  "d67":  "maps/58/3d/district-m1-d67-583ddf331e42edc0.json",
+                  "d68":  "maps/fa/50/district-m1-d68-fa50ea9fb33109a6.json",
+                  "d69":  "maps/e4/61/district-m1-d69-e4616dc51bb98d7d.json",
+                  "d70":  "maps/4c/08/district-m1-d70-4c08d9377cb74b0d.json",
+                  "d71":  "maps/95/97/district-m1-d71-959791c657012cef.json",
+                  "d72":  "maps/a3/5f/district-m1-d72-a35f2cdb7e572d83.json",
+                  "d73":  "maps/88/63/district-m1-d73-8863979ea41fd186.json",
+                  "d74":  "maps/34/9e/district-m1-d74-349e8292c4f66e73.json",
+                  "volcano":  "maps/52/3e/district-m1-volcano-523ea30ef74a6c4e.json",
+                  "d76":  "maps/42/92/district-m1-d76-429233e60cdea34d.json",
+                  "d77":  "maps/7a/e8/district-m1-d77-7ae84aa390ab2772.json",
+                  "d78":  "maps/1e/03/district-m1-d78-1e03303cc37bd60b.json",
+                  "d79":  "maps/da/8a/district-m1-d79-da8a22bb426a94b2.json",
+                  "d80":  "maps/92/e9/district-m1-d80-92e9243f2332b5df.json",
+                  "d81":  "maps/70/6f/district-m1-d81-706f5edfa1b233c0.json",
+                  "d82":  "maps/04/a7/district-m1-d82-04a782607e9a1cc3.json",
+                  "d83":  "maps/e2/15/district-m1-d83-e2157472bebfa104.json",
+                  "d84":  "maps/ac/0e/district-m1-d84-ac0e24ffb60854f4.json",
+                  "d85":  "maps/1c/7b/district-m1-d85-1c7b437afb5efb7b.json",
+                  "d86":  "maps/fc/2a/district-m1-d86-fc2a61c4018edd32.json",
+                  "d87":  "maps/e3/f5/district-m1-d87-e3f596572fc28fa2.json",
+                  "d88":  "maps/c5/48/district-m1-d88-c5489e6a5ef8db69.json",
+                  "abyss":  "maps/e3/57/district-m1-abyss-e357ce477fc3afcb.json",
+                  "d90":  "maps/fd/b3/district-m1-d90-fdb365e5b21854e4.json",
+                  "d91":  "maps/bd/08/district-m1-d91-bd0802fdeb1fb4ee.json",
+                  "d92":  "maps/01/18/district-m1-d92-0118c71cfb5fb795.json",
+                  "d93":  "maps/5b/a2/district-m1-d93-5ba2088f659bd617.json",
+                  "d94":  "maps/29/57/district-m1-d94-29577416eb3d53ee.json",
+                  "d95":  "maps/42/cd/district-m1-d95-42cd3cf51c15c07a.json",
+                  "d96":  "maps/cb/fd/district-m1-d96-cbfd3c137340ed36.json",
+                  "d97":  "maps/68/a1/district-m1-d97-68a1f81986cb4786.json",
+                  "d98":  "maps/64/85/district-m1-d98-64853712e5ef9372.json",
+                  "d99":  "maps/9e/59/district-m1-d99-9e5952831f198bed.json",
+                  "throne":  "maps/f2/0b/district-m1-throne-f20bcdeeaf6561b7.json",
+                  "burnt":  "maps/c1/16/district-m1-burnt-c11653d25b8fa5c4.json",
+                  "d102":  "maps/33/b7/district-m1-d102-33b797b4f80820f8.json",
+                  "d103":  "maps/08/03/district-m1-d103-0803c3fa3ea0d639.json",
+                  "d104":  "maps/14/47/district-m1-d104-1447599c27a81e34.json",
+                  "d105":  "maps/67/67/district-m1-d105-676711d1bf2b6d9e.json",
+                  "d106":  "maps/fb/36/district-m1-d106-fb36ef8298245129.json",
+                  "d107":  "maps/74/0c/district-m1-d107-740ce28acf5a275b.json",
+                  "d108":  "maps/32/fd/district-m1-d108-32fd160308dbad66.json",
+                  "d109":  "maps/3d/4b/district-m1-d109-3d4bf5512405ab68.json",
+                  "pyramids":  "maps/83/f7/district-m1-pyramids-83f731bb476cd646.json",
+                  "bones":  "maps/03/87/district-m1-bones-03875255dbef0587.json",
+                  "d112":  "maps/5a/17/district-m1-d112-5a1722b0fbfd9b9b.json",
+                  "d113":  "maps/c3/0e/district-m1-d113-c30e17207830f5b1.json",
+                  "d114":  "maps/7c/51/district-m1-d114-7c51440aac50f507.json",
+                  "d115":  "maps/49/6b/district-m1-d115-496bd577284fe581.json",
+                  "d116":  "maps/da/b4/district-m1-d116-dab4a401a7bdc0d5.json",
+                  "d117":  "maps/4a/9f/district-m1-d117-4a9f58b491a6ae9b.json",
+                  "d118":  "maps/a5/d3/district-m1-d118-a5d3bf3e94dd01af.json",
+                  "d119":  "maps/b2/ec/district-m1-d119-b2ecded788158127.json",
+                  "d120":  "maps/a4/45/district-m1-d120-a445517675b90b3b.json",
+                  "d121":  "maps/50/de/district-m1-d121-50de8933327c8e52.json",
+                  "d122":  "maps/0f/56/district-m1-d122-0f567c15772fc9ce.json",
+                  "d123":  "maps/90/88/district-m1-d123-908829f5d237042a.json",
+                  "d124":  "maps/bc/d3/district-m1-d124-bcd3bfabf67e451e.json",
+                  "d125":  "maps/89/0e/district-m1-d125-890e2ed8a5ecc7cf.json",
+                  "d126":  "maps/7d/40/district-m1-d126-7d4007ee759513a9.json",
+                  "d127":  "maps/96/40/district-m1-d127-96408826d8788e69.json",
+                  "d128":  "maps/54/f8/district-m1-d128-54f8d208a1e179c8.json",
+                  "d129":  "maps/d2/96/district-m1-d129-d2969d2238d6a205.json",
+                  "d130":  "maps/e1/d7/district-m1-d130-e1d7d5cfd6e67ca8.json",
+                  "d131":  "maps/f5/5c/district-m1-d131-f55cce7f9080122c.json",
+                  "d132":  "maps/98/54/district-m1-d132-985455abd42eb8b2.json",
+                  "d133":  "maps/4a/c7/district-m1-d133-4ac711894a73789c.json",
+                  "d134":  "maps/29/5b/district-m1-d134-295b8444d78146c5.json",
+                  "d135":  "maps/7b/bb/district-m1-d135-7bbb7058b721dd0b.json",
+                  "d136":  "maps/d4/1a/district-m1-d136-d41a92988f184521.json",
+                  "d137":  "maps/8d/b2/district-m1-d137-8db25d39b92e8e72.json",
+                  "d138":  "maps/ca/f4/district-m1-d138-caf447b99cd931a3.json",
+                  "d139":  "maps/8b/e6/district-m1-d139-8be6b9b89c7e9c31.json",
+                  "d140":  "maps/54/9c/district-m1-d140-549c78a6589a7a16.json",
+                  "d141":  "maps/59/49/district-m1-d141-59491d6963ddc4a5.json",
+                  "d142":  "maps/5e/b6/district-m1-d142-5eb6d22e362953ae.json",
+                  "d143":  "maps/7f/15/district-m1-d143-7f152aeba1db5f2a.json",
+                  "d144":  "maps/bc/b8/district-m1-d144-bcb8a7bcbcfe282e.json",
+                  "d145":  "maps/52/20/district-m1-d145-5220c2b4f4857084.json",
+                  "d146":  "maps/0b/34/district-m1-d146-0b34dc0dc4f448ae.json",
+                  "d147":  "maps/05/1e/district-m1-d147-051eddfed3a30744.json",
+                  "d148":  "maps/8d/ed/district-m1-d148-8dede49641348153.json",
+                  "d149":  "maps/a1/90/district-m1-d149-a1903581bcc60ece.json",
+                  "gate_n":  "maps/da/c6/district-m1-gate_n-dac6c42554284652.json",
+                  "gate_e":  "maps/f2/46/district-m1-gate_e-f246f5267c321726.json",
+                  "gate_s":  "maps/03/c4/district-m1-gate_s-03c4afeed183758e.json",
+                  "gate_w":  "maps/3c/1f/district-m1-gate_w-3c1ff3c0021af81e.json",
+                  "frost":  "maps/15/04/district-m1-frost-15044bd3068eafbc.json",
+                  "spire":  "maps/86/87/district-m1-spire-8687397155b332f5.json",
+                  "citadel":  "maps/43/93/district-m1-citadel-4393c7d9f5f5537b.json",
+                  "skull":  "maps/99/50/district-m1-skull-9950497c1d690853.json",
+                  "bastion":  "maps/05/81/district-m1-bastion-0581b82aae576514.json"
+              },
+    "cross":  {
+                  "id":  "m1",
+                  "edge":  {
+                               "edge":  12,
+                               "gap":  1400
+                           },
+                  "roads":  [
+                                [
+                                    "bones",
+                                    "d145"
+                                ],
+                                [
+                                    "d42",
+                                    "d103"
+                                ],
+                                [
+                                    "d105",
+                                    "gate_s"
+                                ],
+                                [
+                                    "d34",
+                                    "gate_n"
+                                ],
+                                [
+                                    "d41",
+                                    "gate_w"
+                                ],
+                                [
+                                    "d77",
+                                    "gate_e"
+                                ],
+                                [
+                                    "d122",
+                                    "skull"
+                                ],
+                                [
+                                    "d16",
+                                    "frost"
+                                ],
+                                [
+                                    "d56",
+                                    "gate_w"
+                                ],
+                                [
+                                    "d113",
+                                    "d125"
+                                ],
+                                [
+                                    "d11",
+                                    "d19"
+                                ],
+                                [
+                                    "d09",
+                                    "d15"
+                                ],
+                                [
+                                    "d36",
+                                    "spire"
+                                ],
+                                [
+                                    "d81",
+                                    "spire"
+                                ],
+                                [
+                                    "d149",
+                                    "citadel"
+                                ],
+                                [
+                                    "d103",
+                                    "d107"
+                                ],
+                                [
+                                    "d93",
+                                    "gate_e"
+                                ],
+                                [
+                                    "d90",
+                                    "d103"
+                                ],
+                                [
+                                    "pyramids",
+                                    "d120"
+                                ],
+                                [
+                                    "d20",
+                                    "frost"
+                                ],
+                                [
+                                    "d77",
+                                    "d145"
+                                ],
+                                [
+                                    "d02",
+                                    "d70"
+                                ],
+                                [
+                                    "d133",
+                                    "gate_s"
+                                ],
+                                [
+                                    "d04",
+                                    "tree"
+                                ],
+                                [
+                                    "bones",
+                                    "d144"
+                                ],
+                                [
+                                    "d76",
+                                    "d88"
+                                ],
+                                [
+                                    "d42",
+                                    "gate_n"
+                                ],
+                                [
+                                    "d91",
+                                    "d98"
+                                ],
+                                [
+                                    "d43",
+                                    "d52"
+                                ],
+                                [
+                                    "d64",
+                                    "bastion"
+                                ],
+                                [
+                                    "d140",
+                                    "d149"
+                                ],
+                                [
+                                    "d67",
+                                    "d74"
+                                ],
+                                [
+                                    "d77",
+                                    "d80"
+                                ],
+                                [
+                                    "d113",
+                                    "d141"
+                                ],
+                                [
+                                    "d92",
+                                    "d95"
+                                ],
+                                [
+                                    "d54",
+                                    "d58"
+                                ],
+                                [
+                                    "d118",
+                                    "skull"
+                                ],
+                                [
+                                    "d63",
+                                    "d67"
+                                ],
+                                [
+                                    "bones",
+                                    "d123"
+                                ],
+                                [
+                                    "d67",
+                                    "d73"
+                                ],
+                                [
+                                    "d59",
+                                    "d64"
+                                ],
+                                [
+                                    "d141",
+                                    "d148"
+                                ],
+                                [
+                                    "d42",
+                                    "d46"
+                                ],
+                                [
+                                    "d29",
+                                    "gate_n"
+                                ],
+                                [
+                                    "d76",
+                                    "d85"
+                                ],
+                                [
+                                    "d40",
+                                    "d52"
+                                ],
+                                [
+                                    "d124",
+                                    "d125"
+                                ],
+                                [
+                                    "d62",
+                                    "d70"
+                                ],
+                                [
+                                    "d26",
+                                    "d38"
+                                ],
+                                [
+                                    "d54",
+                                    "d59"
+                                ],
+                                [
+                                    "d19",
+                                    "frost"
+                                ],
+                                [
+                                    "d55",
+                                    "bastion"
+                                ],
+                                [
+                                    "d104",
+                                    "d108"
+                                ],
+                                [
+                                    "throne",
+                                    "d107"
+                                ],
+                                [
+                                    "d143",
+                                    "citadel"
+                                ],
+                                [
+                                    "d03",
+                                    "d06"
+                                ],
+                                [
+                                    "d112",
+                                    "d118"
+                                ],
+                                [
+                                    "volcano",
+                                    "d86"
+                                ],
+                                [
+                                    "d49",
+                                    "d51"
+                                ],
+                                [
+                                    "d56",
+                                    "d57"
+                                ],
+                                [
+                                    "d43",
+                                    "d104"
+                                ],
+                                [
+                                    "d90",
+                                    "d94"
+                                ],
+                                [
+                                    "d44",
+                                    "d53"
+                                ],
+                                [
+                                    "d51",
+                                    "gate_w"
+                                ],
+                                [
+                                    "d99",
+                                    "gate_e"
+                                ],
+                                [
+                                    "d09",
+                                    "d16"
+                                ],
+                                [
+                                    "d133",
+                                    "d137"
+                                ],
+                                [
+                                    "d61",
+                                    "d74"
+                                ],
+                                [
+                                    "d46",
+                                    "d47"
+                                ],
+                                [
+                                    "d126",
+                                    "d136"
+                                ],
+                                [
+                                    "d40",
+                                    "d49"
+                                ],
+                                [
+                                    "d41",
+                                    "d53"
+                                ],
+                                [
+                                    "d45",
+                                    "d51"
+                                ],
+                                [
+                                    "d104",
+                                    "d106"
+                                ],
+                                [
+                                    "d63",
+                                    "d127"
+                                ],
+                                [
+                                    "d28",
+                                    "spire"
+                                ],
+                                [
+                                    "d144",
+                                    "d149"
+                                ],
+                                [
+                                    "d96",
+                                    "d98"
+                                ],
+                                [
+                                    "d116",
+                                    "d122"
+                                ],
+                                [
+                                    "d92",
+                                    "d97"
+                                ],
+                                [
+                                    "d25",
+                                    "d34"
+                                ],
+                                [
+                                    "d26",
+                                    "d78"
+                                ],
+                                [
+                                    "d120",
+                                    "d122"
+                                ],
+                                [
+                                    "d118",
+                                    "d126"
+                                ],
+                                [
+                                    "d16",
+                                    "d21"
+                                ],
+                                [
+                                    "d25",
+                                    "d37"
+                                ],
+                                [
+                                    "d69",
+                                    "d74"
+                                ],
+                                [
+                                    "d10",
+                                    "d14"
+                                ],
+                                [
+                                    "d132",
+                                    "d138"
+                                ],
+                                [
+                                    "d31",
+                                    "d37"
+                                ],
+                                [
+                                    "d34",
+                                    "d35"
+                                ],
+                                [
+                                    "d55",
+                                    "d57"
+                                ],
+                                [
+                                    "d19",
+                                    "d24"
+                                ],
+                                [
+                                    "d70",
+                                    "bastion"
+                                ],
+                                [
+                                    "d02",
+                                    "d07"
+                                ],
+                                [
+                                    "d79",
+                                    "d85"
+                                ],
+                                [
+                                    "d61",
+                                    "d131"
+                                ],
+                                [
+                                    "d121",
+                                    "d144"
+                                ],
+                                [
+                                    "d128",
+                                    "d138"
+                                ],
+                                [
+                                    "d112",
+                                    "d135"
+                                ],
+                                [
+                                    "d129",
+                                    "gate_s"
+                                ],
+                                [
+                                    "d114",
+                                    "d136"
+                                ],
+                                [
+                                    "d18",
+                                    "d23"
+                                ],
+                                [
+                                    "d133",
+                                    "d136"
+                                ],
+                                [
+                                    "d130",
+                                    "d135"
+                                ],
+                                [
+                                    "d105",
+                                    "d108"
+                                ],
+                                [
+                                    "d31",
+                                    "d33"
+                                ],
+                                [
+                                    "d81",
+                                    "d86"
+                                ],
+                                [
+                                    "d28",
+                                    "d32"
+                                ],
+                                [
+                                    "d17",
+                                    "d23"
+                                ],
+                                [
+                                    "pyramids",
+                                    "d117"
+                                ],
+                                [
+                                    "volcano",
+                                    "d84"
+                                ],
+                                [
+                                    "d03",
+                                    "d55"
+                                ],
+                                [
+                                    "d27",
+                                    "d33"
+                                ],
+                                [
+                                    "d129",
+                                    "d134"
+                                ],
+                                [
+                                    "d127",
+                                    "d134"
+                                ],
+                                [
+                                    "d64",
+                                    "d66"
+                                ],
+                                [
+                                    "d132",
+                                    "d137"
+                                ],
+                                [
+                                    "d78",
+                                    "d83"
+                                ],
+                                [
+                                    "d32",
+                                    "d35"
+                                ],
+                                [
+                                    "d87",
+                                    "d88"
+                                ],
+                                [
+                                    "d10",
+                                    "d13"
+                                ],
+                                [
+                                    "d39",
+                                    "d47"
+                                ],
+                                [
+                                    "d18",
+                                    "d20"
+                                ],
+                                [
+                                    "d05",
+                                    "d57"
+                                ],
+                                [
+                                    "d143",
+                                    "d148"
+                                ],
+                                [
+                                    "d130",
+                                    "d139"
+                                ],
+                                [
+                                    "d95",
+                                    "burnt"
+                                ],
+                                [
+                                    "d115",
+                                    "d119"
+                                ],
+                                [
+                                    "d14",
+                                    "d15"
+                                ],
+                                [
+                                    "abyss",
+                                    "d99"
+                                ],
+                                [
+                                    "volcano",
+                                    "d83"
+                                ],
+                                [
+                                    "d115",
+                                    "d124"
+                                ],
+                                [
+                                    "d39",
+                                    "d50"
+                                ],
+                                [
+                                    "d30",
+                                    "d32"
+                                ],
+                                [
+                                    "d20",
+                                    "d22"
+                                ],
+                                [
+                                    "d65",
+                                    "d68"
+                                ],
+                                [
+                                    "d65",
+                                    "d71"
+                                ],
+                                [
+                                    "d91",
+                                    "d93"
+                                ],
+                                [
+                                    "d60",
+                                    "d69"
+                                ],
+                                [
+                                    "d117",
+                                    "d123"
+                                ],
+                                [
+                                    "d17",
+                                    "d29"
+                                ],
+                                [
+                                    "d05",
+                                    "d10"
+                                ],
+                                [
+                                    "d64",
+                                    "d72"
+                                ],
+                                [
+                                    "d109",
+                                    "d124"
+                                ],
+                                [
+                                    "d82",
+                                    "d88"
+                                ],
+                                [
+                                    "d45",
+                                    "d48"
+                                ],
+                                [
+                                    "burnt",
+                                    "d108"
+                                ],
+                                [
+                                    "d62",
+                                    "d68"
+                                ],
+                                [
+                                    "d82",
+                                    "d83"
+                                ],
+                                [
+                                    "d87",
+                                    "d147"
+                                ],
+                                [
+                                    "d142",
+                                    "d147"
+                                ],
+                                [
+                                    "tower",
+                                    "d04"
+                                ],
+                                [
+                                    "edge",
+                                    "tower"
+                                ],
+                                [
+                                    "tree",
+                                    "d12"
+                                ],
+                                [
+                                    "tower",
+                                    "d05"
+                                ],
+                                [
+                                    "d40",
+                                    "d102"
+                                ],
+                                [
+                                    "d146",
+                                    "d147"
+                                ]
+                            ],
+                  "ds":  {
+                             "bones":  {
+                                           "star":  2,
+                                           "s":  1,
+                                           "at":  [
+                                                      16300,
+                                                      7000
+                                                  ]
+                                       },
+                             "d145":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     16305,
+                                                     6394
+                                                 ]
+                                      },
+                             "d42":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    10815,
+                                                    3859
+                                                ]
+                                     },
+                             "d103":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     11355,
+                                                     4162
+                                                 ]
+                                      },
+                             "d105":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     9855,
+                                                     7594
+                                                 ]
+                                      },
+                             "gate_s":  {
+                                            "star":  4,
+                                            "s":  1,
+                                            "at":  [
+                                                       10585,
+                                                       7908
+                                                   ]
+                                        },
+                             "d34":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    10875,
+                                                    2814
+                                                ]
+                                     },
+                             "gate_n":  {
+                                            "star":  4,
+                                            "s":  1,
+                                            "at":  [
+                                                       10399,
+                                                       3215
+                                                   ]
+                                        },
+                             "d41":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    6165,
+                                                    5001
+                                                ]
+                                     },
+                             "gate_w":  {
+                                            "star":  4,
+                                            "s":  1,
+                                            "at":  [
+                                                       5671,
+                                                       5402
+                                                   ]
+                                        },
+                             "d77":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    15975,
+                                                    5722
+                                                ]
+                                     },
+                             "gate_e":  {
+                                            "star":  4,
+                                            "s":  1,
+                                            "at":  [
+                                                       15348,
+                                                       5716
+                                                   ]
+                                        },
+                             "d122":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     13365,
+                                                     9131
+                                                 ]
+                                      },
+                             "skull":  {
+                                           "star":  4,
+                                           "s":  1,
+                                           "at":  [
+                                                      12700,
+                                                      9200
+                                                  ]
+                                       },
+                             "d16":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    5775,
+                                                    1959
+                                                ]
+                                     },
+                             "frost":  {
+                                           "star":  4,
+                                           "s":  1,
+                                           "at":  [
+                                                      6400,
+                                                      2200
+                                                  ]
+                                       },
+                             "d56":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    4995,
+                                                    5313
+                                                ]
+                                     },
+                             "d113":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     17805,
+                                                     8971
+                                                 ]
+                                      },
+                             "d125":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     17265,
+                                                     9401
+                                                 ]
+                                      },
+                             "d11":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    6195,
+                                                    3432
+                                                ]
+                                     },
+                             "d19":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    6705,
+                                                    2966
+                                                ]
+                                     },
+                             "d09":  {
+                                         "star":  4,
+                                         "s":  1,
+                                         "at":  [
+                                                    5025,
+                                                    2377
+                                                ]
+                                     },
+                             "d15":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    5445,
+                                                    2937
+                                                ]
+                                     },
+                             "d36":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    13485,
+                                                    1974
+                                                ]
+                                     },
+                             "spire":  {
+                                           "star":  4,
+                                           "s":  1,
+                                           "at":  [
+                                                      13800,
+                                                      2600
+                                                  ]
+                                       },
+                             "d81":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    14505,
+                                                    2585
+                                                ]
+                                     },
+                             "d149":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     17535,
+                                                     6230
+                                                 ]
+                                      },
+                             "citadel":  {
+                                             "star":  4,
+                                             "s":  1,
+                                             "at":  [
+                                                        18100,
+                                                        5800
+                                                    ]
+                                         },
+                             "d107":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     11175,
+                                                     4850
+                                                 ]
+                                      },
+                             "d93":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    14745,
+                                                    5112
+                                                ]
+                                     },
+                             "d90":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    11955,
+                                                    3758
+                                                ]
+                                     },
+                             "pyramids":  {
+                                              "star":  2,
+                                              "s":  1,
+                                              "at":  [
+                                                         14400,
+                                                         8600
+                                                     ]
+                                          },
+                             "d120":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     13725,
+                                                     8315
+                                                 ]
+                                      },
+                             "d20":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    7125,
+                                                    2016
+                                                ]
+                                     },
+                             "d02":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    2205,
+                                                    7604
+                                                ]
+                                     },
+                             "d70":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    2865,
+                                                    7958
+                                                ]
+                                     },
+                             "d133":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     10755,
+                                                     8562
+                                                 ]
+                                      },
+                             "d04":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    2325,
+                                                    3181
+                                                ]
+                                     },
+                             "tree":  {
+                                          "star":  1,
+                                          "s":  1,
+                                          "at":  [
+                                                     2900,
+                                                     2700
+                                                 ]
+                                      },
+                             "d144":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     17055,
+                                                     6959
+                                                 ]
+                                      },
+                             "d76":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    18015,
+                                                    2831
+                                                ]
+                                     },
+                             "d88":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    17595,
+                                                    3465
+                                                ]
+                                     },
+                             "d91":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    14115,
+                                                    4324
+                                                ]
+                                     },
+                             "d98":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    13517,
+                                                    4833
+                                                ]
+                                     },
+                             "d43":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    8445,
+                                                    5991
+                                                ]
+                                     },
+                             "d52":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    7785,
+                                                    6416
+                                                ]
+                                     },
+                             "d64":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    4275,
+                                                    7437
+                                                ]
+                                     },
+                             "bastion":  {
+                                             "star":  4,
+                                             "s":  1,
+                                             "at":  [
+                                                        3500,
+                                                        7300
+                                                    ]
+                                         },
+                             "d140":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     17025,
+                                                     5625
+                                                 ]
+                                      },
+                             "d67":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    6585,
+                                                    8888
+                                                ]
+                                     },
+                             "d74":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    6495,
+                                                    9675
+                                                ]
+                                     },
+                             "d80":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    16247,
+                                                    4974
+                                                ]
+                                     },
+                             "d141":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     18195,
+                                                     8276
+                                                 ]
+                                      },
+                             "d92":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    12105,
+                                                    7595
+                                                ]
+                                     },
+                             "d95":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    11985,
+                                                    6807
+                                                ]
+                                     },
+                             "d54":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    5475,
+                                                    6581
+                                                ]
+                                     },
+                             "d58":  {
+                                         "star":  4,
+                                         "s":  1,
+                                         "at":  [
+                                                    6075,
+                                                    7111
+                                                ]
+                                     },
+                             "d118":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     12255,
+                                                     9866
+                                                 ]
+                                      },
+                             "d63":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    6945,
+                                                    8171
+                                                ]
+                                     },
+                             "d123":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     15495,
+                                                     6998
+                                                 ]
+                                      },
+                             "d73":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    6049,
+                                                    8241
+                                                ]
+                                     },
+                             "d59":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    4665,
+                                                    6728
+                                                ]
+                                     },
+                             "d148":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     18255,
+                                                     7469
+                                                 ]
+                                      },
+                             "d46":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    10245,
+                                                    4434
+                                                ]
+                                     },
+                             "d29":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    9675,
+                                                    2846
+                                                ]
+                                     },
+                             "d85":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    17655,
+                                                    2102
+                                                ]
+                                     },
+                             "d40":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    7628,
+                                                    7208
+                                                ]
+                                     },
+                             "d124":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     16665,
+                                                     8849
+                                                 ]
+                                      },
+                             "d62":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    2355,
+                                                    8600
+                                                ]
+                                     },
+                             "d26":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    14295,
+                                                    1370
+                                                ]
+                                     },
+                             "d38":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    13635,
+                                                    881
+                                                ]
+                                     },
+                             "d55":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    3795,
+                                                    6529
+                                                ]
+                                     },
+                             "d104":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     9255,
+                                                     6252
+                                                 ]
+                                      },
+                             "d108":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     9975,
+                                                     6665
+                                                 ]
+                                      },
+                             "throne":  {
+                                            "star":  5,
+                                            "t":  1,
+                                            "at":  [
+                                                       10670,
+                                                       5762
+                                                   ]
+                                        },
+                             "d143":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     18525,
+                                                     6519
+                                                 ]
+                                      },
+                             "d03":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    3045,
+                                                    5925
+                                                ]
+                                     },
+                             "d06":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    2325,
+                                                    5498
+                                                ]
+                                     },
+                             "d112":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     12255,
+                                                     10708
+                                                 ]
+                                      },
+                             "volcano":  {
+                                             "star":  4,
+                                             "s":  1,
+                                             "at":  [
+                                                        15400,
+                                                        3400
+                                                    ]
+                                         },
+                             "d86":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    14565,
+                                                    3531
+                                                ]
+                                     },
+                             "d49":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    6765,
+                                                    6696
+                                                ]
+                                     },
+                             "d51":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    6285,
+                                                    6000
+                                                ]
+                                     },
+                             "d57":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    4198,
+                                                    5785
+                                                ]
+                                     },
+                             "d94":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    12165,
+                                                    4588
+                                                ]
+                                     },
+                             "d44":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    7155,
+                                                    3983
+                                                ]
+                                     },
+                             "d53":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    6315,
+                                                    4149
+                                                ]
+                                     },
+                             "d99":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    14805,
+                                                    6020
+                                                ]
+                                     },
+                             "d137":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     10425,
+                                                     9357
+                                                 ]
+                                      },
+                             "d61":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    7275,
+                                                    10040
+                                                ]
+                                     },
+                             "d47":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    9645,
+                                                    3815
+                                                ]
+                                     },
+                             "d126":  {
+                                          "star":  4,
+                                          "s":  1,
+                                          "at":  [
+                                                     11535,
+                                                     9335
+                                                 ]
+                                      },
+                             "d136":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     11685,
+                                                     8485
+                                                 ]
+                                      },
+                             "d45":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    7065,
+                                                    5621
+                                                ]
+                                     },
+                             "d106":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     9915,
+                                                     5688
+                                                 ]
+                                      },
+                             "d127":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     7815,
+                                                     8195
+                                                 ]
+                                      },
+                             "d28":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    13035,
+                                                    3019
+                                                ]
+                                     },
+                             "d96":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    13245,
+                                                    4022
+                                                ]
+                                     },
+                             "d116":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     13605,
+                                                     9983
+                                                 ]
+                                      },
+                             "d97":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    12975,
+                                                    7431
+                                                ]
+                                     },
+                             "d25":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    11265,
+                                                    2019
+                                                ]
+                                     },
+                             "d78":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    15105,
+                                                    1730
+                                                ]
+                                     },
+                             "d21":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    5085,
+                                                    1388
+                                                ]
+                                     },
+                             "d37":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    11655,
+                                                    1208
+                                                ]
+                                     },
+                             "d69":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    5595,
+                                                    9706
+                                                ]
+                                     },
+                             "d10":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    4425,
+                                                    4238
+                                                ]
+                                     },
+                             "d14":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    5265,
+                                                    3911
+                                                ]
+                                     },
+                             "d132":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     9465,
+                                                     9463
+                                                 ]
+                                      },
+                             "d138":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     8565,
+                                                     9519
+                                                 ]
+                                      },
+                             "d31":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    10755,
+                                                    1140
+                                                ]
+                                     },
+                             "d35":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    11775,
+                                                    2888
+                                                ]
+                                     },
+                             "d24":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    7605,
+                                                    3048
+                                                ]
+                                     },
+                             "d07":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    2625,
+                                                    6820
+                                                ]
+                                     },
+                             "d79":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    16785,
+                                                    1805
+                                                ]
+                                     },
+                             "d131":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     7635,
+                                                     9193
+                                                 ]
+                                      },
+                             "d121":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     16995,
+                                                     7880
+                                                 ]
+                                      },
+                             "d128":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     8325,
+                                                     10412
+                                                 ]
+                                      },
+                             "d135":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     11385,
+                                                     10393
+                                                 ]
+                                      },
+                             "d129":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     9705,
+                                                     8525
+                                                 ]
+                                      },
+                             "d114":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     12615,
+                                                     8469
+                                                 ]
+                                      },
+                             "d18":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    7875,
+                                                    1388
+                                                ]
+                                     },
+                             "d23":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    8295,
+                                                    2219
+                                                ]
+                                     },
+                             "d130":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     10455,
+                                                     10502
+                                                 ]
+                                      },
+                             "d33":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    10305,
+                                                    1970
+                                                ]
+                                     },
+                             "d32":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    12495,
+                                                    2239
+                                                ]
+                                     },
+                             "d17":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    8685,
+                                                    3084
+                                                ]
+                                     },
+                             "d117":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     14805,
+                                                     7741
+                                                 ]
+                                      },
+                             "d84":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    15405,
+                                                    4361
+                                                ]
+                                     },
+                             "d27":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    9375,
+                                                    1720
+                                                ]
+                                     },
+                             "d134":  {
+                                          "star":  3,
+                                          "t":  1,
+                                          "at":  [
+                                                     8745,
+                                                     8446
+                                                 ]
+                                      },
+                             "d66":  {
+                                         "star":  3,
+                                         "t":  1,
+                                         "at":  [
+                                                    5175,
+                                                    7784
+                                                ]
+                                     },
+                             "d83":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    15735,
+                                                    2466
+                                                ]
+                                     },
+                             "d87":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    16785,
+                                                    4007
+                                                ]
+                                     },
+                             "d13":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    4155,
+                                                    3301
+                                                ]
+                                     },
+                             "d39":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    8794,
+                                                    4141
+                                                ]
+                                     },
+                             "d05":  {
+                                         "star":  4,
+                                         "s":  1,
+                                         "at":  [
+                                                    3705,
+                                                    4968
+                                                ]
+                                     },
+                             "d139":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     9495,
+                                                     10737
+                                                 ]
+                                      },
+                             "burnt":  {
+                                           "star":  5,
+                                           "s":  1,
+                                           "at":  [
+                                                      11000,
+                                                      6900
+                                                  ]
+                                       },
+                             "d115":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     15945,
+                                                     9533
+                                                 ]
+                                      },
+                             "d119":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     14955,
+                                                     9533
+                                                 ]
+                                      },
+                             "abyss":  {
+                                           "star":  4,
+                                           "s":  1,
+                                           "at":  [
+                                                      14130,
+                                                      6600
+                                                  ]
+                                       },
+                             "d50":  {
+                                         "star":  5,
+                                         "t":  1,
+                                         "at":  [
+                                                    8985,
+                                                    5069
+                                                ]
+                                     },
+                             "d30":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    12675,
+                                                    1256
+                                                ]
+                                     },
+                             "d22":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    6585,
+                                                    1175
+                                                ]
+                                     },
+                             "d65":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    3555,
+                                                    10247
+                                                ]
+                                     },
+                             "d68":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    3135,
+                                                    9335
+                                                ]
+                                     },
+                             "d71":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    4310,
+                                                    9672
+                                                ]
+                                     },
+                             "d60":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    4997,
+                                                    8843
+                                                ]
+                                     },
+                             "d72":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    4065,
+                                                    8443
+                                                ]
+                                     },
+                             "d109":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     15855,
+                                                     8202
+                                                 ]
+                                      },
+                             "d82":  {
+                                         "star":  2,
+                                         "t":  1,
+                                         "at":  [
+                                                    16725,
+                                                    2885
+                                                ]
+                                     },
+                             "d48":  {
+                                         "star":  4,
+                                         "t":  1,
+                                         "at":  [
+                                                    7815,
+                                                    4891
+                                                ]
+                                     },
+                             "d147":  {
+                                          "star":  2,
+                                          "t":  1,
+                                          "at":  [
+                                                     17625,
+                                                     4698
+                                                 ]
+                                      },
+                             "d142":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     18555,
+                                                     4129
+                                                 ]
+                                      },
+                             "tower":  {
+                                           "star":  1,
+                                           "s":  1,
+                                           "at":  [
+                                                      2850,
+                                                      4180
+                                                  ]
+                                       },
+                             "edge":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     1706,
+                                                     4221
+                                                 ]
+                                      },
+                             "d12":  {
+                                         "star":  1,
+                                         "t":  1,
+                                         "at":  [
+                                                    3885,
+                                                    2099
+                                                ]
+                                     },
+                             "d102":  {
+                                          "star":  5,
+                                          "t":  1,
+                                          "at":  [
+                                                     8655,
+                                                     7411
+                                                 ]
+                                      },
+                             "d146":  {
+                                          "star":  1,
+                                          "t":  1,
+                                          "at":  [
+                                                     18645,
+                                                     5324
+                                                 ]
+                                      }
+                         }
+              },
+    "around":  "maps/4e/38/district-around-m1-4e38ef689aaca38e.json"
+}

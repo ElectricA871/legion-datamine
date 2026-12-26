@@ -1,0 +1,8 @@
+
+    :host { display: inline-flex; vertical-align: middle; min-width: 0; max-width: 100%; }   /* long style coin names wrap inside (.w wrap), never wider than the place */
+    .w { display: inline-flex; flex-wrap: var(--lg-coin-wrap, wrap); align-items: center; justify-content: inherit; gap: 2px var(--lg-coin-gap, 8px); }   /* --lg-coin-wrap: nowrap keeps the sum on one line (buttons, totals) */
+    :host([parts]) .w { flex-wrap: nowrap; }   /* parts: one line, only the larger coins (the full sum is a hint) */
+    .p { display: inline-flex; align-items: center; gap: var(--lg-coin-igap, 4px); white-space: nowrap; }
+    /* icon is --lg-coin-size × the style's --gw-coin-k: style coin pictures fill the cell differently («Котики» fish take 2/3 of the height, the Legion coin almost all; next/client/static/styles/channel-styles.css) */
+    lg-icon { --lg-icon-size: calc(var(--lg-coin-size, 18px) * var(--gw-coin-k, 1)); }
+  

@@ -1,0 +1,70 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Шахта (стены/полы 12 слоёв + руды)</title><style>
+body{background:#141414;color:#ddd;font:14px Verdana,sans-serif;margin:0;padding:14px}
+h1{font-size:20px}
+a{color:#8fc;text-decoration:none}a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.card{background:#1e1e1e;border:1px solid #3a3a3a;border-radius:8px;padding:8px;text-align:center;cursor:zoom-in}
+.card img{width:100%;height:160px;object-fit:contain;background:#000;border-radius:4px;image-rendering:pixelated}
+.card div{font-size:11px;word-break:break-all;color:#9a9;margin-top:6px}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.95);display:none;z-index:9;overflow:auto;cursor:zoom-out}
+#wrap{min-width:100%;min-height:100%;display:flex;align-items:center;justify-content:center}
+#ovi{max-width:none;image-rendering:pixelated}
+#ovf{position:fixed;top:6px;left:10px;color:#aaa;font-size:13px;background:rgba(0,0,0,.7);padding:4px 10px;border-radius:6px;z-index:10}
+#ovz{position:fixed;top:6px;right:10px;color:#fc6;font-size:13px;background:rgba(0,0,0,.7);padding:4px 10px;border-radius:6px;z-index:10}
+.bar{position:sticky;top:0;background:#141414;padding:10px 0;border-bottom:1px solid #333;z-index:5;margin-bottom:12px}
+button{background:#2c2c2c;color:#ddd;border:1px solid #555;border-radius:6px;padding:8px 18px;cursor:pointer;margin-right:8px;font-size:14px}
+.hint{color:#888;font-size:12px}
+.nav{columns:2;font-size:14px;line-height:1.9}
+</style></head><body>
+<div class="bar"><a href="index.html">← все категории</a> &nbsp; <b>Шахта (стены/полы 12 слоёв + руды)</b> &nbsp; <span id="cnt"></span> &nbsp; <button id="more">ещё…</button> &nbsp; <span class="hint">клик по картинке — полноэкранный просмотр, колесо мыши — зум до 12x</span></div>
+<div id="grid" class="grid"></div>
+<div id="overlay"><div id="ovf"></div><div id="ovz"></div><div id="wrap"><img id="ovi"></div></div>
+<script>const DATA=["../assets/mine/mine/00/22/00229eb1fc9083e4.webp", "../assets/mine/mine/00/4c/004c3e79d94e935a.webp", "../assets/mine/mine/01/3b/013b0f5374656895.webp", "../assets/mine/mine/02/03/0203704fce52da9e.webp", "../assets/mine/mine/03/b9/03b9640debff78c4.webp", "../assets/mine/mine/04/83/04834382dc84fbaa.webp", "../assets/mine/mine/04/e9/04e92b6c173627f7.webp", "../assets/mine/mine/05/21/05214690d3968ac9.webp", "../assets/mine/mine/05/8d/058d06c19c7ea00c.webp", "../assets/mine/mine/07/cd/07cdd3e643a41101.webp", "../assets/mine/mine/07/e0/07e0c901aab82c45.webp", "../assets/mine/mine/08/65/08654437d801a694.webp", "../assets/mine/mine/08/78/087820aedad3f79c.webp", "../assets/mine/mine/09/30/0930980a7618b4eb.webp", "../assets/mine/mine/0b/0b/0b0b8b281af6c773.webp", "../assets/mine/mine/0c/ef/0cef441a32a74954.webp", "../assets/mine/mine/0d/9c/0d9c135bc557880e.webp", "../assets/mine/mine/0e/51/0e51a3d62e94061e.webp", "../assets/mine/mine/0f/ea/0feacf163c3756d5.webp", "../assets/mine/mine/10/e2/10e22f47f03af205.webp", "../assets/mine/mine/11/9f/119fcfed2086a46e.webp", "../assets/mine/mine/12/f6/12f66324f947265e.webp", "../assets/mine/mine/17/ce/17ce3b65936266dd.webp", "../assets/mine/mine/1c/ec/1cec31e927facdd2.webp", "../assets/mine/mine/1e/be/1ebe2bbd78803816.webp", "../assets/mine/mine/21/6b/216b39277c5fa252.webp", "../assets/mine/mine/21/c1/21c1e47653ef78e4.webp", "../assets/mine/mine/22/70/22704ef456fc7f80.webp", "../assets/mine/mine/23/5d/235d36ae78c4767c.webp", "../assets/mine/mine/24/36/24365c6d3f8613af.webp", "../assets/mine/mine/25/c5/25c5da7e0bca23b0.webp", "../assets/mine/mine/26/40/26401325f8cafa38.webp", "../assets/mine/mine/26/47/264784428c533042.webp", "../assets/mine/mine/2b/3b/2b3b68a40f866244.webp", "../assets/mine/mine/2e/88/2e88a55c44338d1c.webp", "../assets/mine/mine/2f/22/2f223d99b9fdd96c.webp", "../assets/mine/mine/30/72/3072ca4648c897cc.webp", "../assets/mine/mine/31/9d/319da12f12905066.webp", "../assets/mine/mine/35/53/3553757b6e2e0cb0.webp", "../assets/mine/mine/38/04/38044d4371b0804b.webp", "../assets/mine/mine/3b/1d/3b1d26b21bc57ea4.webp", "../assets/mine/mine/3c/58/3c58e97753fc4e7a.webp", "../assets/mine/mine/40/f3/40f3ae3af1bb14e7.webp", "../assets/mine/mine/41/31/41314253953669f3.webp", "../assets/mine/mine/42/d9/42d9f4b835d0903c.webp", "../assets/mine/mine/46/3b/463b0b8156b77e50.webp", "../assets/mine/mine/48/30/4830b323463ff9b5.webp", "../assets/mine/mine/4b/77/4b77538e3f3c46a8.webp", "../assets/mine/mine/50/c3/50c377f4cf1b3872.webp", "../assets/mine/mine/52/66/5266744920050409.webp", "../assets/mine/mine/52/ed/52edc817ebab1e29.webp", "../assets/mine/mine/53/81/53810087014b0d28.webp", "../assets/mine/mine/56/ec/56ec5bde4e05fd39.webp", "../assets/mine/mine/57/41/574156431173f324.webp", "../assets/mine/mine/59/6e/596edc93923c4ec8.webp", "../assets/mine/mine/5a/04/5a04efde3acc0080.webp", "../assets/mine/mine/5d/13/5d137843a66c6ffd.webp", "../assets/mine/mine/5e/e3/5ee326ed52e5fc39.webp", "../assets/mine/mine/5f/7d/5f7da75b57865db5.webp", "../assets/mine/mine/61/61/616174db2a2f0133.webp", "../assets/mine/mine/61/f9/61f9f38db9a57b48.webp", "../assets/mine/mine/63/0d/630dbbb3a12f6626.webp", "../assets/mine/mine/67/44/6744e3e023d9b86b.webp", "../assets/mine/mine/69/53/6953ffed7e89c492.webp", "../assets/mine/mine/69/f6/69f6c4a4d584b495.webp", "../assets/mine/mine/6b/1e/6b1e8eca287d64d7.webp", "../assets/mine/mine/6b/25/6b2520ac4b484a37.webp", "../assets/mine/mine/6b/58/6b58dd19a353f3e9.webp", "../assets/mine/mine/6b/eb/6beb2fee88457857.webp", "../assets/mine/mine/6c/9e/6c9e2c4af3d564b2.webp", "../assets/mine/mine/6d/6d/6d6d0cf3e2c6d762.webp", "../assets/mine/mine/6d/7d/6d7dfb0fbd97c541.webp", "../assets/mine/mine/6d/96/6d96e6de8b396f65.webp", "../assets/mine/mine/6d/cb/6dcb1dbb1789d1b7.webp", "../assets/mine/mine/6f/33/6f336ff8109baf62.webp", "../assets/mine/mine/70/40/7040598d34f6f6b0.webp", "../assets/mine/mine/72/0a/720af26b8cce4612.webp", "../assets/mine/mine/74/3f/743f54fb28699786.webp", "../assets/mine/mine/75/be/75be3dc6f263ce94.webp", "../assets/mine/mine/78/4c/784c4bd0af93c36f.webp", "../assets/mine/mine/79/6d/796dce3583c9edd5.webp", "../assets/mine/mine/7c/c9/7cc98af065ea99b4.webp", "../assets/mine/mine/7f/5f/7f5fed490c872639.webp", "../assets/mine/mine/7f/81/7f81e4ba3b70d23d.webp", "../assets/mine/mine/84/da/84da4a98ff5645ce.webp", "../assets/mine/mine/87/d8/87d8e8d97d56b145.webp", "../assets/mine/mine/8b/db/8bdb73283be22496.webp", "../assets/mine/mine/8e/02/8e02c526f2890c35.webp", "../assets/mine/mine/8f/f2/8ff28980d0898afa.webp", "../assets/mine/mine/90/cd/90cdd131051e3895.webp", "../assets/mine/mine/93/13/93136252cd1c454e.webp", "../assets/mine/mine/95/83/9583b0c10351f3e3.webp", "../assets/mine/mine/95/9a/959aca7f261b2cd4.webp", "../assets/mine/mine/97/7d/977d18506e95ce82.webp", "../assets/mine/mine/99/5c/995c05872419b26d.webp", "../assets/mine/mine/99/95/9995a9753154cd93.webp", "../assets/mine/mine/99/96/99969b1ae3884ec6.webp", "../assets/mine/mine/9b/04/9b04d66c85a63d38.webp", "../assets/mine/mine/9b/ab/9bab9960bffa6287.webp", "../assets/mine/mine/9e/6a/9e6a57ae6293f9f8.webp", "../assets/mine/mine/9f/b0/9fb0ec123a9256c0.webp", "../assets/mine/mine/9f/b1/9fb15ba4cbb8eae2.webp", "../assets/mine/mine/9f/e4/9fe4fd553148e2e1.webp", "../assets/mine/mine/a1/a8/a1a83107c7a88508.webp", "../assets/mine/mine/a2/56/a25680b25675d79c.webp", "../assets/mine/mine/a3/5b/a35bcab687113ceb.webp", "../assets/mine/mine/a4/fe/a4fe80083897043b.webp", "../assets/mine/mine/a6/18/a618f1012aefbb30.webp", "../assets/mine/mine/a6/1c/a61cb8f7d5847370.webp", "../assets/mine/mine/a7/b3/a7b39c67c422d199.webp", "../assets/mine/mine/aa/58/aa585a156b92821c.webp", "../assets/mine/mine/ae/4d/ae4dbc6fe17aebc3.webp", "../assets/mine/mine/af/d9/afd91ef13e756bed.webp", "../assets/mine/mine/b0/91/b0916cbffc47937a.webp", "../assets/mine/mine/b1/d3/b1d3dafbb3dd81f8.webp", "../assets/mine/mine/b2/f5/b2f5bb21a9e157ba.webp", "../assets/mine/mine/b5/47/b54778514b8677b9.webp", "../assets/mine/mine/b7/62/b7624a48b73bbc56.webp", "../assets/mine/mine/b8/00/b800e539a5b4d669.webp", "../assets/mine/mine/b9/32/b932c6f4775dd31a.webp", "../assets/mine/mine/b9/54/b954ed9a5d47eebb.webp", "../assets/mine/mine/ba/8f/ba8f67be608412df.webp", "../assets/mine/mine/ba/a2/baa28a5557f832a2.webp", "../assets/mine/mine/bc/ae/bcaed4b91298e921.webp", "../assets/mine/mine/c2/eb/c2ebd53c07c969d1.webp", "../assets/mine/mine/c3/dc/c3dc312d3d8219a9.webp", "../assets/mine/mine/c4/10/c4101993917c7301.webp", "../assets/mine/mine/c5/18/c518558df87ac6a4.webp", "../assets/mine/mine/c5/d9/c5d910073f7e2e10.webp", "../assets/mine/mine/c5/e6/c5e67f562cb871bc.webp", "../assets/mine/mine/c6/3b/c63b26435b5a0dc0.webp", "../assets/mine/mine/c6/fc/c6fc05b7058b558a.webp", "../assets/mine/mine/ca/4f/ca4f1a0052fceaa0.webp", "../assets/mine/mine/cb/21/cb2158a0867ad21c.webp", "../assets/mine/mine/ce/11/ce11bc06b8c176dc.webp", "../assets/mine/mine/d1/9b/d19b65c10b24e6ab.webp", "../assets/mine/mine/d3/25/d32540721e5cbdb8.webp", "../assets/mine/mine/d6/a3/d6a32994b78c357e.webp", "../assets/mine/mine/d8/b6/d8b62a20e8d3ff77.webp", "../assets/mine/mine/dd/a4/dda4b0d228647ee0.webp", "../assets/mine/mine/df/e6/dfe63685ffb67a43.webp", "../assets/mine/mine/e2/20/e2206bec06ea2dab.webp", "../assets/mine/mine/e2/5f/e25f74cbf4a019d1.webp", "../assets/mine/mine/e4/1f/e41f26d3f29f1912.webp", "../assets/mine/mine/e4/aa/e4aaaecf3a3d5ab1.webp", "../assets/mine/mine/e7/4c/e74ca884fd70a44c.webp", "../assets/mine/mine/e8/b2/e8b23bac2eb8668d.webp", "../assets/mine/mine/ea/1e/ea1e94bf835bb86a.webp", "../assets/mine/mine/eb/b7/ebb7f6a4e7cf7a00.webp", "../assets/mine/mine/ec/84/ec84d4ee616b82b9.webp", "../assets/mine/mine/ed/5c/ed5c13bba2414554.webp", "../assets/mine/mine/ef/30/ef3022bd000b41b8.webp", "../assets/mine/mine/ef/57/ef578d3c14ce7de2.webp", "../assets/mine/mine/f2/7a/f27a3946c5af7943.webp", "../assets/mine/mine/f3/03/f3031d2ee90bf149.webp", "../assets/mine/mine/f3/f8/f3f864bb2f11be24.webp", "../assets/mine/mine/f5/1f/f51f0e355c49b0e3.webp", "../assets/mine/mine/f7/65/f7657d2345a33133.webp", "../assets/mine/mine/f7/88/f78866f45d51f21e.webp", "../assets/mine/mine/f7/a7/f7a7684fd7a1efa5.webp", "../assets/mine/mine/fd/4c/fd4cd35ed812d3ed.webp", "../assets/mine/mine/fe/6d/fe6d39af4793277f.webp", "../assets/mine/mine/ff/6b/ff6b4ad336a961a1.webp"];</script>
+<script>
+const FILES = DATA;
+const PAGE = 240;
+let shown = 0;
+let scale = 1;
+function name(p){return p.split('/').pop()}
+function render(){
+  const g = document.getElementById('grid');
+  const frag = document.createDocumentFragment();
+  const slice = FILES.slice(shown, shown+PAGE); shown += slice.length;
+  for(const p of slice){
+    const d = document.createElement('div'); d.className='card';
+    d.innerHTML = '<img loading="lazy" src="'+p+'"><div>'+name(p)+'</div>';
+    d.onclick = ()=>openImg(p);
+    frag.appendChild(d);
+  }
+  g.appendChild(frag);
+  document.getElementById('cnt').textContent = 'показано '+shown+' из '+FILES.length;
+  document.getElementById('more').style.display = shown<FILES.length?'inline-block':'none';
+}
+function openImg(p){
+  scale = 1;
+  const ov = document.getElementById('overlay');
+  const im = document.getElementById('ovi');
+  im.src = p;
+  im.style.width = Math.round(window.innerWidth * 0.9) + 'px';
+  document.getElementById('ovf').textContent = p.replace('../','');
+  document.getElementById('ovz').textContent = 'зум: колесо мыши';
+  ov.style.display = 'block';
+}
+document.getElementById('overlay').addEventListener('wheel', e=>{
+  e.preventDefault();
+  const im = document.getElementById('ovi');
+  const cur = parseFloat(im.style.width) || 90;
+  const vw = window.innerWidth;
+  let next = cur * (e.deltaY < 0 ? 1.25 : 0.8);
+  next = Math.max(20, Math.min(vw*12, next));
+  im.style.width = next + 'px';
+  document.getElementById('ovz').textContent = 'ширина: ' + Math.round(next) + 'px · колесо = зум';
+}, {passive:false});
+document.getElementById('overlay').addEventListener('click', e=>{
+  if(e.target.id!=='ovi') document.getElementById('overlay').style.display='none';
+});
+document.getElementById('more').onclick = render;
+render();
+</script>
+<script src="zoomer.js"></script>
+</body></html>

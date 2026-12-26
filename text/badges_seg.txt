@@ -1,0 +1,21 @@
+﻿; }
+    .max { grid-column: 2; grid-row: 1 / 3; font: 700 14px/1 var(--gw-hd); text-transform: uppercase; color: var(--gw-mute); }
+    .tkl { margin: auto 0 0; display: flex; align-items: center; gap: 8px; font: 600 15px/1 var(--gw-tx); color: var(--gw-mute); --lg-icon-size: 22px; }
+    .tkl b { color: var(--gw-title); }
+    .lg { position: absolute; z-index: 6; right: 14px; top: 58px; width: 420px; display: grid; gap: 10px; padding: 14px 16px; border: var(--gw-card-line, 3px solid var(--gw-line));
+      border-radius: var(--gw-rc); background: var(--gw-card); box-shadow: 0 16px 40px rgba(0, 0, 0, .6); font: 500 14px/1.35 var(--gw-tx); }
+    .lg p { margin: 0; display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; }
+    .lg b { color: var(--gw-title); }
+    .lgn, .lgt { --lg-icon-size: 36px; color: var(--b0); }
+    .lgt { color: var(--gw-sk-tag, #f7eadf); }
+    .lgp { color: var(--gw-sk-can, var(--gw-title)); font: 800 20px/1 var(--gw-hd); text-align: center; }
+    .lgs { display: flex; gap: 3px; }
+    .toast { position: absolute; left: 50%; bottom: 24px; z-index: 9; transform: translateX(-50%); margin: 0; padding: 10px 16px; border-radius: var(--gw-rc);
+      background: var(--gw-card); color: var(--gw-badtx); border: 2px solid var(--gw-badtx); font: 600 14px/1.3 var(--gw-tx); }
+    @media (max-width: 900px) {
+      .main { grid-template-columns: 1fr; grid-template-rows: auto 520px; }
+      .abw { right: 8px; left: 8px; width: auto; }
+      .lg { width: auto; right: 14px; }
+    }
+    @media (max-width: 700px) { .hint { display: none; } }   /* it is about the mouse, and the button lies on it */
+  `]}customElements.get("lg-hero-skills")||customElements.define("lg-hero-skills",e$);let eq={founder:{name:"Основатель",desc:"В игре с первой недели - один из первых игроков",sign:"★",color:"#ffcf4a"},pioneer:{name:"Первопроходец Легиона",desc:"Был среди первых игроков",sign:"✦",color:"#9fd8ff"},streamer:{name:"Стример канала",desc:"Владелец канала, на котором идёт игра",sign:"▶",color:"#c9a2ff",role:"streamer"},mod:{name:"Модератор",desc:"Помогает следить за порядком",sign:"⚑",color:"#62aefc",role:"mod"},tester:{name:"Тестировщик",desc:"Проверяет новинки до выхода",sign:"⚙",color:"#7ad36b",role:"tester"},supporter:{name:"Опора канала",desc:"Поддержал канал подпиской. Только для вида",sign:"♥",color:"#ff6f91"},patron:{name:"Меценат",desc:"Поддержал канал донатом, битсами или подарочной подпиской. Только для вида",sign:"❖",color:"#e0b04a"},"veteran-s1":{name:"Ветеран сезона 1",desc:"Прошёл весь первый сезон",sign:"I",color:"#d08a4a"},halloween:{name:"Хэллоуин 2026",desc:"Победитель ивента «Ночь тыкв»",sign:"🎃",color:"#ff8a3a"},hw2026_jack:{name:"Гроза Тыквенной Луны",desc:"Ивент Хэллоуина 2026",sign:"🎃",color:"#ff8a3a"},hw2026_first:{name:"Ключ от Изнанки",desc:"Ивент Хэллоуина 2026",sign:"🗝",color:"#9b7bd8"},arena1:{name:"Чемпион Арены",desc:"Первое место недели на Арене 5×5",sign:"⚔",color:"#ff5a7a"},helper:{name:"Добрый лекарь",desc:"Вылечил союзников 1 000 раз",sign:"✚",color:"#5fd3a0"},top10:{name:"Топ-10 соц. рейтинга",desc:"Был в десятке соц. рейтинга канала",sign:"♛",color:"#ffd24a"}};Object.keys(eq).filter(e=>!eq[e].role);let eM=["hero","gear","arena","guild"],eS={hero:"Герой",gear:"Вещи",arena:"Арена",guild:"Гильдия"},ez=[{id:"ГП-02",cat:"hero",icon:"bars",name:"Путь легионера",desc:"Достигни уровня героя",src:"level",tiers:[5,15,30],rar:["О","Н","Р"],title:["Бывалый","Матёрый","Закалённый"]},{id:"СЛ-01",cat:"gear",icon:"eye",name:"Первая находка",desc:"Получи вещь не из стартового набора",src:"itemNew",tiers:[1],rar:["О"]},{id:"СЛ-02",cat:"gear",icon:"diam",name:"Все цвета радуги",desc:"Собери вещи всех пяти редкостей",src:"itemRar",tiers:[5],rar:["Р"]},{id:"СЛ-04",cat:"gear",icon:"crown",name:"Легендарный",desc:"Получи легендарную вещь",src:"itemLegend",tiers:[1],rar:["Л"]},{id:"АР-01",cat:"arena",icon:"sword",name:"Первая победа",desc:"Победи на Арене",src:"arenaWins",tiers:[1],rar:["О"]},{id:"АР

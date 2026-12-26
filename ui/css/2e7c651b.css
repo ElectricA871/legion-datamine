@@ -1,0 +1,259 @@
+
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 12px; padding: 7px 0;
+    border-bottom: 1px solid var(--gw-sep); }
+  .row:last-child { border-bottom: 0; }
+  .tx { display: grid; gap: 1px; flex: 1 1 9em; min-width: 0; }
+  .what { font: 400 14px/1.3 var(--gw-tx); color: var(--gw-ink); overflow-wrap: break-word; }
+  .when { font: 600 13px/1.2 var(--gw-tx); color: var(--gw-mute); }
+  .side { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 12px; flex: 0 1 auto; max-width: 100%; margin-left: auto; }
+  .amt { display: inline-flex; align-items: center; gap: 3px; font: 800 14px/1 var(--gw-tx); color: var(--gw-title); white-space: nowrap; --lg-coin-size: 15px; --lg-coin-gap: 6px; }
+  .amt.out { color: var(--gw-badtx, var(--gw-bad)); }
+  .thing { display: inline-flex; align-items: center; gap: 5px; font: 600 14px/1.2 var(--gw-tx); color: var(--gw-ink); white-space: nowrap; }
+  .thing.out { color: var(--gw-badtx, var(--gw-bad)); }
+  .thing .sg { font: 800 16px/1 var(--gw-num, var(--gw-tx)); min-width: .6em; text-align: center; }
+
+/* ---- block ---- */
+
+    .room { --ln: #0d0b0a; ${t}
+      --mg-deep: #0f1216; --mg-on-gold: #241606; --mg-lamp: #ffe3a6; --mg-cloth: #cdbb98; --mg-cloth-lo: #a8936c; --mg-cloth-hi: #e4d6b8; --mg-seam: #7a6642; --mg-edge: #f3f0fa;
+      --gw-sr-wall: var(--mg-wall); --gw-sr-cab: var(--mg-lo); --gw-sr-cab-line: var(--ln);
+      --gw-sr-plate: var(--gw-set-panel, var(--gw-card)); --gw-on-sr-plate: var(--gw-set-ink, var(--gw-ink)); --gw-sr-trim: var(--gw-set-edge, var(--gw-line));
+      --gw-sr-counter: var(--mg-front); --gw-sr-counter-top: var(--mg-hi); --gw-sr-panel: var(--gw-set-panel, var(--gw-card)); --gw-sr-bubble: var(--gw-set-paper, #fff6dc); --gw-on-sr-bubble: var(--gw-set-on-paper, #2b1d14); }
+    svg.mg path { stroke: var(--ln); stroke-width: 2.5; stroke-linejoin: round; }
+    svg.mg :is(.gold, .lamp, .pan) { stroke-width: 2; } svg.mg :is(.ibk, .isd, .itop, .ifl) { stroke-width: 1.5; }
+    svg.mg .wall { fill: var(--mg-wall); } svg.mg .beam { fill: var(--mg-wall2); } svg.mg .floor { fill: var(--mg-floor); }
+    svg.mg .fr { fill: var(--mg-front); } svg.mg :is(.side, .rail) { fill: var(--mg-lo); } svg.mg .pan { fill: color-mix(in srgb, var(--mg-lo) 80%, var(--mg-front)); } svg.mg :is(.cor, .head) { fill: var(--mg-hi); }
+    svg.mg .gold { fill: var(--mg-gold); } svg.mg .lamp { fill: var(--mg-lamp); }
+    svg.mg :is(.in, .ibk) { fill: var(--mg-in); } svg.mg .isd { fill: var(--mg-in2); } svg.mg .itop { fill: var(--mg-deep); } svg.mg .ifl { fill: color-mix(in srgb, var(--mg-front) 75%, #000); }
+    svg.mg .ibk.lit { fill: color-mix(in srgb, var(--mg-in2) 70%, var(--mg-front)); } svg.mg .itop.lit { fill: var(--mg-lamp); } svg.mg .ifl.lit { fill: color-mix(in srgb, var(--mg-hi) 80%, #000); }
+    svg.mg-shine .shine { fill: #fff; opacity: .1; }
+    svg.mg-fig :is(path, circle, ellipse) { stroke-linecap: round; stroke-linejoin: round; }
+    svg.mg-fig .bdo { fill: var(--mg-edge); stroke: var(--mg-edge); stroke-width: 9; } svg.mg-fig .bd { fill: var(--mg-cloth); } svg.mg-fig .sh { fill: var(--mg-cloth-lo); } svg.mg-fig .li { fill: none; stroke: var(--mg-cloth-hi); stroke-width: 5; }
+    svg.mg-fig .armo { fill: none; stroke: var(--mg-edge); stroke-width: 13; } svg.mg-fig .armi { fill: none; stroke: var(--mg-cloth-lo); stroke-width: 5.5; } svg.mg-fig .hnd { fill: var(--mg-cloth); stroke: var(--mg-edge); stroke-width: 4; }
+    svg.mg-fig .seam { fill: none; stroke: var(--mg-seam); stroke-width: 1.8; stroke-dasharray: 4 4; } svg.mg-fig .btn { stroke: var(--mg-seam); stroke-width: 6; }
+    svg.mg-fig .st1 { fill: var(--mg-marble); stroke: var(--ln); stroke-width: 1.6; } svg.mg-fig .st2 { fill: var(--mg-marble-lo); stroke: var(--ln); stroke-width: 1.6; } svg.mg-fig .st2g { fill: none; stroke: var(--mg-gold); stroke-width: 2.4; }
+    svg.flag path { stroke: var(--ln); stroke-width: 3; stroke-linejoin: round; }
+    svg.flag .rod { fill: none; stroke: #7f8286; stroke-width: 9; stroke-linecap: round; } svg.flag .cloth { fill: var(--gw-set-second, var(--gw-acc)); } svg.flag .hem { fill: none; stroke: var(--gw-set-edge, var(--gw-line)); stroke-width: 2.5; }
+  
+/* ---- block ---- */
+
+  .mg-box { position: relative; min-width: 0; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: none; }
+  svg.mg, svg.mg-shine { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+  .cab-in { position: relative; user-select: none; -webkit-user-select: none; }
+  [data-hall] .cab { position: absolute; display: block; max-height: none; padding: 0; border: 0; border-radius: 0; background: none; }
+  .cab[data-scroll] { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--mg-gold) transparent; }
+  .cab-in > * { position: absolute; }
+
+  /* gold plates with the group names: on the cornice and on the strips between the shelves */
+  .mg-sign { z-index: 2; display: grid; place-items: center; margin: 0; pointer-events: none; }
+  .mg-sign span { display: grid; align-items: center; box-sizing: border-box; height: 100%; padding: 2px 26px 0; border: 2.5px solid var(--ln); background: var(--mg-gold); color: var(--mg-on-gold);
+    font: var(--gw-btw, 700) 19px/1 var(--gw-bt); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  .mg-sign.low span { padding: 2px 22px 0; font-size: 17px; }
+
+  /* a ware stands on its board, the name and the price are on the front of the board */
+  [data-hall] .ware.shelfed { position: absolute; display: grid; grid-template-rows: var(--art) var(--rail); align-content: end; justify-items: center; }
+  .ware.shelfed .ic { margin-bottom: -4px; transform-origin: 50% 100%; }
+  /* a style's name of three lines goes up over the gold edge of the board, never onto the price */
+  .ware.shelfed .wtag { align-self: end; min-height: var(--rail); padding: 3px 1px 0; gap: 1px; align-content: center; }
+  /* only a name of three lines gets the board's color under it: lower ones have no background at all (its height is 0), so the light under the cursor stays whole */
+  .ware.shelfed .wtag b { display: block; min-height: 0; font-size: var(--text); line-height: 1;
+    background: linear-gradient(var(--mg-lo), var(--mg-lo)) top / 100% max(0px, calc((100% - 2.5em) * 99)) no-repeat; }
+  .ware.shelfed .wtag lg-coins { font-size: var(--text); --lg-coin-size: var(--text); }
+  [data-hall] .ware.shelfed .inb { top: auto; right: 6px; bottom: calc(var(--rail) + var(--art) - 22px); }
+
+  /* a mannequin stands on the floor of the opening near the glass: --unit - px per unit of the hero canvas, 16 units and 4 px under it - the stand */
+  .cab-in .doll { width: auto; --feet: calc(var(--base) + 4px + 16 * var(--unit)); }
+  .cab-in .fig { position: absolute; left: 50%; bottom: var(--feet); width: calc(180 * var(--unit)); margin: 0; }
+  .cab-in .fig svg { overflow: visible; }
+  .cab-in .doll .hit { left: calc(50% - 50 * var(--unit)); right: calc(50% - 50 * var(--unit)); }
+  .cab-in .doll .h .hit { top: auto; bottom: calc(var(--feet) + 58 * var(--unit)); height: calc(86 * var(--unit)); }
+  .cab-in .doll .a .hit { top: auto; bottom: var(--base); height: calc(4px + 74 * var(--unit)); }
+  /* two labels share the plinth under its edge */
+  .cab-in .doll button .wtag { --lb: calc((var(--base) - 10px) / 2); grid-template-columns: minmax(0, 1fr) auto; gap: 6px; height: var(--lb); bottom: 2px; padding: 0 8px 0 10px; }
+  .cab-in .doll .h .wtag { bottom: calc(2px + var(--lb)); }
+  .cab-in .doll[data-tight] button .wtag { --lb: calc((var(--base) - 12px) / 2); grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 2px; padding: 0 5px; }
+  .cab-in .doll[data-tight] .h .wtag { bottom: calc(3px + var(--lb)); } .cab-in .doll[data-tight] .wtag b { text-align: center; text-wrap: balance; }
+  .cab-in .doll .wtag :is(b, lg-coins) { font-size: var(--text); line-height: 1; --lg-coin-size: var(--text); }
+  .cab-in .doll .h .inb { top: auto; right: calc(50% - 44 * var(--unit)); bottom: calc(var(--feet) + 100 * var(--unit)); }
+  .cab-in .doll .a .inb { top: auto; right: calc(50% - 44 * var(--unit)); bottom: calc(var(--feet) + 40 * var(--unit)); }
+  .pane { z-index: 1; overflow: hidden; pointer-events: none; }
+
+  [data-hall] .bubble small { font-size: 14px; }
+  [data-desk] .main { display: block; padding: 0; }
+  [data-desk] .signs button { padding: 0 9px; font-size: 16px; }
+  /* two cabinets or more: they stand in the whole room */
+  [data-wide] :is(.hall, .mg-box) { position: absolute; inset: 0; display: block; overflow: visible; }
+  /* one cabinet with the tabs over it takes what the counter leaves; its scrollbar has its own place, so the cabinet keeps its width */
+  [data-desk]:not([data-wide]) .hall { position: absolute; left: var(--mg-free-x); top: 10px; width: var(--mg-free-w); height: calc(var(--mg-bottom) - 10px); gap: 4px; }
+  [data-desk]:not([data-wide]) .mg-box { scrollbar-width: thin; scrollbar-gutter: stable; scrollbar-color: var(--mg-gold) transparent; }
+  /* the row never leaves the place of the cabinet: the tabs that do not fit are scrolled to; the padding is for the edges of the buttons */
+  [data-desk]:not([data-wide]) .signs { flex-wrap: nowrap; gap: 5px; min-width: 0; margin: -4px; padding: 4px; overflow: auto hidden; overscroll-behavior: contain; scrollbar-width: none; }
+  [data-desk]:not([data-wide]) .signs small { display: none; }
+  [data-desk]:not([data-wide]) .signs button { flex: none; outline-offset: -3px; padding: 0 clamp(4px, 5vw - 34px, 16px); font-size: clamp(14px, 1.8vw, 18px); }
+
+  /* the keeper behind the counter */
+  [data-hall][data-desk] .side { position: absolute; z-index: 5; left: var(--mg-x); top: 0; width: var(--mg-w); height: var(--mg-bottom); grid-template-rows: var(--mg-y) minmax(0, 1fr); }
+  /* between the tabs (or the banner) and the slab fit the hat of the tallest figure and the mouth of the lowest one */
+  [data-hall][data-desk] .keeper { left: calc(50% + var(--mg-shift)); right: auto; bottom: calc(56px - (.15 - var(--mg-lift)) * var(--mg-keeper)); height: var(--mg-keeper); transform: translateX(-50%); }
+  [data-hall][data-desk] .counter { z-index: 3; box-sizing: border-box; grid-template-rows: auto minmax(0, 1fr); padding: 22px 16px 14px; border: 2.5px solid var(--ln); --gw-ghost: var(--mg-hi); --gw-on-ghost: var(--gw-ink);
+    background: linear-gradient(var(--mg-gold) 0 5px, var(--ln) 5px 7px, var(--mg-front) 7px); }
+  /* the slab: its top seen from above and its edge */
+  [data-hall][data-desk] .counter::before { top: -56px; left: -16px; right: -16px; height: 42px; border: 0; background: linear-gradient(var(--mg-marble-hi), var(--mg-marble)); clip-path: polygon(5.5% 0, 94.5% 0, 100% 100%, 0 100%); }
+  [data-desk] .counter::after { content: ""; position: absolute; left: -18px; right: -18px; top: -16px; height: 17px; box-sizing: border-box; border: 2.5px solid var(--ln); background: var(--mg-marble-lo); }
+  [data-hall][data-desk] .board { height: auto; background: var(--mg-in); }
+  [data-desk] .board .empty { text-wrap: balance; }
+  [data-hall][data-desk] .bagp { width: calc(var(--mg-x) - 26px); }
+  @media (max-height: 860px) {
+    [data-hall][data-desk]:not([data-wide]) .counter { padding: 18px 14px 12px; } [data-desk]:not([data-wide]) .tools { margin-bottom: 8px; }
+    [data-desk]:not([data-wide]) .board .go { gap: 4px; } [data-desk]:not([data-wide]) .board .btn { min-height: 36px; } [data-desk]:not([data-wide]) .line { min-height: 44px; } [data-desk]:not([data-wide]) .line .ic { width: 40px; height: 40px; }
+  }
+  /* a laptop with the browser's bars: a whole line of the basket fits over the total and a refusal */
+  @media (max-height: 700px) {
+    [data-hall][data-desk] .counter { padding: 16px 14px 10px; } [data-desk] .tools { margin-bottom: 8px; }
+    [data-desk] .board .go { gap: 4px; } [data-desk] .board .btn { min-height: 36px; } [data-desk] .line { min-height: 44px; } [data-desk] .line .ic { width: 40px; height: 40px; }
+  }
+  /* a narrow PC window: the long name of a style leaves room for the wallet and «Выйти» */
+  @media (min-width: 761px) and (max-width: 1100px) {
+    [data-hall] .sign { font-size: clamp(20px, 2.8vw, 34px); letter-spacing: .06em; } [data-hall] :is(.sign small, .wallet .lb) { display: none; }
+    [data-hall] .bar .key { white-space: nowrap; }
+  }
+  @media (min-width: 761px) and (max-width: 900px) {
+    [data-hall] .bar { padding: 8px 14px; } [data-hall] .bar .key { padding: 6px 10px; } [data-hall] .sign:has(small) lg-icon { display: none; }
+  }
+  @media (max-width: 760px) {
+    /* the strip of the room: a beam, the arch behind the keeper and the edge of the counter that covers his feet */
+    [data-hall] .main { padding-top: 0; }
+    [data-hall] .stagebox { margin: 0; border: 0; background: linear-gradient(var(--mg-wall2) 0 8px, var(--ln) 8px 10px, transparent 10px); }
+    [data-hall] .stagebox::before { content: ""; position: absolute; right: 10px; top: 16px; bottom: 0; width: 124px; box-sizing: border-box; border: 2.5px solid var(--ln); border-radius: 62px 62px 0 0; background: var(--mg-niche); }
+    [data-hall] .stagebox::after { content: ""; position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 17px; box-sizing: border-box; border: solid var(--ln); border-width: 2px 0;
+      background: linear-gradient(var(--mg-marble-hi) 0 7px, var(--ln) 7px 9px, var(--mg-marble-lo) 9px); }
+    /* a style's own name of the shop may be one long word («Мурчародейня»): it goes without the emblem */
+    [data-hall] .sign:has(small) { font-size: 14px; } [data-hall] .sign:has(small) lg-icon { display: none; }
+    [data-hall] .tools { margin-bottom: 23px; }
+    /* between the beam and the counter fit the hat of the tallest figure and the mouth of the lowest one */
+    [data-hall] .keeper { right: calc(1px + var(--mg-over, 0px)); bottom: calc(-9px + var(--mg-lift) * 158px); height: 158px; }
+    [data-hall] .bubble { top: calc(33px + var(--mg-lift) * 158px); width: calc(100vw - 128px); padding: 5px 10px; font-size: 14px; line-height: 1.2; }
+    [data-hall] .signs button { font-size: clamp(13px, 3.9vw, 16px); }
+  }
+  /* a phone on its side: no strip with the keeper, «Журнал» goes to the bag button - the height is for the cabinet */
+  @media (max-width: 760px) and (max-height: 480px) {
+    [data-hall] .main { grid-template-rows: 0 minmax(0, 1fr) auto; row-gap: 6px; padding-top: 0; }
+    [data-hall] .stagebox::before, [data-hall] .stagebox::after, [data-hall] :is(.bubble, .who) { display: none; }
+    [data-hall] .rows { max-height: 88px; }
+    [data-hall] .tools { position: absolute; right: 10px; top: 100%; width: 112px; margin: 0; }
+    [data-hall] .tools .key { width: 100%; min-height: 46px; padding: 0 4px; }
+    [data-hall] .bagbtn { margin-right: 130px; }
+    /* two buttons do not fit there, they stand in the line of the tabs; in «Починка» - in place of its heading */
+    [data-hall] .tools:has(.key + .key) { top: 6px; width: 212px; } [data-hall] .tools:has(.key + .key) .key { min-height: var(--gw-bh, 44px); }
+    [data-hall]:has(.tools .key + .key) .signs { margin-right: 230px; padding-right: 0; } [data-hall]:has(.tools .key + .key) .signs button { font-size: 14px; }
+    [data-hall]:has(.tools .key + .key) .bagbtn { margin-right: 10px; }
+    [data-hall] .fix { margin-top: 52px; } [data-hall] .fix .plate { display: none; }
+  }
+  /* wide enough for the basket and both buttons in one line */
+  @media (min-width: 640px) and (max-width: 760px) and (max-height: 480px) {
+    [data-hall] .board { margin-right: 344px; } [data-hall] .tools { top: auto; right: 224px; bottom: 8px; }
+    [data-hall] .bagbtn { position: absolute; right: 10px; bottom: 8px; box-sizing: border-box; width: 206px; min-height: 46px; margin: 0; }
+    [data-hall]:has(.tools .key + .key) .board { margin-right: 224px; } [data-hall]:has(.tools .key + .key) .bagbtn { margin-right: 0; } [data-hall] .tools:has(.key + .key) { right: 10px; bottom: auto; }
+  }
+  /* no height for the bubble over the counter */
+  @media (max-height: 540px) { [data-desk] .bubble { display: none; } }
+  /* a large phone on its side: no height for the keeper and what is behind him */
+  @media (max-height: 480px) { [data-hall][data-desk] :is(.who, .banner, .oven, .niche, .col, .cap, .flute) { display: none; } }
+  @media (max-width: 374px) { [data-hall] .bubble, [data-hall] .sign:has(small) { font-size: 13px; } }
+
+/* ---- block ---- */
+
+  /* the drawing of a cabinet fills its box, the line around it comes out */
+  [data-hall="forge"] .cab-in > svg.mg { overflow: visible; }
+  /* one plate on every cabinet of a class; with tabs they hang there and say the same */
+  [data-hall="forge"] .mg-sign span { padding: 2px 14px 0; font-size: 18px; letter-spacing: .05em; }
+  [data-hall="forge"][data-wide] .signs { position: absolute; z-index: 3; left: var(--mg-left); width: calc(var(--mg-x) - var(--mg-left) - 30px); top: 4px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); justify-items: center; gap: 0; }
+  [data-hall="forge"][data-wide]:has(.signs) .mg-sign { display: none; }
+  /* a long word of a name goes over the edge of its narrow place, it is never broken: the name beside it is shorter */
+  [data-hall="forge"][data-wide] .ware.shelfed .wtag b { overflow-wrap: normal; letter-spacing: -.02em; }
+
+  [data-hall="forge"][data-wide] .cab-in .doll:not([data-tight]) button .wtag { padding: 0 6px; }
+  /* the plinths are lower here than in the magic shop */
+  [data-hall="forge"][data-wide] .cab-in .doll[data-tight] button .wtag { --lb: calc((var(--base) - var(--edge) - 1px) / 2); gap: 0; bottom: 1px; }
+  [data-hall="forge"][data-wide] .cab-in .doll[data-tight] .h .wtag { bottom: calc(1px + var(--lb)); }
+
+  /* the banner hangs between the pipe and the edge */
+  [data-hall="forge"][data-desk] .banner { right: 0; top: 24px; height: min(160px, 28%); }
+  [data-hall="forge"][data-desk] .bubble { left: -8px; right: auto; top: calc(14% + var(--mg-lift) * var(--mg-keeper)); width: 150px; }
+  /* a low room: he is smaller, the bubble ends where his body begins */
+  @media (max-height: 860px) { [data-hall="forge"][data-desk] .bubble { left: auto; right: 70%; } }
+  /* the bag stands at the counter and leaves the first wares open: they are dragged into it */
+  [data-hall="forge"][data-desk] .bagp { --bw: min(700px, var(--mg-x) - 26px); left: calc(var(--mg-x) - 4px - var(--bw)); width: var(--bw); }
+  /* he nods only away from the edge of the room: his hammer is never cut (HAMMER counts the sway) */
+  [data-hall="forge"] .keeper .who.b { animation-name: nod-c, sway; }
+  @keyframes nod-c { 0% { transform: rotate(0deg); } 40% { transform: rotate(-3deg) translateY(2px); } 100% { transform: rotate(0deg); } }
+  @media (prefers-reduced-motion: reduce) { [data-hall="forge"] .keeper .who.b { animation: none; } }
+  /* «Починка» stands over the cabinets, as high as its list */
+  [data-hall="forge"][data-desk] .fix { position: absolute; left: var(--mg-left); top: 14px; width: calc(var(--mg-x) - var(--mg-left) - 32px); max-height: calc(var(--mg-bottom) - 14px); }
+  /* the cabinets behind it are dimmed onto the color of the wall, or the line of the floor would be seen through them; the tabs and the upper plates would stick out over the panel */
+  [data-hall="forge"] .hall[inert] .cab { background: linear-gradient(var(--mg-wall), var(--mg-wall)) 0 100% / 100% calc(100% - 20px) no-repeat; }
+  [data-hall="forge"] .hall[inert] .cab-in { opacity: .45; }
+  [data-hall="forge"] .hall[inert] :is(.signs, .mg-sign:not(.low)) { visibility: hidden; }
+  /* a phone on its side: nothing is seen behind it, it takes the whole place */
+  @media (max-height: 480px) { [data-hall="forge"][data-desk] .fix { height: calc(var(--mg-bottom) - 14px); } }
+  @media (min-height: 481px) { [data-hall="forge"][data-desk] .fix .empty { min-height: 90px; margin-bottom: 12px; } }
+
+/* ---- block ---- */
+
+  /* the tabs hang between the cabinets over the keeper */
+  [data-hall="magic"][data-wide] .signs { position: absolute; z-index: 6; left: calc(var(--mg-x) - 24px); width: calc(var(--mg-w) + 48px); top: 6px; justify-content: center; gap: 5px; }
+  [data-hall="magic"][data-desk] .banner { left: 50%; right: auto; top: 20px; height: min(150px, 27%); transform: translateX(-50%); }
+  [data-hall="magic"][data-wide]:has(.signs) .banner { top: 48px; height: 20%; }
+  [data-hall="magic"][data-desk] .bubble { top: 30%; right: calc(50% + 72px); width: 150px; }
+  /* a low room: his hat takes the place of the banner */
+  @media (max-height: 860px) { [data-hall="magic"][data-desk] .banner { display: none; } }
+
+/* ---- block ---- */
+
+  /* the drawing of a cabinet fills its box, the line around it comes out */
+  [data-hall="market"] .cab-in > svg.mg { overflow: visible; }
+  /* the fronts of the crates are over the fruit */
+  [data-hall="market"] .cab-in > svg.mg-over { z-index: 2; }
+  [data-hall="market"] .mg-sign span { padding: 2px 20px 0; font-size: 19px; }
+  [data-hall="market"] .mg-sign:not(.low) { transform: translateY(5px); }
+
+  /* a ware stands --lift px over the board: on its crate, barrel or stand; less than 0 - its picture is empty below */
+  [data-hall="market"] .ware.shelfed .ic { top: calc(-1 * var(--lift)); margin-bottom: 0; }
+  [data-hall="market"] .ware.shelfed .heap { width: var(--art); }
+  [data-hall="market"] .heap lg-item-art { position: absolute; }
+  /* a high board has more air between the name and the price */
+  [data-hall="market"] .ware.shelfed .wtag { gap: clamp(1px, calc((var(--rail) - 47px) / 3), 3px); }
+  /* the badge is at the top right corner of what is seen of the picture, --drop of it is empty */
+  [data-hall="market"] .ware.shelfed .inb { right: max(4px, calc(50% - .56 * var(--art) - 8px)); bottom: calc(var(--rail) + var(--art) + var(--lift) - var(--drop) - 20px); }
+
+  [data-hall="market"] .who :is(.held, .fist) { position: absolute; } [data-hall="market"] .who .fist { left: 0; top: 0; width: 100%; height: 100%; } [data-hall="market"] .who lg-hero-art { position: relative; }
+
+  [data-hall="market"][data-desk] .banner { display: none; }
+  /* over the glass: its place is in the plan */
+  [data-hall="market"][data-wide] .banner { display: grid; left: var(--mg-flag-x); right: auto; top: var(--mg-flag-y); height: var(--mg-flag-h, 0); transform: translateX(-50%); }
+  /* between the edge of the room and the head of the keeper (the widest hat), its end is over the lowest figure */
+  [data-hall="market"][data-desk] .bubble { left: auto; right: calc(50% + .153 * var(--mg-keeper) + 9px); top: auto; bottom: 42%; padding: 7px 10px; line-height: 1.25;
+    width: min(150px, calc(var(--mg-x) + var(--mg-w) / 2 + var(--mg-shift) - .153 * var(--mg-keeper) - 13px)); }
+
+  /* only two tabs: they fit at any width */
+  [data-hall="market"][data-desk]:not([data-wide]) .signs button { padding: 0 18px; font-size: 17px; }
+  /* a large phone on its side: no height for the keeper, so none for the awning over him */
+  @media (max-height: 480px) { [data-hall="market"][data-desk] .stall { display: none; } }
+  /* a long word on the sign beside a long wallet; on the narrowest phones it goes without the emblem */
+  @media (max-width: 760px) { [data-hall="market"] .sign:not(:has(small)) { font-size: 16px; letter-spacing: 0; } }
+  @media (max-width: 374px) { [data-hall="market"] .sign lg-icon { display: none; } }
+  [data-hall="market"][data-desk] .bagp { left: var(--mg-free-x); width: min(700px, var(--mg-free-w)); }
+
+/* ---- block ---- */
+
+    :host { display: block; }
+    h3 { margin: 0 0 6px; font: var(--gw-hdw, 400) 18px/1.2 var(--gw-hd); color: var(--gw-title); text-transform: var(--gw-hd-case, none); letter-spacing: var(--gw-hd-ls, normal); }
+    ol { display: grid; margin: 0; padding: 0; list-style: none; }
+    /* row as in the «Героя» journal (next/client/game/windows/hero/journal-row.ts): deed and time on the left, item picture and amount on the right */
+    .ic { display: grid; place-items: center; width: 28px; height: 28px; box-sizing: border-box; border: 1px solid var(--gw-line); border-radius: var(--gw-rt); background: var(--gw-slot, var(--gw-soft)); }
+    .empty { margin: 4px 0 0; padding: 12px; border: 2px dashed var(--gw-line); border-radius: var(--gw-rc); color: var(--gw-mute); font: 600 14px/1.4 var(--gw-tx); text-align: center; }
+  
+/* ---- block ---- */
+}}customElements.get("lg-shop-journal")||customElements.define("lg-shop-journal",ee);let ea=new Map,ei=t=>!!t&&v.R(t.slot);class er extends o.o{static properties={open:{type:Boolean,reflect:!0},ch:{type:String},shop:{type:String},paused:{type:Boolean,reflect:!0},_basket:{state:!0},_sell:{state:!0},_bagOpen:{state:!0},_card:{state:!0},_qty:{state:!0},_bq:{state:!0},_ask:{state:!0},_sellAsk:{state:!0},_fix:{state:!0},_jrn:{state:!0},_log:{state:!0},_logBad:{state:!0},_fixLast:{state:!0},_cls:{state:!0},_worn:{state:!0},_area:{state:!0},_busy:{state:!0},_wait:{state:!0},_cartOpen:{state:!0},_lastBad:{state:!0},_said:{state:!0},_say:{state:!0},_toast:{state:!0},_last:{state:!0},_phone:{state:!0},_items:{state:!0}};static styles=[o.o.styles,u.J,p.g,i.A
+/* ---- block ---- */
+}}customElements.get("lg-shop-room")||customElements.define("lg-shop-room",er)},OY(t,e,a){var i=a("K"),r=a("jC"),s=a("tGU");a("PP"),a("U9");class o extends r.o{static properties={item:{type:String},tid:{type:Number},name:{type:String},max:{type:Number},value:{type:Number},price:{type:Number},heading:{type:String},ok:{type:String},removable:{type:Boolean},free:{type:Boolean},cap:{type:String},all:{type:String},_v:{state:!0}};static styles=[r.o.styles,i.A

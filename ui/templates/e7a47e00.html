@@ -1,0 +1,76 @@
+<section class="panel left" aria-label="Герой и материалы"><div class="in">
+      <h3>Снаряжение</h3><p class="sub">Перетащи вещь на наковальню или нажми на неё</p>
+      <lg-hero-doll side class=${
+
+<!-- ===== fragment ===== -->
+
+} lamp=… .hero=… size=… ?compact=… pick ?paused=… .opened=… .away=…
+        @lg-item-pick=…}></lg-hero-doll>
+      <div class="sep"></div>
+      <h3>Материалы</h3><p class="sub">Перетащи в гнездо усилителя или нажми</p>
+      <div class="matbox">${n.length?(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+<section class="panel left" aria-label="Печати"><div class="in">
+      <h3>Печати Ауруса</h3><p class="sub">Нажми на печать - посередине её ковка из трёх младших</p>
+      <ul class="mats">…,(t,e)=>15-e).map(a)}</ul>
+    </div></section>
+
+<!-- ===== fragment ===== -->
+
+:s.$}
+      <div class="sheet">
+        <div class="box"><h4>Характеристики</h4>
+          ${q.length?q.map(t=>(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+}
+        </div>
+        <div class="box odds"><h4>Шанс</h4>
+          <div class="pct">${e&&!d?
+
+<!-- ===== fragment ===== -->
+
+<h3>Ковка печати …</h3><p class="sub">Печать N точит наверняка до +N. Три печати - одна старше.</p>
+      <div class="forge">
+        ……
+        <div class="trio">${[0,1,2].map(t=>t<i?(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+)}</div>
+        <div class="sock res" data-r="epic"><lg-item-art item=… size="104"></lg-item-art><span class="enh">…</span></div>
+      </div>
+      <p class="gives">Печать …: заточка до <b>+…</b> без риска</p>
+      <div class="sheet one"><div class="box">
+        <div class="row"><span>Нужно</span><b>… печати … <span class=…>(есть …)</span></b></div>
+        <div class="row"><span>Цена</span><b><lg-coins short .n=…></lg-coins></b></div>
+      </div></div>
+      ${this._made?(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+:s.$}
+      <div class="go"><button class="btn" type="button" ?disabled=… @click=…}>Сковать печать …</button>
+        ${!o?(0,s.q)
+
+<!-- ===== fragment ===== -->
+
+<section class="panel mid" aria-label="Наковальня"><div class="in">
+      <div class="vsw" role="tablist" aria-label="Что делаем">……</div>
+      …
+    </div></section>
+
+<!-- ===== fragment ===== -->
+
+<section class="panel right" aria-label="Сумка"><div class="in">
+      <lg-hero-bag simple .bag=… .opened=… .away=… 
+        @lg-item-pick=…}></lg-hero-bag>
+    </div></section>
+
+<!-- ===== fragment ===== -->
+
+<div class="state"><p class="sub">…. Попробуем ещё раз сами чуть позже.</p>
+      <button class="btn ghost" type="button" @click=…}>Обновить</button></div>

@@ -1,0 +1,79 @@
+}})},s(e,t,n){var a=n("j"),r=n("K"),i=n("sI"),s=n("jC"),o=n("B"),l=n("bV"),h=n("U"),u=n("c"),c=n("T"),d=n("k"),p=n("gP"),g=n("Y"),w=n("Yw"),f=n("Vy"),m=n("E"),b=n("H"),v=n("FT"),y=n("p"),x=n("I0");class k extends s.o{static properties={text:{type:String},until:{type:Number},count:{type:Boolean},_now:{state:!0},_btns:{state:!0}};static styles=[s.o.styles,r.A
+/* ---- block ---- */
+}}customElements.get("lg-banner")||customElements.define("lg-banner",k),n("e");class $ extends s.o{static properties={why:{type:String},reload:{type:Boolean}};static styles=[s.o.styles,r.A
+/* ---- block ---- */
+;class T extends s.o{static properties={me:{attribute:!1},channel:{attribute:!1},route:{attribute:!1},router:{attribute:!1},preview:{attribute:!1},login:{attribute:!1},menu:{state:!0}};static styles=[s.o.styles,r.A
+/* ---- block ---- */
+}}customElements.define("lg-top",T);var F=n("J"),R=n("PM"),I=n("a"),U=n("i");let B=[300,600,1200];class W{#e_;#en;#eL=null;#eT=!1;#eF=null;#eR=null;#eI=null;#eU=null;constructor(e,t){this.#e_=e,this.#en=t}get inside(){return this.#eL}get out(){return this.#eT}open({auto:e=!1,stay:t,hold:n}){var a,r;let i=(a=this.#eF,r=Date.now(),e&&null!==a&&r<a);if(this.#eF=null,i)return void t?.();if(this.#eT){e&&(n?.(),this.#eI=t??null);return}if(e&&f.W(this.#e_.part))return void this.#eB(t,n);let s=this.#en.ch;if(this.#eR?.ch!==s){let e={ch:s,p:this.#eW(s).then(()=>null!==this.#eL).finally(()=>{this.#eR===e&&(this.#eR=null)})};this.#eR=e}this.#eR.p.then(a=>{a||(e&&s===this.#en.ch&&f.W(this.#e_.part)?this.#eB(t,n):t?.())})}left(e){this.#eF=e?Date.now()+1e4:null,this.#eG(null)}reset(){this.noOut(),this.#eG(null)}noOut(){this.#eU?.(),this.#eU=null,this.#eI=null,this.#eT&&(this.#eT=!1,this.#en.changed())}#eG(e){this.#eL!==e&&(this.#eL=e,this.#en.changed())}async #eW(e,t=0){let n=this.#e_,a=this.#en;if(a.ch!==e)return;let r=f.W(n.part);if(r)return void await a.say(r);let[i,s]=await Promise.all([n.enter(e),n.chunk()]);if(a.ch!==e)return;if(!s)return void a.noChunk();let o=B[t];if("down"!==i&&!i.ok&&void 0!==o&&/двер/.test(i.error))return await u.u(o),this.#eW(e,t+1);let l="down"!==i&&i.ok?await n.take(i.reply,e):null;if(a.ch===e){if(l){this.#eF=null,this.#eG(l);return}await a.say(f.W(n.part)??("down"===i?"Нет связи - попробуйте ещё раз":i.ok?n.fail:i.error))}}#eB(e,t){!f.W("play")&&this.#en.isConnected&&(t?.(),this.#eU?.(),this.#eI=e??null,this.#eT=!0,this.#en.changed(),this.#eU=m.N(this.#en.ch,this.#e_.leave,this.#en.bg,()=>{let e=this.#eI;this.noOut(),e?.()}))}}var G=n("h4"),K=n("y"),V=n("w"),J=n("P"),H=n("y4"),X=n("w5"),Y=n("Jg");let Z=null;class Q extends s.o{static properties={ch:{attribute:!1},_open:{state:!0},_ready:{state:!0},_n:{state:!0},_g:{state:!0},_err:{state:!0}};static styles=[s.o.styles,r.A
+/* ---- block ---- */
+}}customElements.get("lg-friends")||customElements.define("lg-friends",Q);let ee=null,et=null,en=null,ea=null,er="scene",ei=e=>e.mn.at||e.tv?{...e,mn:{...e.mn,at:null},tv:null}:e,es=!1,eo=[{win:"hero",label:"Герой",live:!0},{win:"guild",label:"Гильдия",live:!0},{win:"arena",label:"Арена",live:!0},{win:"mail",label:"Почта",live:!0},{win:"quest",label:"Поход",live:!1}];class el extends s.o{static properties={soon:{state:!0},badges:{attribute:!1},level:{attribute:!1},ch:{type:String},overlay:{attribute:!1},paused:{attribute:!1},sceneFail:{state:!0},friendsOpen:{state:!0},district:{state:!0}};static styles=[s.o.styles,m.n,m.$,r.A
+/* ---- block ---- */
+}}customElements.define("lg-tab-game",el);class eh extends s.o{static properties={open:{type:Boolean,reflect:!0},router:{attribute:!1},list:{state:!0},next:{state:!0},busy:{state:!0},failed:{state:!0}};static styles=[s.o.styles,r.A
+/* ---- block ---- */
+)}).finally(()=>{ep=!1,N(n.route)===r&&n.go(a)})}class ew extends s.o{static properties={channel:{attribute:!1},router:{attribute:!1},broken:{state:!0}};static styles=[s.o.styles,r.A
+/* ---- block ---- */
+
+    lg-window { --lg-win-w: 420px; }
+    .who { margin: 0 0 12px; font: 600 16px/1.3 var(--gw-tx); color: var(--gw-ink); }
+    .who b { display: block; font-size: 18px; overflow-wrap: anywhere; }
+    .who small { font-size: 14px; color: var(--gw-mute); }
+    .bar { height: 8px; border-radius: 4px; overflow: hidden; background: var(--gw-card); box-shadow: inset 0 0 0 1px var(--gw-line); }
+    .bar i { display: block; height: 100%; background: var(--gw-acc); transform-origin: left center; animation: ebb 120s linear both; }
+    @keyframes ebb { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+  
+/* ---- block ---- */
+
+    /* over the tab content (#tab is the positioned parent), below the scene top bars (mine floor line, district title, Crossroads banner) */
+    :host { position: absolute; left: 12px; top: 84px; z-index: 4; display: block; pointer-events: none; }
+    .plate { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; pointer-events: auto; }
+    .m { position: relative; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 2px 12px 2px 2px; cursor: pointer; text-align: left;
+      border-radius: 28px; border: var(--gw-bw, 2px) solid var(--gw-line); background: var(--gw-pat), var(--gw-bg); color: var(--gw-ink);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, .45); transition: transform .15s ease; }
+    .m:hover { transform: translateX(2px); }
+    .m:active { transform: scale(.97); }
+    .m:focus-visible { outline: 3px solid var(--gw-focus); outline-offset: 2px; }
+    .m[aria-expanded="true"] { border-color: var(--gw-title); }
+    /* the head: the merged hero picture zoomed on the face, cut by a circle */
+    .hd { position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; overflow: hidden; background: var(--gw-card); }
+    .hd lg-hero-art { position: absolute; left: 50%; top: 0; margin-left: -52px; transform: translateY(-58px); }
+    .tx { display: grid; gap: 2px; min-width: 0; }
+    .tx b { max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 14px/1.1 var(--gw-tx); }
+    .tx small { font: 600 13px/1 var(--gw-tx); color: var(--gw-mute); }
+    .cr { position: absolute; left: 12px; top: -11px; width: 22px; height: 16px; color: var(--gw-ar-gold, var(--gw-title)); pointer-events: none; }
+    .cr path { fill: currentColor; stroke: var(--gw-line); stroke-width: 1.2; }
+    /* not in the game: grey (opacity, no filter), the nick muted */
+    .m.away .hd, .m.away .cr { opacity: .45; }
+    .m.away .tx b { color: var(--gw-mute); }
+    .menu { position: absolute; left: calc(100% + 8px); top: 0; z-index: 2; min-width: 180px; padding: 6px; display: grid; gap: 2px;
+      border-radius: var(--gw-rc, 8px); border: var(--gw-bw, 2px) solid var(--gw-line); background: var(--gw-pat), var(--gw-bg); box-shadow: var(--gw-sh, 0 6px 16px rgba(0, 0, 0, .5)); }
+    .menu button { min-height: 44px; padding: 0 12px; text-align: left; border: 0; border-radius: 6px; background: none; color: var(--gw-ink); cursor: pointer; font: 600 14px/1 var(--gw-tx); }
+    .menu button:hover, .menu button:focus-visible { background: var(--gw-hi, var(--gw-card)); outline: none; }
+    .note { position: fixed; left: 50%; top: 84px; z-index: 30; max-width: calc(100% - 32px); margin: 0; padding: 8px 14px; border-radius: 8px; pointer-events: none;
+      background: var(--gw-toast); color: var(--gw-on-toast); font: 600 14px/1.25 var(--gw-tx); transform: translateX(-50%); animation: note ${4e3}ms ease both; }
+    @keyframes note { 0% { opacity: 0; transform: translate(-50%, -8px); } 6% { opacity: 1; transform: translate(-50%, 0); } 90% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, 0); } }
+    li { position: relative; }
+    @media (max-width: 560px) {
+      :host { left: 8px; top: 76px; }
+      .plate { gap: 6px; }
+      /* phone: heads only (the nick is in the menu title and the label), the level on the head */
+      .m { min-height: 0; padding: 0; border-radius: 50%; }
+      .tx { position: absolute; right: -6px; bottom: -6px; }
+      .tx b { display: none; }
+      .tx small { padding: 2px 4px; border-radius: 8px; background: var(--gw-badge); color: var(--gw-on-badge); font-size: 12px; }
+      .menu { min-width: 170px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .m { transition: none; } .note { animation-name: note-still; } @keyframes note-still { 0%, 100% { opacity: 1; } } }
+  
+/* ---- block ---- */
+}}customElements.get("lg-group")||customElements.define("lg-group",eS);let eM="lg.lastChannel";function eq(){try{return localStorage.getItem(eM)}catch{return null}}function eA(e){try{e?localStorage.setItem(eM,e):localStorage.removeItem(eM)}catch{}}let ej={landing:()=>n.e(8333).then(()=>n("Q")),hero:()=>Promise.all([n.e(8206),n.e(9419),n.e(5108),n.e(4187),n.e(3511)]).then(()=>n("Of")),post:()=>n.e(4014).then(()=>n("Me")),guild:()=>Promise.all([n.e(6155),n.e(4331),n.e(8726)]).then(()=>n("lG")),arena:()=>Promise.all([n.e(9419),n.e(6155),n.e(8988)]).then(()=>n("uU")),anvil:()=>Promise.all([n.e(8206),n.e(9419),n.e(5108),n.e(4187),n.e(1346)]).then(()=>n("Zg")),forge:()=>Promise.all([n.e(8206),n.e(9419),n.e(5108),n.e(3944),n.e(5825)]).then(()=>n("rN")),storage:()=>Promise.all([n.e(8206),n.e(9419),n.e(5108),n.e(3944),n.e(941)]).then(()=>n("UJ")),tent:()=>Promise.all([n.e(8206),n.e(3944),n.e(8485)]).then(()=>n("IC")),magic:()=>Promise.all([n.e(8206),n.e(9419),n.e(5108),n.e(3944),n.e(5825)]).then(()=>n("rN")),shop:()=>Promise.all([n.e(8206),n.e(9419),n.e(5108),n.e(3944),n.e(5825)]).then(()=>n("rN")),chat:()=>Promise.all([n.e(8206),n.e(6155),n.e(6673)]).then(()=>n("N6")),board:()=>Promise.all([n.e(8206),n.e(2231),n.e(4906)]).then(()=>n("wC")),auction:()=>Promise.all([n.e(8206),n.e(9419),n.e(3944),n.e(1657)]).then(()=>n("S")),map:()=>Promise.all([n.e(9843),n.e(8631),n.e(5624),n.e(752),n.e(6078)]).then(()=>n("Bu")),news:()=>Promise.all([n.e(8206),n.e(2231)]).then(()=>n("MV"))},eC="lg:gst",eE="lg:ann:hid";class eD extends s.o{static properties={view:{state:!0},me:{state:!0},channel:{state:!0},route:{state:!0},channels:{state:!0},lazyFail:{state:!0},mailNew:{state:!0},heroLevel:{state:!0},settings:{state:!0},preview:{state:!0},pz:{state:!0},pzDone:{state:!0},pzReload:{state:!0},ann:{state:!0},annGone:{state:!0},annHid:{state:!0},lost:{state:!0},crossFor:{state:!0}};#tf=null;#i=new g.e(this);#tm=null;#tb=null;#eQ=null;#tv=!1;#ty=!1;#tx=!1;#tk=null;#t$=null;router=new O;#tS=null;#tM=new Map;#e7=0;#tq=new Set;constructor(){super(),this.view="loading",this.me=null,this.channel=null,this.route=this.router.route,this.channels=!1,this.lazyFail=!1,this.mailNew=null,this.heroLevel=null,this.crossFor=null,this.settings=!1,this.preview=function(){try{let e=localStorage.getItem(eC);return e&&o.r.includes(e)?e:null}catch{return null}}(),this.pz=null,this.pzDone=!1,this.pzReload=!1,this.ann=null,this.annGone=null,this.annHid=function(){try{let e=sessionStorage.getItem(eE);return h.D(e)?e:null}catch{return null}}(),this.lost=!1,this.router.on(e=>{this.#tA(e)})}createRenderRoot(){return this}connectedCallback(){super.connectedCallback(),this.#eQ=f.A(()=>{this.#tj()}),this.#tA(this.router.route)}disconnectedCallback(){this.#eQ?.(),this.#eQ=null,this.#tm?.stop(),this.#tm=null,this.#O?.(),this.#tb?.(),this.#tb=null,this.#t$?.remove(),this.#t$=null,super.disconnectedCallback()}#tC(){let e=this.pz;return e&&!e.on&&null!==e.warnAt?e.warnAt-(this.#tm?.skew??0):null}#tE(){let e=this.pz,t=this.#tC();return!!e&&(e.on||null!==t&&(this.pzDone||Date.now()>=t))}#tD(e){if(this.#tm)return;let t=y.$({paused:this.#i.bg}),n=new w.x(t,{bg:this.#i,recheck:async()=>{let e=await d.B();return e&&"down"!==e?e.pause??null:null}});this.#tm=n;let a=t.ready;t.on("post",()=>{this.#tf&&this.#tz(this.#tf)}),t.onOpen(()=>{a&&this.#tf&&this.#tz(this.#tf),a=!0}),n.onPause(e=>{this.#tP(e)}),n.onAnn(e=>{this.ann=e}),n.onOpenParts((e,t)=>{f.f({open:e,...t?{can:t}:{}})}),n.onShut(e=>{f.f({shut:e})}),n.onMe(()=>{this.#tN()}),n.hold(e.rev,e.can),X.J(!0),n.onWorld(e=>{if("main"!==e.id)return;X.w(e.rev);let t=this.querySelector("lg-tab-map");t&&"function"==typeof t.worldChanged&&t.worldChanged()}),e.pause&&n.apply(e.pause),e.ann&&n.applyAnn(e.ann),n.start(),this.#tb=function(e,t,n={}){let a=n.later??b.B,r=n.bg??null,i=null,s=!1,o=e=>{e!==s&&(s=e,t(e))},l=()=>{null!==i&&(a.clear(i),i=null)},h=()=>{null!==i||s||e.ready||r?.bg||(i=a.set(()=>{i=null,o(!0)},2e4))},u=()=>{l(),o(!1)},c=[e.onOpen(u),e.onClose(h)];return r&&c.push(r.watch(e=>{e?u():h()})),h(),()=>{for(let e of(l(),c))e()}}(t,e=>{this.lost=e},{bg:this.#i})}async #tO(){let e=await d.B();return e&&"down"!==e&&f.f({can:e.can,open:e.open}),e}async #t_(e){let t=u.b(y.a(e,Math.random));this.#O=()=>{t.cancel()};let n=await t.p;return n&&this.#i.bg?new Promise(e=>{let t=t=>{n(),e(t)},n=this.#i.watch(e=>{e||t(!0)});this.#O=()=>{t(!1)}}):n}#O=null;async #tN(){if(this.#ty){this.#tx=!0;return}this.#ty=!0;let e,t=0,n=0,a=!0;do this.#tx=!1,(e=await d.B())&&"down"!==e&&this.#tm?.stale(e.rev)&&++n<7&&(e="down"),"down"===e&&!this.#tv&&this.#tm&&(a=await this.#t_(++t));while(a&&!this.#tv&&this.#tm&&("down"===e||this.#tx))if(this.#ty=!1,this.#tv||!this.#tm||!e||"down"===e)return;if(this.me&&e.acc!==this.me.acc)return void location.reload();if(this.#tS=Promise.resolve(e),this.me=e,this.#tm.hold(e.rev,e.can),f.f({can:e.can,open:e.open}),e.access||this.#tL(),this.#tv)return;c.$(e.can,"style.preview")||(this.settings=!1),this.#H();let r=this.querySelector("lg-chat");r&&"function"==typeof r.reenter&&r.reenter()}#tj(){if(this.#tm){if(!f.w("play"))return void this.#tL();this.requestUpdate(),this.#tT(this.router.route)}}#tT(e){let t=m.F(e.win);return!!t&&(this.router.go({...e,win:null,rep:null,lot:null},"replace"),this.#tk=t,!0)}#tL(){this.#tv||(this.#tv=!0,this.#e7++,this.#tm?.stop(),this.#tm=null,this.#O?.(),this.#tb?.(),this.#tb=null,this.lost=!1,this.pz=null,this.pzReload=!1,this.ann=null,this.view="closed",y.$().pause())}#tP(e){let t=this.#tE();e.warnAt!==this.pz?.warnAt&&(this.pzDone=!1),this.pz=e,t&&!this.#tE()&&e.ver&&e.ver!==(document.querySelector('meta[name="legion-version"]')?.getAttribute("content")??"dev")&&(this.pzReload=!0)}#tF(){return"shell"!==this.view||P(this.route.tab)?null:this.route.channel??null}#tR(e){return e.id!==this.annHid&&(null===e.channel||e.channel===this.#tF())}#tI(){let e=this.ann;if(!e||!this.#tR(e))return null;let t=
+/* ---- block ---- */
+
+  .err { position: absolute; left: 50%; top: 24px; transform: translateX(-50%); max-width: calc(100% - 32px); margin: 0; padding: 10px 16px;
+    background: var(--gw-pat), var(--gw-bg); border: var(--gw-bw) solid var(--gw-line); border-radius: var(--gw-r); box-shadow: var(--gw-sh);
+    color: var(--gw-badtx); font: 600 15px/1.3 var(--gw-tx); text-align: center; }
+
+/* ---- block ---- */
+
+  .nw { position: absolute; left: 50%; top: 24px; transform: translateX(-50%); max-width: calc(100% - 32px); margin: 0; padding: 10px 16px;
+    pointer-events: none; background: var(--gw-pat), var(--gw-bg); border: var(--gw-bw) solid var(--gw-line); border-radius: var(--gw-r);
+    box-shadow: var(--gw-sh); color: var(--gw-ink); font: 600 15px/1.3 var(--gw-tx); text-align: center; z-index: 2; }

@@ -1,0 +1,19 @@
+} @keydown=…}>
+      <button type="button" role="menuitem" @click=…}>Написать</button>
+      <button type="button" role="menuitem" @click=…}>Позвать в чат</button>
+      <button type="button" role="menuitem" data-group ?disabled=… @click=…}>Позвать в группу</button>
+      <button type="button" role="menuitem" class=… data-drop=… ?disabled=…
+        @click=…,
+
+<!-- ===== fragment ===== -->
+
+<div class="gifts"><span>Подарки: … мон.</span><button type="button" class="btn mini" data-take ?disabled=…
+        @click=…,t=>
+
+<!-- ===== fragment ===== -->
+
+<span class="tail" aria-hidden="true"></span><div class="pop" id="fr-pop" role="dialog" aria-labelledby="fr-h" @pointerdown=…}>
+      <h2 id="fr-h" tabindex="-1">Друзья</h2>
+      <form class="invf" @submit=${t=>{t.preventDefault();let e=t.target,i=new FormData(e).get("nick"),n="string"==typeof i?i.trim():"";n&&this.#c({op:"ask",nick:n},t=>o.j({ok:!0,data:t},n)).then(t=>{t&&e.reset()})}}><input name="nick" placeholder="Ник на Twitch" aria-label="Ник - позвать в друзья" autocomplete="off" required maxlength="25">
+        <button type="submit" class="btn" ?disabled=…>Позвать</button></form>
+      <p class=${

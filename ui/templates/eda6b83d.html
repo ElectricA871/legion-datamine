@@ -1,0 +1,116 @@
+<div class="lvl"><div class="lvl-t"><b>Уровень …</b><span>…</span></div>
+      <div class="xp" role="progressbar" aria-label="Опыт гильдии" aria-valuemin="0" aria-valuemax="100" aria-valuenow=…><i data-p=…></i></div></div>
+
+<!-- ===== fragment ===== -->
+
+<li class="inv" data-inv=…>
+          <span class="who">…<span>Приглашение в <b>…</b><br><small>от …</small></span></span>
+          <span class="acts"><button type="button" class="btn mini" ?disabled=… @click=…}>Принять</button>
+            <button type="button" class="btn mini ghost" ?disabled=… @click=…,"Приглашение отклонено")}}>Отклонить</button></span></li>
+
+<!-- ===== fragment ===== -->
+
+:l.$}
+      <div class="newg">
+        <button type="button" class="btn" data-create aria-disabled=… @click=…:this.#g(i?
+
+<!-- ===== fragment ===== -->
+
+:l.$}
+        <p class="note sm">Если распустить гильдию, деньги не вернутся; новую можно будет создать через … ч.</p>
+        <div class="row"><button type="button" class="btn ghost" @click=…}>Отмена</button>
+          <button type="submit" class="btn price" data-create-ok ?disabled=…>Создать за <lg-coins short .n=…></lg-coins></button></div>
+      </form></div>
+
+<!-- ===== fragment ===== -->
+
+<button type="button" class="btn ghost see-back" data-back @click=…}>← К списку гильдий</button>
+      <div class="see"><aside class="banner" aria-label="Гильдия">…
+        <div class="bn"><h2>…</h2><p class="lvl-t"><b>Уровень …</b></p></div>
+        <ul class="bl">${s.leader?(0,l.q)
+
+<!-- ===== fragment ===== -->
+
+<form class="annb" data-ann @submit=…,"Объявление сохранено").then(e=>{e&&(this._annEdit=!1)})}}>
+          <div class="annh"><b>Объявление гильдии</b></div><textarea name="text" maxlength=… rows="3" aria-label="Объявление гильдии" placeholder="Что важно знать участникам (до 300 знаков)" .value=…></textarea>
+          <div class="row"><button type="submit" class="btn" ?disabled=…>Сохранить</button><button type="button" class="btn ghost" @click=…}>Отмена</button></div></form>
+
+<!-- ===== fragment ===== -->
+
+<div class="annb"><div class="annh"><b>Объявление гильдии</b>${s?(0,l.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="gm"><div class="ml">…</div>
+      <div class="mr">…
+        <div class="grid">${[...y].sort((e,t)=>Number(t.live)-Number(e.live)).map(e=>{let s="tasks"===e.k?
+
+<!-- ===== fragment ===== -->
+
+<li data-req=…>…
+          <span class="mn"><b>…</b><small class="mh"><span>… ур.</span><span>…</span><span title="Сила героя">⚔ …</span></small>
+          <small class="seen">заявка: …):"давно"}</small></span>
+          <span class="acts"><button type="button" class="btn mini" data-op="accept" ?disabled=… @click=…}>Принять</button>
+            <button type="button" class="btn mini bad" data-op="decline" ?disabled=… @click=…}>Отклонить</button></span></li>
+
+<!-- ===== fragment ===== -->
+
+<section data-set="open"><h3>Набор</h3><p>…</p>
+      <div class="row"><button type="button" class="btn" ?disabled=… @click=…,e.open?"Теперь - только по заявке":"Гильдия открыта для всех")}}>…</button></div>
+      <form class="row minl" @submit=…,
+
+<!-- ===== fragment ===== -->
+
+}
+        <div class="row"><button type="submit" class="btn" ?disabled=…>Сохранить</button><span class="note sm">Бесплатно, в любой момент.</span></div></form></section>
+
+<!-- ===== fragment ===== -->
+
+:l.$}
+      <form class="col" @submit=${e=>{e.preventDefault();let t=new FormData(e.target),s=D(t.get("name")).trim(),l=D(t.get("tag")).trim().toUpperCase(),i=$(s,l);i?this.#g(i,!0):this.#y("gRename",{name:s,tag:l},"Название и тег изменены")}}>
+        <label>Название <input name="name" maxlength="24" autocomplete="off" .value=…></label>
+        <label>Тег <input name="tag" maxlength="3" autocomplete="off" .value=… @input=…}></label>
+        <div class="row"><button type="submit" class="btn price" ?disabled=…>Сменить за <lg-coins short .n=…></lg-coins></button></div>
+        <p class="note sm">Раз в … дней. Деньги - с кошелька твоего героя.</p></form></section>
+
+<!-- ===== fragment ===== -->
+
+<section class="bad" data-set="leave"><h3>Выйти из гильдии</h3><p class="note">Вступить в другую гильдию можно будет через … минут.</p>
+        <div class="row"><button type="button" class="btn bad" data-leave ?disabled=… @click=…}>Выйти</button></div></section>
+
+<!-- ===== fragment ===== -->
+
+<div class="mask" @click=…}>
+      <div class="sub" role="dialog" aria-modal="true" aria-label=… data-sub=…><div class="subh"><h3>…</h3>
+        <button type="button" class="x" aria-label="Закрыть" @click=…}>×</button></div>
+        <div class="subb">…</div></div></div>
+
+<!-- ===== fragment ===== -->
+
+<form class="logf" role="search" autocomplete="off" @submit=${t=>{t.preventDefault();let s=t.target.querySelector("input"),l=(s?.value??"").replace(/\s+/g," ").trim().slice(0,40);if(l&&l.length<2){s?.setCustomValidity("Нужно хотя бы 2 буквы"),s?.reportValidity();return}s?.setCustomValidity(""),l!==e.q&&(this._log={...e,q:l},this.#w(!1))}}><input type="search" name="q" maxlength="40" placeholder="Поиск: ник, событие, название" aria-label="Поиск по журналу гильдии"
+        @input=…,this.#w(!1))}}><button type="submit" class="btn">Найти</button></form>
+      <div class="seg" role="tablist" aria-label="Журнал">${r.v.map(t=>(0,l.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="pane"><div class="tw"><div class="tl">…<div class="bn"><b>…</b>…</div>
+        <p class="note sm">Опыт гильдии - за задания участников.</p>
+        ${n?(0,l.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="mask" @click=…}>
+      <div class="box" role="dialog" aria-modal="true" aria-label="Запретить писать в чат гильдии"><b>Запретить писать в чат гильдии: …</b>
+        ${e.now?.muted?(0,l.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="mask" @click=…}>
+      <div class="box" role="alertdialog" aria-modal="true" aria-label=…><b>…</b><p>…</p>
+        ${e.need?(0,l.q)
+
+<!-- ===== fragment ===== -->
+
+:l.$}
+        <div class="row"><button type="button" class="btn ghost" @click=…}>Отмена</button>
+          <button type="button" class=${

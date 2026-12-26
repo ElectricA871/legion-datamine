@@ -1,0 +1,171 @@
+﻿### 05247410.js [soon]
+    .ore { margin-top: 10px; padding: 8px; border: var(--gw-soonbox-bd, 2px dashed var(--gw-sep)); border-radius: var(--gw-rc); background: var(--gw-soonbox, none);
+---
+### 05725cf6.js [скоро]
+точек не поставить",lead:"Группу ведёт лидер",fights:"Бои - скоро",toPack:"Идти к ней",show:"Показать"},B=["Сначала дойдите до места","Город пока закрыт","Здесь нет 
+---
+### 349d7000.js [Скоро]
+R=a("tGU");a("PP"),a("U9"),a("cs");let tY=[{id:"end",label:"Скоро конец"},{id:"cheap",label:"Дешевле"},{id:"dear",label:"Дороже"},{id:"new",label:"Новые"}],tI=String
+---
+### 349d7000.js [скоро]
+(t).padStart(2,"0");function t_(t,e){let a=t-e;return a<=0?"скоро":a>=36e5?`${Math.floor(a/36e5)} ч ${Math.floor(a%36e5/6e4)} мин`:`${tC(Math.floor(a/6e4))}:${tC(Mat
+---
+### 349d7000.js [скоро]
+floor(a%6e4/1e3))}`}function tS(t,e){let a=t-e;return a<=0?"скоро":a>=36e5?t_(t,e):`${String(Math.ceil(a/6e4))} мин`}let tj=[{id:"all",label:"Всё",slots:[]},{id:"wea
+---
+### 5d606fae.js [скоро]
+own-menu>`:i.$}}})},yw(t,e,s){var i=s("K"),o=s("jC");let n="скоро",l="с другого канала - только в оффлайн-сезоне",r=[{act:"profile",label:"Посмотреть профиль",off:n}
+---
+### 5d606fae.js [скоро]
+,this.updateComplete.then(()=>{let e={text:i??`${t.title} - скоро`,at:n};this._soon=e,g.u(1800).then(()=>{this._soon===e&&(this._soon=null)})})}#tG(t,e=!1){let s=thi
+---
+### 5d606fae.js [soon]
+({preventScroll:!0})},say:(t,e)=>{let s={text:t,at:e};this._soon=s,g.u(1800).then(()=>{this._soon===s&&(this._soon=null)})}});#x="";#$=null;#A=!1;#E=!1;#q=new l.e(t
+---
+### 5d606fae.js [soon]
+is.overlay=!1,this._fail=!1,this._full=!1,this._nw=!1,this._soon=null,this._show=K.A(120===V.V()),this.#q.watch(t=>{t?(this.#M?.s.keys.clear(),this.#b?.close()):thi
+---
+### 5d606fae.js [soon]
+ar(),this.#v.close());let s=this.renderRoot.querySelector(".soon")?.style,i=this._soon?.at;s&&i&&(s.setProperty("left",`${i[0]}px`),s.setProperty("top",`${i[1]}px`)
+---
+### 5d606fae.js [soon]
+etail:{ch:s,view:n}})),this.requestUpdate()}}#tS(t,e){this._soon=null,this.updateComplete.then(()=>{let s={text:t,at:e};this._soon=s,g.u(1800).then(()=>{this._soon=
+---
+### 5d606fae.js [soon]
+H.R(o.mark.k,o.mark.ok,this.#L?.matches??!1)}:null),this.#P.soon(n,l.moving),e.r.others(l.list),e.r.labels(this.#tN(n.z,o.hero,l.list)),e.r.draw(e.s.cam,r,o.level?{
+---
+### 5d606fae.js [soon]
+;let o=this.#M;if(!o)return;let n=A.x(o.s.cam,t.door);this._soon=null,this.updateComplete.then(()=>{let e={text:i??`${t.title} - скоро`,at:n};this._soon=e,g.u(1800)
+---
+### 5d606fae.js [soon]
+soon=null)})})}#tG(t,e=!1){let s=this.#M;if(!s)return;this._soon=null;let i=performance.now();if(this.#V.hold(s.s,i),!H.c(s.s,i))return void this.#tH(t);let o=k.A(s
+---
+### 5d606fae.js [soon]
+.#S.request()}#a(t,e,s=!1){let i=this.#M;if(!i)return;this._soon=null,this.#V.hold(i.s,performance.now());let o=A.y(i.s.cam,t,e),n=s?Y.O(this.#X,o,...Y.V(i.s.cam.z)
+---
+### 5d606fae.js [soon]
+this.#S.request()}#tJ(t,e){let s=this.#M;if(!s)return;this._soon=null,this.#v.close();let i=s.s,o=globalThis.devicePixelRatio||1;i.zoomLevel??=A.R(i.cam,o,"canvas"=
+---
+### 5d606fae.js [soon]
+this.#S.request()}#tQ(t,e){let s=this.#M;if(!s)return;this._soon=null,this.#v.close();let i=s.s;i.cam=A.N(i.cam,i.world,t,e),this.#S.request()}#tZ(t){let e=t.curren
+---
+### 5d606fae.js [soon]
+;return null!==l&&!!this.#v.open(l,[t,e],s,i.s.cam)&&(this._soon=null,!0)}#t8={handleEvent:t=>{if(!this.#M||(t.preventDefault(),!t.deltaY))return;let e=t.ctrlKey?Ma
+---
+### 6ad4c470.js [soon]
+,size:t}).then(e=>{this.#K.delete(s),e&&this.sync()}),null)}soon(e,t){this.#A.net()&&(t||e.x!==this.#$[0]||e.y!==this.#$[1])&&this.#G()}#G(){if(this.#N)return;let e
+---
+### a3b214ce.js [скоро]
+.fx).some(e=>!ey.has(e))&&s.push(t.name+(T(t)?"":" (в бою - скоро)"))}}let n=e_.map(([e,a,s])=>{let n,o=a(i,"archer"===(n=t.id)?"ranged":"mage"===n||"priest"===n?"ma
+---
+### a3b214ce.js [скоро]
+}><span class="lm"><span class="ln">${t.ru}<span class="lk">скоро</span></span></span></div>`;let a=t.part,i=this.#eW(e),s=eK.L(e.key,this._try??i.pick),n=eK.g(s,a),
+---
+### a3b214ce.js [скоро]
+ко твоё - надевается само. Новое покупается в Шатре города (скоро).</p>`}#S(e){return(0,r.q)`<section class="panel left" aria-label="Характеристики">${this.#eJ()}<di
+---
+### a3b214ce.js [soon]
+etBusy=!1}}#eZ(e,t){if(!t.part)return(0,r.q)`<div class="lr soon" slot=${"b"===t.at?r.$:t.at} data-soon=${t.ru}><span class="lm"><span class="ln">${t.ru}<span class
+---
+### b9567d3a.js [draft]
+height/t.offsetHeight||1)),t.scrollTop!==e}}let t2="lg-chat-drafts";class t4{#A=new Map;#D=null;#T;constructor(t=()=>sessionStorage){this.#T=t}get(t){return this.#A.
+---
+### b9567d3a.js [draft]
+pe:String},_lay:{state:!0},_fly:{state:!0},_tip:{state:!0},_draft:{state:!0},_fresh:{state:!0},_menu:{state:!0},_note:{state:!0},_side:{state:!0},_plus:{state:!0},_r
+---
+### b9567d3a.js [draft]
+h,globalThis.innerHeight),this._fly=!1,this._tip=null,this._draft="",this._fresh=0,this._menu=null,this._note=null,this._side=!1,this._plus=null,this._rmenu=null,thi
+---
+### b9567d3a.js [draft]
+his._lay.room,this._lay.open),this.#tf()),this.#W&&(t.has("_draft")||t.has("_re"))&&this.#J.set(this.#W,{t:this._draft,re:this._re})}update(t){if(this.#Q||this.#te.n
+---
+### b9567d3a.js [draft]
+his.#j,e=this.#W,i=t.open;i!==e&&(e&&this.#J.set(e,{t:this._draft,re:this._re}),this.#W=i,this.#t$=-1,this.#tv(!0),i&&(e||!this._draft)&&this.#tk(i))}#tk(t){let e=th
+---
+### b9567d3a.js [draft]
+alues())t.lost=!0;n.mods.w||(this._mw=null),!this.#W||this._draft||this._re||this.#tk(this.#W)}if(n.mods.c||(this._cmenu=!1),this.#tf(),("ci"===t||"cf"===t)&&this.#t
+---
+### b9567d3a.js [draft]
+).join(" ");return{t:r(s)>200?t.t:s,re:t.re??i}}(i?{t:this._draft,re:this._re}:this.#J.get(t.room),t.text,e,n);(this.#U.set(t.room,s.t.startsWith(o)?o:t.text),i)?(th
+---
+### b9567d3a.js [draft]
+n)&&this.#Y?.reload()}#tZ(t){t.preventDefault();let e=this._draft.trim();if(!e||!this.#Y||this.#j.waitUntil>Date.now())return;this.#j.error=null;let i=this._re&&this
+---
+### b9567d3a.js [draft]
+n)??0)}),this.#U.delete(this.#j.open),this._note=null,this._draft="",this._re=null,this.#t$=-1,this.#tv(!0),this.#tY(),this.#t_()}#tQ(t){let e,i=this.#j.open;if(t.s|
+---
+### b9567d3a.js [draft]
+.length>60?`${e.slice(0,59).join("")}…`:t.t}),room:i},this._draft=o,this._menu=null,this._note=null,this.updateComplete.then(()=>{let t=this.renderRoot.querySelector
+---
+### c19f3d69.js [soon]
+}>В город</button>`:t.town?(0,s.q)`<button class="btn ghost soon" slot="actions" type="button" aria-disabled="true" title="Переходы между городами - скоро">Скоро</b
+---
+### c19f3d69.js [draft]
+||!0===t;function C(t){return x(t)&&k(t.id)&&k(t.name)&&z(t.draft)&&_(t.c)&&M(t.ring)}function A(t){if(!x(t)||!k(t.id)||!k(t.name)||!z(t.draft)||!k(t.region)||!$(t.s
+---
+### df68757a.js [Скоро]
+e.hall.places){let e=this.#tk.more.get(t.n),s=this.#tq===t?"Скоро":e?"room"===t.kind?`Спят: ${String(e)}`:`+${String(e)}`:null;e&&"room"===t.kind&&(b=[t.box[2]-17,t.
+---
+### df68757a.js [скоро]
+own-menu>`:i.$}}})},yw(t,e,s){var i=s("K"),a=s("jC");let n="скоро",l="с другого канала - только в оффлайн-сезоне",r=[{act:"profile",label:"Посмотреть профиль",off:n}
+---
+### df68757a.js [soon]
+this.#Z?.r.level??0}get cam(){return this.#Z?.cam??null}get soonAt(){return this.#tq?.n??null}get heroPt(){return this.#Z?.hero??null}get crowdDrawn(){return this.#
+---
+### df68757a.js [soon]
+xt:s,lift:0,own:!0})}this.#t$.end(),this.#tm.end(),this.#to.soon(e.cam,f),this.#tF=p.length,this.#tO=p,this.#tC.drift(e.cam),this.#tN&&this.#eq(this.#tN);let v=e.ma
+---
+### e44aec9a.js [soon]
+s.#ta.set("me",e.pose.sw.arm)}let M=this.#tQ(i,g,y);this.#D.soon(i.cam,M.walking),this.#C.end();let $=this.#ts,_=$?.map??null;if(!_)for(let t of this.#D.of.values()
+---
+### ebf12ce4.js [draft]
+:e,rows:[],more:null,total:i,load:"load",busy:!1,fm:s?.fm??{draft:"",rdraft:"",err:null,rto:null,reqs:{},own:[]}}),S=t=>({...t,kids:(t.r2??[]).map(t=>({...t})),after
+---
+### ebf12ce4.js [draft]
+e}:${s}`;if(this.#e.has(r))return;let a=i.fm,o=("new"===e?a.draft:a.rdraft).trim(),l="rf"===e?a.rto:null,n=l?l.to.id:null;if(!o){a.err={form:e,text:"Напишите что-ниб
+---
+### ebf12ce4.js [draft]
+some(t=>t.id===c.id)||(a.own=[{...c},...a.own]),"new"===e?a.draft="":(a.rdraft="",a.rto=null);let u=this.store.get(s);u&&this.#k(u,c),this.requestUpdate()}#k(t,e){le
+---
+### ebf12ce4.js [draft]
+nc #T(t,e){let i=this.#n;i&&(i.fm.rto?.to.id!==e.id&&(i.fm.rdraft=""),i.fm.rto={root:t.id,to:e},i.fm.err?.form==="rf"&&(i.fm.err=null),this.requestUpdate(),await thi
+---
+### eda6b83d.js [скоро]
+&null!==this._req&&await this.#v(),!0}#k(e){this.#g(`${e} - скоро`)}async #q(e,t){if("join"===t){await this.#y("gJoin",{guild:e.id},`Ты вступил в гильдию \xab${e.nam
+---
+### eda6b83d.js [скоро]
+q)`<b class="gb-n">${s}</b>`:l.$:(0,l.q)`<span class="soon">скоро</span>`}</button>`})}</div></div></div>`}#G(e,t){let s=this._mem,i=m.K(t.role,"accept"),a=i?this._m
+---
+### eda6b83d.js [скоро]
+s.#M(e.m,t)}}>${t.label}${t.soon?(0,l.q)`<span class="soon">скоро</span>`:l.$}</button>`;return(0,l.q)`<div class="menu" role="menu" aria-label=${`Действия: ${e.m.ni
+---
+### eda6b83d.js [soon]
+правлено: ${e.nick}`:t.error,"down"===t||!t.ok);return}if(t.soon||!t.cmd)return void this.#k(t.label);if("gKick"===t.cmd&&!await this.#_({title:`Исключить ${e.nick}
+---
+### eda6b83d.js [soon]
+y:s,acts:function(e,t,s,l){let i=[{k:"prof",label:"Профиль",soon:!0}];if(s.hero===t||(i.push({k:"mail",label:"Написать письмо",soon:!0},{k:"group",label:"Позвать в 
+---
+### eda6b83d.js [soon]
+"button" class="btn ghost topbtn" aria-disabled="true" data-soon="tops" @click=${()=>{this.#k("Топы гильдии")}}>Топы гильдии <span class="soon">скоро</span></button
+---
+### eda6b83d.js [soon]
+?(0,l.q)`<b class="gb-n">${s}</b>`:l.$:(0,l.q)`<span class="soon">скоро</span>`}</button>`})}</div></div></div>`}#G(e,t){let s=this._mem,i=m.K(t.role,"accept"),a=i?
+---
+### eda6b83d.js [soon]
+=>{this.#M(e.m,t)}}>${t.label}${t.soon?(0,l.q)`<span class="soon">скоро</span>`:l.$}</button>`;return(0,l.q)`<div class="menu" role="menu" aria-label=${`Действия: $
+---
+### site.js [soon]
+l:"Поход",live:!1}];class el extends s.o{static properties={soon:{state:!0},badges:{attribute:!1},level:{attribute:!1},ch:{type:String},overlay:{attribute:!1},pause
+---
+### site.js [soon]
+ся",e),null))},this.#W);#eZ=null;constructor(){super(),this.soon="",this.badges={},this.level=null,this.ch="",this.overlay=!1,this.paused=!1,this.sceneFail=!1,this.
+---
+### site.js [soon]
+(this.ch,n)}#e3="";#e5=0;async say(e){let t=++this.#e5;this.soon="",await this.updateComplete,t===this.#e5&&(this.#e3=e,this.soon=er,u.u(1800).then(()=>{t===this.#e
+---
+### site.js [soon]
+g-open",{detail:{win:e.win},bubbles:!0,composed:!0})):(this.soon="",this.updateComplete.then(()=>{this.soon=e.win}))}render(){return(0,r.q)`${this.sceneFail?(0,r.q)
+---
+### site.js [soon]
+on===e.win&&(!e.live||this.#e6(e.win))?(0,r.q)`<span class="soon" role="status" @animationend=${()=>{this.soon=""}}>${this.#e6(e.win)??`${e.label} - скоро`}</span>`
+---

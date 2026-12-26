@@ -1,0 +1,113 @@
+
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 12px; padding: 7px 0;
+    border-bottom: 1px solid var(--gw-sep); }
+  .row:last-child { border-bottom: 0; }
+  .tx { display: grid; gap: 1px; flex: 1 1 9em; min-width: 0; }
+  .what { font: 400 14px/1.3 var(--gw-tx); color: var(--gw-ink); overflow-wrap: break-word; }
+  .when { font: 600 13px/1.2 var(--gw-tx); color: var(--gw-mute); }
+  .side { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 12px; flex: 0 1 auto; max-width: 100%; margin-left: auto; }
+  .amt { display: inline-flex; align-items: center; gap: 3px; font: 800 14px/1 var(--gw-tx); color: var(--gw-title); white-space: nowrap; --lg-coin-size: 15px; --lg-coin-gap: 6px; }
+  .amt.out { color: var(--gw-badtx, var(--gw-bad)); }
+  .thing { display: inline-flex; align-items: center; gap: 5px; font: 600 14px/1.2 var(--gw-tx); color: var(--gw-ink); white-space: nowrap; }
+  .thing.out { color: var(--gw-badtx, var(--gw-bad)); }
+  .thing .sg { font: 800 16px/1 var(--gw-num, var(--gw-tx)); min-width: .6em; text-align: center; }
+
+/* ---- block ---- */
+
+    :host { position: fixed; z-index: 60; pointer-events: none; width: ${240}px; }
+    :host(:not([shown])) { display: none; }
+    .tip { box-sizing: border-box; display: grid; gap: 4px; padding: 9px 12px; border: 3px solid var(--gw-line); border-radius: var(--gw-rc);
+      background: var(--gw-card); box-shadow: 0 4px 0 var(--gw-line); color: var(--gw-ink); font-size: 14px; line-height: 1.35; }
+    h4 { margin: 0; font: 700 15px/1.2 var(--gw-tx); color: var(--gw-title); }
+    p { margin: 0; }
+  
+/* ---- block ---- */
+
+  /* --gw-fs-up: how much larger the small texts (10-13 px) of the window are in a style; empty - as is */
+  .meter { margin-bottom: 12px; }
+  /* «Опыт» and the number sit lower so they do not overlap the card ornament */
+  .meter.xp { padding-top: 12px; }
+  .mk { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+  .mk span { font: 600 14px/1.2 var(--gw-tx); color: var(--gw-mute); }
+  .mk b { font: var(--gw-num-w, var(--gw-hdw, 400)) 14px/1.2 var(--gw-num, var(--gw-hd)); color: var(--gw-ink); }   /* number font is --gw-num */
+  /* bar: a track with a fill (scaleX); the knob sits at the fill end (left from --p, via CSSOM) */
+  .bar { position: relative; margin: 8px 14px 0 0; }
+  /* bar in a style box (e.g. a bath thermometer: a board with ticks, the ball on the left): background, border, radius, shadow,
+     box padding, ticks (::after above the box bottom), track height --gw-bar-h, knob place --gw-knob-x (empty: at the fill end) and
+     size --gw-knob-size; all empty gives the plain bar */
+  .bar { padding: var(--gw-bar-pad, 0); border: var(--gw-bar-box-bd, 0); border-radius: var(--gw-bar-box-r, 0); background: var(--gw-bar-box, none); box-shadow: var(--gw-bar-box-sh, none); }
+  .bar::after { content: ""; position: absolute; left: var(--gw-bar-tick-l, 0); right: var(--gw-bar-tick-r, 0); bottom: 3px; height: 6px; background: var(--gw-bar-ticks, none); pointer-events: none; }
+  /* bar knobs of the style: border, radius, track shadow, ragged fill end (clip-path), knob tilt */
+  /* track height --gw-bar-h, mask --gw-bar-mask (tally marks), the knob hides with --gw-knob: none */
+  .track { height: var(--gw-bar-h, 16px); -webkit-mask: var(--gw-bar-mask, none); mask: var(--gw-bar-mask, none); overflow: hidden; border: var(--gw-bar-bd, 3px solid var(--gw-line)); border-radius: var(--gw-bar-r, 999px); background: var(--gw-xpbg);
+    box-shadow: var(--gw-bar-sh, none); }
+  .track i { display: block; height: 100%; background: var(--gw-xp); transform-origin: left center; transform: scaleX(var(--p, 0)); clip-path: var(--gw-bar-clip, none); }
+  .bar.hp .track i { background: var(--gw-hp); }
+  .heal { margin: -4px 0 12px; font: 600 13px/1.2 var(--gw-tx); color: var(--gw-mute); }
+  .knob { position: absolute; top: var(--gw-knob-y, 50%); left: var(--gw-knob-x, calc(var(--p, 0) * 100%)); --lg-icon-size: var(--gw-knob-size, 28px); transform: translate(-50%, -50%); rotate: var(--gw-knob-tilt, 0deg); display: var(--gw-knob, inline-block); }
+  /* tile knobs of the style: gap, border and background of the whole grid (the gap background draws the line between tiles), border, background and radius of a tile */
+  dl.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gw-tiles-gap, 8px); margin: 0 0 12px; border: var(--gw-tiles-bd, 0);
+    border-radius: var(--gw-rc); background: var(--gw-tiles-bg, none); overflow: hidden; }
+  dl.tiles > div { display: grid; grid-template-areas: "t t" "i v"; grid-template-columns: auto auto; justify-content: center; align-items: center;
+    gap: 3px 6px; padding: 7px 7px 6px; border: var(--gw-tile-bd, 2px solid var(--gw-sep)); border-radius: var(--gw-tile-r, var(--gw-rc)); background: var(--gw-tile-bg, var(--gw-soft)); }
+  dl.tiles dt { grid-area: t; text-align: center; white-space: nowrap; letter-spacing: -.02em; font: 600 calc(12px + var(--gw-fs-up, 0px))/1.2 var(--gw-tx); color: var(--gw-mute); }
+  dl.tiles lg-icon { grid-area: i; --lg-icon-size: 26px; }
+  dl.tiles dd { grid-area: v; margin: 0; font: var(--gw-num-w, var(--gw-hdw, 400)) var(--gw-num-fs, 22px)/1.05 var(--gw-num, var(--gw-hd)); color: var(--gw-ink); }
+  .seg { display: flex; gap: var(--gw-seg-gap, 4px); padding: var(--gw-seg-pad, 4px); margin-bottom: 8px; border: var(--gw-seg-bd, 0); border-radius: var(--gw-rt);
+    background: var(--gw-seg-bg, var(--gw-chip)); overflow: hidden; }
+  .seg button { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; padding: 0 8px;
+    border: 2px solid transparent; border-radius: var(--gw-seg-r, var(--gw-rt)); background: transparent; color: var(--gw-ink); font: var(--gw-btw, 400) calc(13px + var(--gw-bt-up, 0px))/1 var(--gw-bt); cursor: pointer; }
+  /* keys: --gw-key|key-sh|key-on|key-on-sh, same as the hero window switches */
+  .seg button:not([aria-selected="true"]) { background: var(--gw-key, transparent); }
+  .seg button { box-shadow: var(--gw-key-sh, none); }
+  .seg button + button { box-shadow: var(--gw-seg-div, var(--gw-key-sh, none)); }
+  .seg button + button[aria-selected="true"] { box-shadow: var(--gw-key-on-sh, var(--gw-seg-div, none)); }
+  .seg button[aria-selected="true"]:first-child { box-shadow: var(--gw-key-on-sh, none); }
+  .seg button[aria-selected="true"] { background: var(--gw-sel-pat, none), var(--gw-key-on, var(--gw-sel)); color: var(--gw-on-sel); border-color: var(--gw-seg-sel-line, var(--gw-line)); }
+  /* button shape --gw-key-clip, case and letter spacing as in the tabs; empty keeps the plain look */
+  .seg button { clip-path: var(--gw-key-clip, none); text-transform: var(--gw-tab-case, none); letter-spacing: var(--gw-tab-ls, normal); }
+  .seg button[aria-disabled="true"] { cursor: default; color: var(--gw-mute); }
+  dl.rows { margin: 0; }
+  /* a stat has a tooltip (lg-stat-tip): help cursor */
+  [data-stat] { cursor: help; }
+  /* stat row knobs of the style: line under the row, dotted leader between name and number (::after), number font */
+  dl.rows > div { display: flex; align-items: baseline; gap: 0; padding: 5px 2px; border-bottom: var(--gw-row-bd, 2px dashed var(--gw-sep)); font-size: 14px; }
+  dl.rows > div::after { content: ""; order: 1; flex: 1 1 8px; min-width: 8px; margin: 0 8px; border-bottom: var(--gw-row-lead, 0 none); transform: translateY(-4px); }
+  dl.rows > div:last-child { border-bottom: 0; }
+  dl.rows dt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--gw-ink); font-weight: 600; }
+  dl.rows dd { order: 2; margin: 0; font: var(--gw-row-num, 700 14px/1.2 var(--gw-tx)); color: var(--gw-row-ink, inherit); }   /* number color is --gw-row-ink */
+  /* «Соц. рейтинг» («Скоро»): frame and background of the placeholder are style knobs (same as the «Рудная сумка») */
+  .soc { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 6px; width: 100%; min-height: 40px; margin-top: 8px;
+    padding: 6px 8px; border: var(--gw-soonbox-bd, 2px solid var(--gw-sep)); border-radius: var(--gw-rc); background: var(--gw-soonbox, var(--gw-soft)); color: var(--gw-mute);
+    font: 600 calc(13px + var(--gw-fs-up, 0px))/1.2 var(--gw-tx); }
+  /* «Ремёсла» tab */
+  .craft .ch b, .craft .ch .lv { white-space: nowrap; }
+  .craft .ch { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font: 700 14px/1.2 var(--gw-tx); color: var(--gw-ink); }
+  .craft .ch lg-icon { --lg-icon-size: 22px; }
+  .craft .ch .lv { margin-left: auto; font: var(--gw-num-w, var(--gw-hdw, 400)) 14px/1.2 var(--gw-num, var(--gw-hd)); color: var(--gw-title); }
+  .craft .soon { margin: 8px 0 0; font: 600 calc(12px + var(--gw-fs-up, 0px))/1.3 var(--gw-tx); color: var(--gw-mute); }
+  .jr-mini { display: grid; align-content: start; gap: 6px; min-height: 86px; margin-top: 12px; padding-top: 10px; border-top: var(--gw-jr-line, 2px dashed var(--gw-sep)); }
+  .jr-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .jr-h h3 { margin: 0; font: var(--gw-hdw, 400) var(--gw-jr-fs, 15px)/1.2 var(--gw-hd); color: var(--gw-title); -webkit-text-stroke-width: var(--gw-hd-stroke, 0); text-transform: var(--gw-hd-case, none); letter-spacing: var(--gw-hd-ls, normal); }
+  /* «Весь журнал»: a small style button (e.g. an oval banana sticker) */
+  .jr-h button { min-height: 28px; padding: 0 10px; border: var(--gw-sbtn-bd, 2px solid var(--gw-line)); border-radius: var(--gw-sbtn-r, var(--gw-rt));
+    background: var(--gw-sbtn, var(--gw-card)); box-shadow: var(--gw-sbtn-sh, none); rotate: var(--gw-sbtn-tilt, 0deg);
+    color: var(--gw-on-sbtn, var(--gw-ink)); font: var(--gw-btw, 400) calc(12px + var(--gw-jr-btn-up, var(--gw-bt-up, 0px)))/1 var(--gw-bt); cursor: pointer; text-transform: var(--gw-btn-case, none); letter-spacing: var(--gw-btn-ls, normal); }   /* case and letter spacing as on other buttons */
+  .jr-h button:hover { background: var(--gw-sbtn-hov, var(--gw-sbtn, var(--gw-card))); }
+  ol.jr { display: grid; margin: 0; padding: 0; list-style: none; }
+  ol.jr li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 6px; padding: 4px 0; border-bottom: 1px dashed var(--gw-sep); font: 600 calc(12px + var(--gw-fs-up, 0px))/1.3 var(--gw-tx); }
+  ol.jr .when { font-size: calc(11px + var(--gw-fs-up, 0px)); color: var(--gw-mute); }
+  ol.jr .what { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  ol.jr .amt { grid-column: 1 / -1; overflow-wrap: anywhere; font-weight: 700; color: var(--gw-title); }
+  ol.jr .amt.out { color: var(--gw-badtx); }
+
+/* ---- block ---- */
+}var S=a("I0"),z=a("r7"),j=a("Jr"),O=a("VO");a("e"),a("G"),a("pt"),a("Ju"),a("ph");var E=a("mY");a("PP");let C=[{id:"all",ru:"Все"},{id:"coins",ru:"Монеты"},{id:"items",ru:"Вещи"}];class P extends i.o{static properties={ch:{type:String},_kind:{state:!0},_rows:{state:!0},_next:{state:!0},_busy:{state:!0},_fail:{state:!0},_slow:{state:!0},_hold:{state:!0},_items:{state:!0},_capped:{state:!0}};static styles=[i.o.styles,E.a,r.A
+/* ---- block ---- */
+,eN=e=>{let t;if(!e)return null;let a=e.lastIndexOf(":");return(t=e.slice(0,a),ej.get(t))?.title?.[Number(e.slice(a+1))-1]??null};class eT extends i.o{static properties={ch:{type:String},nick:{type:String},hero:{attribute:!1},sub:{type:String},_d:{state:!0},_fail:{state:!0},_sel:{state:!0},_flt:{state:!0},_title:{state:!0},_pins:{state:!0},_more:{state:!0},_busy:{state:!0},_toast:{state:!0},_tip:{state:!0}};#g="";#D=new Set;constructor(){super(),this.ch="",this.nick="",this.hero=null,this.sub="ach",this._d=null,this._fail=!1,this._sel="all",this._flt="all",this._title=void 0,this._pins=null,this._more=!1,this._busy=!1,this._toast="",this._tip=null}refresh(){this.#i()}willUpdate(e){e.has("ch")&&this.ch&&this.#g!==this.ch&&(this.#g=this.ch,this.#i())}updated(){let e=this.renderRoot.querySelector(".flt .th"),t=this.renderRoot.querySelector('.flt button[aria-checked="true"]');e&&t&&(e.style.width=
+/* ---- block ---- */
+}};class eI extends i.o{static properties={sets:{attribute:!1},on:{attribute:!1},kind:{type:String},busy:{type:Boolean},note:{type:String},_sel:{state:!0},_edit:{state:!0},_want:{state:!0}};static styles=r.A
+/* ---- block ---- */
+}}customElements.get("lg-hero-sets")||customElements.define("lg-hero-sets",eI);var eV=a("x"),eK=a("cW");class eX extends i.o{static properties={on:{attribute:!1},owned:{attribute:!1},colors:{attribute:!1},pat:{type:Number},prem:{type:Number},gst:{type:String}};static styles=r.A
+/* ---- block ---- */
+,eQ=eJ("M7.75 2.5 4.25 6l3.5 3.5"),e0=eJ("M4.25 2.5 7.75 6l-3.5 3.5"),e1=[{part:"h",ru:"Шапка",at:"l"},{part:"r",ru:"Румянец",at:"l"},{part:"u",ru:"Аура",at:"l"},{part:"e",ru:"Глаза",at:"r"},{part:"m",ru:"Рот",at:"r"},{part:"g",ru:"Бородка",at:"r"},{part:"b",ru:"Форма",at:"b"},{part:"s",ru:"Цвет",at:"b"},{part:"c",ru:"Второй цвет",at:"b"}],e2=new Map,e5="Подожди - с этой вещью уже идёт действие";function e3(e){return e.composedPath().find(e=>e instanceof HTMLElement&&!!e.dataset.stat)??null}let e4=new Set(["monkeys"]);class e6 extends i.o{static properties={prem:{type:Number},open:{type:Boolean,reflect:!0},ch:{type:String},card:{attribute:!1},_tab:{state:!0},_narrow:{state:!0},_pane:{state:!0},_craft:{state:!0},_pick:{state:!0},_stip:{state:!0},_pending:{state:!0},_toast:{state:!0},_setBusy:{state:!0},_setNote:{state:!0},_vw:{state:!0},_try:{state:!0},_lookBusy:{state:!0},_lookSetBusy:{state:!0},_items:{state:!0},_jrOn:{state:!0},_skOn:{state:!0},_acOn:{state:!0},_acSub:{state:!0}};static styles=[i.o.styles,q,z.J,r.A

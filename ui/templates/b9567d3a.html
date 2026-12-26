@@ -1,0 +1,146 @@
+<div class="pan" role="dialog" aria-label=…
+        @keydown=…}
+        @pointerdown=${t=>{t.stopPropagation(),this._ncOpen&&!t.composedPath().some(t=>t instanceof HTMLElement&&(t.classList.contains("nk-pick")||t.classList.contains("nk-sel")))&&(this._ncOpen=!1)}} @click=…}>
+      <div class="hd"><b>…</b><button class="x" aria-label=… title=… @click=…}>×</button></div>
+      <section data-sec="view">
+        <h3>…</h3>
+        <label class="row" for="op">… <span class="val">…%</span></label>
+        <input id="op" type="range" min="50" max="100" step="5" .value=… @input=…)}}>
+        …
+        <div class="row">…</div>
+        <div class="seg" data-k="zoom">${tS.map(e=>(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+)}</div>
+        <div class="row">…</div>
+        <div class="seg th" data-k="theme">${Object.keys(tC).map(e=>(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+)}</div>
+        <div class="row">…</div>
+        <div class="seg" data-k="dens">${tz.map(e=>(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+)}</div>
+        <div class="row">…</div>
+        ………
+      </section>
+      <section data-sec="attn">
+        <h3>…</h3>
+        <div class="row">…</div>
+        <form class="wf" @submit=…}>
+          <input data-k="word" aria-label=… placeholder=… maxlength="40" autocomplete="off" .value=…
+            aria-describedby="werr-word" aria-invalid=…
+            @input=…}>
+          <button class="add" aria-label=… title=…>+</button>
+        </form>
+        <p class="werr" id="werr-word" role="status" aria-live="polite">…</p>
+        ${t.words.length?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+:n.$}
+        ……
+      </section>
+      <section data-sec="nick">
+        <h3>…</h3>
+        …
+      </section>
+      <button class="reset" @click=…)}}>…</button>
+    </div>
+
+<!-- ===== fragment ===== -->
+
+:n.$}
+      <div class="ra">
+        <button @click=…)}}>…</button>
+        ${t.room.startsWith("d:")?n.$:(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+<section class="modwin" role="dialog" tabindex="-1" aria-label=… @click=…}>
+      <header><h2>…</h2>
+        <button class="ib" aria-label=… title=… @click=…}>↻</button>
+        <button class="ib" aria-label=… title=… @click=…}>×</button></header>
+      <div class="mtabs">……</div>
+      ${t.err?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+)?.focus()})}}}>
+      <div class="mh">…</div>
+      <button role="menuitem" disabled title=…>…</button>
+      <button role="menuitem" @click=…}>…</button>
+      ${"d"!==r?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="menu pm" role="menu" @click=…}>
+      <div class="mh">…</div>
+      <form class="ln" @submit=…)}}>
+        <input aria-label=… placeholder=… maxlength="32" .value=… @input=…}}>
+        <button role="menuitem" class="ok" aria-label=… title=… ?disabled=…>+</button></form>
+      <div class="mh">…</div>
+      <form class="ln" @submit=…}>
+        <input aria-label=… placeholder=… maxlength="26" .value=… @input=…}}>
+        <button role="menuitem" class="ok" aria-label=… title=… ?disabled=…>➤</button></form>
+    </div>
+
+<!-- ===== fragment ===== -->
+
+<div class="menu" role="menu" @click=…}>
+      <div class="mh">…</div>
+      ${i.own?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+:n.$}
+      <button role="menuitem" class="bad" @click=…)}}>…</button>
+      <button role="menuitem" @click=…}>…</button>
+    </div>
+
+<!-- ===== fragment ===== -->
+
+} aria-label="Чаты"><div class="clip"><div class="list"
+        @pointermove=…} @pointerup=…}
+        @click=…}
+        @pointercancel=…} @touchmove=…,passive:!1}}>
+      …
+      ${o.length||i.moreDms?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+} role="dialog" aria-label=…
+        @lg-chat-cfg=…}
+        @lg-chat-cfg-close=…}
+        @pointermove=…} @pointerup=…} @pointercancel=…} @click=…}>
+      <header @pointerdown=…}>
+        <button class="ib wide" aria-label=… @pointerdown=…}
+          @click=…)}}>…</button>
+        <button class="ib side" aria-label=… @pointerdown=…} @click=…}>☰</button>
+        <h2>…</h2>
+        ${l?.kind==="p"?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+:n.$}
+        <button class="ib cfg" aria-label=… title=… aria-haspopup="dialog" aria-expanded=… @pointerdown=…}
+          @click=…}>⚙</button>
+        <button class="ib" aria-label=… @pointerdown=…} @click=…}>–</button>
+      </header>
+      <div class=…>
+        <div class=… @pointerenter=…} @pointermove=…}
+            @pointerleave=…}>
+          …
+        </div>
+        ${this._side?(0,n.q)
+
+<!-- ===== fragment ===== -->
+
+:n.$}
+        <div class="main">
+          <div class="feedbox">
+            <div class=${

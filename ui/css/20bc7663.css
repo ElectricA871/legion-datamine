@@ -1,0 +1,405 @@
+
+    :host { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 12px; }
+    .back { position: absolute; inset: 0; background: rgba(0, 0, 0, .55); }
+    .box { position: relative; display: grid; gap: 12px; width: min(380px, 100%); box-sizing: border-box; padding: 16px; border: 3px solid var(--gw-line);
+      border-radius: var(--gw-rc); background: var(--gw-panel-pat, none), var(--gw-card); box-shadow: 0 8px 0 rgba(0, 0, 0, .35); color: var(--gw-ink); }
+    h3 { margin: 0; font: var(--gw-hdw, 400) 20px/1.2 var(--gw-hd); color: var(--gw-title); text-transform: var(--gw-hd-case, none); letter-spacing: var(--gw-hd-ls, normal); }
+    .it { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: 12px; }
+    .it .ic { display: grid; place-items: center; width: 64px; height: 64px; box-sizing: border-box; border: 3px solid var(--gw-line); border-radius: var(--gw-rt); background: var(--gw-slot, var(--gw-soft)); }
+    .it b { font: 700 16px/1.25 var(--gw-tx); overflow-wrap: anywhere; }
+    .it small { display: block; color: var(--gw-mute); font: 600 14px/1.3 var(--gw-tx); }
+    .num { display: grid; grid-template-columns: repeat(2, 48px) minmax(0, 1fr) repeat(2, 48px); gap: 6px; }
+    .num button, .all { min-height: 48px; padding: 0; cursor: pointer; border: 2px solid var(--gw-line); border-radius: var(--gw-rt); background: var(--gw-soft); color: var(--gw-ink);
+      font: 800 15px/1 var(--gw-tx); }
+    .num button:disabled { opacity: .45; cursor: default; }
+    input { min-width: 0; min-height: 48px; padding: 0 8px; text-align: center; border: 2px solid var(--gw-line); border-radius: var(--gw-rb); background: var(--gw-in); color: var(--gw-on-in);
+      font: 800 20px/1 var(--gw-tx); font-variant-numeric: tabular-nums; }
+    input { -moz-appearance: textfield; appearance: textfield; }
+    input::-webkit-inner-spin-button, input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    input:focus-visible, .num button:focus-visible, .all:focus-visible { outline: 3px solid var(--gw-focus); outline-offset: 2px; }
+    .all { width: 100%; }
+    .tot { display: flex; align-items: center; justify-content: space-between; gap: 10px; font: 700 15px/1.2 var(--gw-tx); color: var(--gw-mute); --lg-coin-size: 20px; }
+    .tot lg-coins { font: var(--gw-hdw, 400) 18px/1 var(--gw-num, var(--gw-hd)); color: var(--gw-ink); }
+    .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+    .acts .btn { flex: 1 1 auto; min-height: 48px; }
+    .btn:disabled { opacity: .5; cursor: default; }
+    /* phone: a bottom sheet, full width */
+    @media (max-width: 480px) { :host { place-items: end stretch; padding: 0; } .box { width: 100%; border-radius: var(--gw-rc) var(--gw-rc) 0 0; padding: 16px 14px 20px; } }
+  
+/* ---- block ---- */
+
+    .room { --gw-st-wall: #2a221c; --gw-st-floor: #3a3028; --gw-st-rack: #1c1410; --gw-st-post: #6b4a2e; --gw-st-plank: #8a6038; --gw-st-plank-edge: #4a3020;
+      --gw-st-chest: #1e1612; --gw-st-chest-line: #5a3a24; --gw-st-plate: #f2e4c4; --gw-on-st-plate: #2b1d14; --gw-st-trim: #e8c77d;
+      --gw-st-desk: #5a3a24; --gw-st-desk-top: #7a5434; --gw-st-panel: #1e1612; --gw-st-ore: #3a2c22; --gw-st-bubble: #fff6dc; --gw-on-st-bubble: #2b1d14;
+      background: radial-gradient(ellipse 30% 34% at 86% 40%, rgba(255, 170, 60, .12), transparent 70%),
+        repeating-linear-gradient(0deg, rgba(0, 0, 0, .22) 0 3px, transparent 3px 46px), repeating-linear-gradient(90deg, rgba(0, 0, 0, .12) 0 3px, transparent 3px 110px), #2a221c; }
+    .room::after { background: repeating-linear-gradient(90deg, #3a3028 0 80px, #443930 80px 160px); box-shadow: inset 0 4px 0 #120c0a; }
+    svg.top .stone { fill: #8a7c68; } svg.top .joint { stroke: #5e5244; stroke-width: 2; } svg.top .rim { stroke: #120c0a; stroke-width: 4; }
+    svg.top .arch { fill: #2a221c; stroke: #120c0a; stroke-width: 3; } svg.top .key { fill: #b3a385; stroke: #120c0a; stroke-width: 2; }
+
+    svg.wall .blk { stroke: rgba(0, 0, 0, .28); stroke-width: 2; fill: none; }
+    svg.wall .niche { fill: #1a140f; stroke: #120c0a; stroke-width: 3; } svg.wall .vous { fill: none; stroke: #8a7c68; stroke-width: 12; stroke-dasharray: 16 3; }
+    svg.wall .amph { fill: #b5613a; stroke: #120c0a; stroke-width: 3; stroke-linejoin: round; } svg.wall .aband { stroke: #6e3418; stroke-width: 4; }
+    svg.wall .sack { fill: #c9ab78; stroke: #120c0a; stroke-width: 3; stroke-linejoin: round; } svg.wall .tie { stroke: #7a5a34; stroke-width: 3; }
+    svg.wall .pole { stroke: #6b4a2e; stroke-width: 6; stroke-linecap: round; } svg.wall .knob { fill: #e8c77d; stroke: #120c0a; stroke-width: 1.5; }
+    svg.wall .vex { fill: #9e1f2e; stroke: #120c0a; stroke-width: 3; stroke-linejoin: round; } svg.wall .fr { fill: none; stroke: #e8c77d; stroke-width: 4; stroke-dasharray: 3 3; }
+    svg.wall .spqr { fill: none; stroke: #e8c77d; stroke-width: 3; stroke-linejoin: round; }
+    svg.wall .brk { fill: #5d6670; stroke: #120c0a; stroke-width: 2; } svg.wall .lamp { fill: #b5613a; stroke: #120c0a; stroke-width: 2.5; }
+    svg.wall .flame { fill: #ffc84a; transform-box: fill-box; transform-origin: 50% 100%; animation: st-flick 1s ease-in-out infinite alternate; }
+    svg.wall .glow { fill: #ffb030; opacity: .16; animation: st-glow 2.4s ease-in-out infinite; }
+    @keyframes st-flick { 0% { transform: scale(.9, .82); } 100% { transform: scale(1.06, 1.1); } }
+    @keyframes st-glow { 0%, 100% { opacity: .1; } 50% { opacity: .22; } }
+    :host([paused]) svg.wall .flame, :host([paused]) svg.wall .glow { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { svg.wall .flame, svg.wall .glow { animation: none; } }
+
+    .rack { border-color: #6b4a2e; background: linear-gradient(rgba(0, 0, 0, .35), transparent 60px), #1c1410; box-shadow: inset 0 0 0 3px #120c0a, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.rtop .beam { fill: #6b4a2e; stroke: #120c0a; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.rtop .grain { stroke: #4a3020; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.rtop .brk, svg.rtop .riv { fill: #5d6670; stroke: #120c0a; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.rtop .card { fill: #c9ab78; stroke: #120c0a; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .stamp { fill: none; stroke: #9e1f2e; stroke-width: 3; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    /* crates of light pine: two dark slats, the rarity color is the crate rim */
+    .rack lg-hero-bag { --bag-no: #4a3020; --bag-en-tsh: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000, 0 0 4px #000; --gw-cell: linear-gradient(to bottom, transparent 0 31%, rgba(0, 0, 0, .14) 31% 34%, transparent 34% 66%, rgba(0, 0, 0, .14) 66% 69%, transparent 69%), #c9a06a;
+      --gw-cell-common: #7a5434; --gw-cell-r: 4px; --gw-cell-sh: 0 3px 0 rgba(0, 0, 0, .45);
+      --gw-cell-empty: rgba(0, 0, 0, .3); --gw-cell-empty-bd: 2px dashed rgba(201, 171, 120, .22); }
+
+    .chest { border-color: #5a3a24; background: linear-gradient(rgba(0, 0, 0, .3), transparent 50px), #1e1612; box-shadow: inset 0 0 0 3px #120c0a, inset 0 0 0 9px #7a5434, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.ctop .lid { fill: #7a5434; stroke: #120c0a; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.ctop .band { stroke: #5d6670; stroke-width: 6; vector-effect: non-scaling-stroke; }
+    svg.ctop .lock { fill: #c9973a; stroke: #120c0a; stroke-width: 2; vector-effect: non-scaling-stroke; } svg.ctop .key { fill: #120c0a; }
+
+    .desk { border-color: #120c0a; background: #5a3a24; }
+    svg.dtop .post, svg.dtop .arm { stroke: #c9973a; stroke-width: 5; stroke-linecap: round; } svg.dtop .knob { fill: #e8c77d; stroke: #120c0a; stroke-width: 2; }
+    svg.dtop .str { stroke: #8a6a3a; stroke-width: 1.5; } svg.dtop .pan { fill: #c9973a; stroke: #120c0a; stroke-width: 2.5; } svg.dtop .wt { fill: #5d6670; stroke: #120c0a; stroke-width: 2; }
+    svg.dtop .book { fill: #7a2a1e; stroke: #120c0a; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .page { fill: #f2e4c4; stroke: #120c0a; stroke-width: 1.5; }
+    svg.dtop .ln { stroke: #8a7a60; stroke-width: 1.5; } svg.dtop .quill { fill: #f6f0e0; stroke: #120c0a; stroke-width: 2; } svg.dtop .qs { stroke: #120c0a; stroke-width: 1.5; }
+    svg.coin .gold { fill: #f2c94c; stroke: #7a5414; stroke-width: 2; } svg.coin .box { fill: #6b4a2e; stroke: #120c0a; stroke-width: 3; }
+    svg.coin .band { stroke: #5d6670; stroke-width: 4; } svg.coin .lid { fill: #7a5434; stroke: #120c0a; stroke-width: 2.5; stroke-linejoin: round; }
+    svg.coin .lock { fill: #c9973a; stroke: #120c0a; stroke-width: 2; }
+    svg.dfront .pan { fill: #432c1a; stroke: #120c0a; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.dfront .riv { fill: #c9973a; stroke: #120c0a; stroke-width: 1; vector-effect: non-scaling-stroke; }
+    svg.dfront .emb { fill: none; stroke: #c9973a; stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+  
+/* ---- block ---- */
+
+    .room { --gw-st-wall: #2e1c24; --gw-st-floor: #3e2a30; --gw-st-rack: #24141a; --gw-st-post: #d77a9a; --gw-st-plank: #e7a3ba; --gw-st-plank-edge: #a85475;
+      --gw-st-chest: #24141a; --gw-st-chest-line: #c99a62; --gw-st-plate: #fff0e6; --gw-on-st-plate: #2b1d18; --gw-st-trim: #ffc2d4;
+      --gw-st-desk: #b0607e; --gw-st-desk-top: #e7a3ba; --gw-st-panel: #24141a; --gw-st-ore: #3e2a30; --gw-st-bubble: #fff4ec; --gw-on-st-bubble: #2b1d18;
+      background: radial-gradient(circle at 20px 20px, rgba(255, 194, 212, .07) 0 6px, transparent 7px) 0 0 / 60px 60px, #2e1c24; }
+    .room::after { background: repeating-linear-gradient(90deg, #3e2a30 0 60px, #4a3238 60px 120px); box-shadow: inset 0 4px 0 #2b1d18; }
+    svg.top .cv { fill: #d77a9a; } svg.top .paws { fill: #f2b2c6; opacity: .8; } svg.top .lace { stroke: #fff0e6; stroke-width: 4; stroke-dasharray: 2 5; }
+    svg.top .lobe { fill: #fff0e6; stroke: #2b1d18; stroke-width: 2; } svg.top .dot { fill: #d77a9a; }
+
+    svg.wall .str { fill: none; stroke: #ffc2d4; stroke-width: 2.5; } svg.wall .gfish { fill: #7ec8e3; stroke: #2b1d18; stroke-width: 2; }
+    svg.wall .gfish { transform-origin: 50% 0; animation: st-sway 4s ease-in-out infinite; }
+    svg.wall .shelf { fill: #e7a3ba; stroke: #2b1d18; stroke-width: 2.5; } svg.wall .brk { fill: #a85475; stroke: #2b1d18; stroke-width: 2; }
+    svg.wall .crate { fill: #e8cfa4; stroke: #2b1d18; stroke-width: 2.5; } svg.wall .slat { stroke: #b89668; stroke-width: 2; }
+    svg.wall .fishc { fill: #7ec8e3; stroke: #2b1d18; stroke-width: 1.8; }
+    svg.wall .jar { fill: rgba(255, 255, 255, .16); stroke: #2b1d18; stroke-width: 2.5; } svg.wall .lidj { fill: #d77a9a; stroke: #2b1d18; stroke-width: 2; }
+    svg.wall .treat { fill: #c98a4a; stroke: #2b1d18; stroke-width: 1.5; }
+    svg.wall .yarn { fill: #b98ae0; stroke: #2b1d18; stroke-width: 2; } svg.wall .yl { fill: none; stroke: #e4cdf6; stroke-width: 2; }
+    svg.wall .bask, svg.wall .sbask { fill: #c99a62; stroke: #2b1d18; stroke-width: 2.5; } svg.wall .weave, svg.wall .sweave { fill: none; stroke: #8a6232; stroke-width: 2; }
+    svg.wall .cat .body, svg.wall .cat .head { fill: #f0a050; stroke: #2b1d18; stroke-width: 2.5; stroke-linejoin: round; }
+    svg.wall .cat .eye, svg.wall .cat .tail { fill: none; stroke: #2b1d18; stroke-width: 2.5; stroke-linecap: round; }
+    svg.wall .cat { transform-box: fill-box; transform-origin: 50% 100%; animation: st-breathe 3.6s ease-in-out infinite; }
+    svg.wall .zz { fill: none; stroke: #fff0e6; stroke-width: 2.5; stroke-linejoin: round; animation: st-zz 3.6s ease-in-out infinite; }
+    @keyframes st-sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.2deg); } }
+    @keyframes st-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.015, 1.04); } }
+    @keyframes st-zz { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+    :host([paused]) svg.wall .gfish, :host([paused]) svg.wall .cat, :host([paused]) svg.wall .zz { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { svg.wall .gfish, svg.wall .cat, svg.wall .zz { animation: none; } }
+
+    .rack { border-color: #d77a9a; background: linear-gradient(rgba(0, 0, 0, .3), transparent 60px), #24141a; box-shadow: inset 0 0 0 3px #2b1d18, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.rtop .beam { fill: #d77a9a; stroke: #2b1d18; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.rtop .lace { stroke: #fff0e6; stroke-width: 3; stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; }
+    svg.rtop .dots { fill: #f2b2c6; } svg.rtop .card { fill: #fff0e6; stroke: #2b1d18; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .stamp { fill: #d77a9a; stroke: #2b1d18; stroke-width: 1; vector-effect: non-scaling-stroke; }
+    /* crates of cream wood with a blue fish slat, the rarity color is the crate rim */
+    .rack lg-hero-bag { --bag-no: #7a3a54; --bag-en-tsh: none; --gw-cell: linear-gradient(to bottom, transparent 0 74%, rgba(126, 200, 227, .35) 74% 80%, transparent 80%), linear-gradient(to bottom, transparent 0 40%, rgba(0, 0, 0, .1) 40% 43%, transparent 43%), #ecd3aa;
+      --gw-cell-common: #b0607e; --gw-cell-r: 8px; --gw-cell-sh: 0 3px 0 rgba(0, 0, 0, .45);
+      --gw-cell-empty: rgba(0, 0, 0, .28); --gw-cell-empty-bd: 2px dashed rgba(255, 194, 212, .25); }
+
+    .chest { border-color: #c99a62; background: repeating-linear-gradient(90deg, rgba(201, 154, 98, .06) 0 6px, transparent 6px 14px), #24141a;
+      box-shadow: inset 0 0 0 3px #2b1d18, inset 0 0 0 9px #8a6232, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.ctop .lid { fill: #c99a62; stroke: #2b1d18; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.ctop .weave { stroke: #8a6232; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.ctop .bow { fill: #d77a9a; stroke: #2b1d18; stroke-width: 2; vector-effect: non-scaling-stroke; } svg.ctop .knot { fill: #a85475; stroke: #2b1d18; stroke-width: 2; vector-effect: non-scaling-stroke; }
+
+    .desk { border-color: #2b1d18; background: #b0607e; }
+    svg.dtop .post, svg.dtop .arm { stroke: #e8c77d; stroke-width: 5; stroke-linecap: round; } svg.dtop .knob { fill: #d77a9a; stroke: #2b1d18; stroke-width: 1; }
+    svg.dtop .str { stroke: #a8885a; stroke-width: 1.5; } svg.dtop .pan { fill: #e8c77d; stroke: #2b1d18; stroke-width: 2.5; }
+    svg.dtop .fsh { fill: #7ec8e3; stroke: #2b1d18; stroke-width: 2; } svg.dtop .yarnd { fill: #b98ae0; stroke: #2b1d18; stroke-width: 2; }
+    svg.dtop .book { fill: #d77a9a; stroke: #2b1d18; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .page { fill: #fff0e6; stroke: #2b1d18; stroke-width: 1.5; }
+    svg.dtop .ln { stroke: #b89a8a; stroke-width: 1.5; } svg.dtop .pp { fill: #d77a9a; }
+    svg.coin .gold { fill: #f2c94c; stroke: #7a5414; stroke-width: 2; } svg.coin .box { fill: #f2b2c6; stroke: #2b1d18; stroke-width: 3; }
+    svg.coin .band { stroke: #d77a9a; stroke-width: 4; } svg.coin .ear { fill: #f2b2c6; stroke: #2b1d18; stroke-width: 2.5; stroke-linejoin: round; } svg.coin .lock { fill: #a85475; }
+    svg.dfront .pan { fill: #fff0e6; stroke: #2b1d18; stroke-width: 2; vector-effect: non-scaling-stroke; } svg.dfront .emb { fill: #d77a9a; }
+  
+/* ---- block ---- */
+
+    .room { --gw-st-wall: #3a2816; --gw-st-floor: #4e3620; --gw-st-rack: #1f160c; --gw-st-post: #a8b450; --gw-st-plank: #b8c25a; --gw-st-plank-edge: #5e6a22;
+      --gw-st-chest: #1f160c; --gw-st-chest-line: #c9a256; --gw-st-plate: #f3e6c4; --gw-on-st-plate: #2a1a12; --gw-st-trim: #ffd84a;
+      --gw-st-desk: #6e4a32; --gw-st-desk-top: #8f6a3c; --gw-st-panel: #1f160c; --gw-st-ore: #3a2816; --gw-st-bubble: #fff6dc; --gw-on-st-bubble: #2a1a12;
+      background: radial-gradient(ellipse 60% 70% at 50% 55%, rgba(255, 200, 110, .1), transparent 75%),
+        repeating-radial-gradient(ellipse 120% 90% at 50% 110%, rgba(0, 0, 0, .18) 0 3px, transparent 3px 44px), #3a2816; }
+    .room::after { background: repeating-linear-gradient(90deg, #4e3620 0 52px, #45301c 52px 104px); box-shadow: inset 0 4px 0 #2a1a12; }
+    svg.top .can { fill: #1f3a1c; } svg.top .moss { fill: #2f5a2a; stroke: #2a1a12; stroke-width: 1.2; }
+    svg.top .br { fill: #6e4a32; stroke: #2a1a12; stroke-width: 2.5; } svg.top .knot { fill: none; stroke: #4a2f1e; stroke-width: 2.5; }
+    svg.top .lv { fill: #3f8a3e; stroke: #2a1a12; stroke-width: 1.5; } svg.top .lv2 { fill: #2f7034; stroke: #2a1a12; stroke-width: 1.5; }
+    svg.top .vine { fill: none; stroke: #3c5a22; stroke-width: 3; stroke-linecap: round; } svg.top .vl { fill: #4f8a36; stroke: #2a1a12; stroke-width: 1; }
+    svg.top .cord { stroke: #2a1a12; stroke-width: 1.8; } svg.top .ban { fill: #ffd84a; stroke: #2a1a12; stroke-width: 1.4; stroke-linejoin: round; }
+    svg.top .sway { transform-origin: 50% 30%; animation: mk-sway 5s ease-in-out infinite; }
+
+    svg.wall .ring { fill: none; stroke: rgba(0, 0, 0, .24); stroke-width: 4; }
+    svg.wall .crate { fill: #d9b878; stroke: #2a1a12; stroke-width: 2.5; } svg.wall .slat { stroke: #8a6a3a; stroke-width: 2; }
+    svg.wall .bnn { fill: #ffd84a; stroke: #2a1a12; stroke-width: 1.6; stroke-linejoin: round; }
+    svg.wall .bask, svg.wall .pot { fill: #c9a256; stroke: #2a1a12; stroke-width: 2.5; stroke-linejoin: round; }
+    svg.wall .weave { fill: none; stroke: #8a6232; stroke-width: 1.8; }
+    svg.wall .coco, svg.wall .ccut { fill: #6e4a32; stroke: #2a1a12; stroke-width: 2.5; } svg.wall .eye { fill: #2a1a12; } svg.wall .cin { fill: #f3e6c4; }
+    svg.wall .pole { fill: #a8b450; stroke: #2a1a12; stroke-width: 2.5; } svg.wall .node { stroke: #4e5a1e; stroke-width: 3; }
+    svg.wall .lash { stroke: #7a5232; stroke-width: 3; stroke-linecap: round; }
+    svg.wall .mng { fill: #f08a2a; stroke: #2a1a12; stroke-width: 2; } svg.wall .fruit { fill: #c8322a; stroke: #2a1a12; stroke-width: 2; }
+    svg.wall .peg { fill: #6e4a32; stroke: #2a1a12; stroke-width: 2.5; }
+    svg.wall .mesh { fill: none; stroke: #e2c98e; stroke-width: 2; stroke-linecap: round; }
+    svg.wall .net { transform-box: view-box; transform-origin: 250px 20px; animation: mk-net 4.4s ease-in-out infinite; }
+    svg.wall .sack { fill: #b89a62; stroke: #2a1a12; stroke-width: 2.5; stroke-linejoin: round; } svg.wall .tie { stroke: #6e4a32; stroke-width: 3; stroke-linecap: round; }
+    @keyframes mk-sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(.25deg); } }
+    @keyframes mk-net { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    :host([paused]) svg.top .sway, :host([paused]) svg.wall .net { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { svg.top .sway, svg.wall .net { animation: none; } }
+
+    .rack { border-color: #a8b450; background: linear-gradient(rgba(0, 0, 0, .32), transparent 60px), #1f160c; box-shadow: inset 0 0 0 3px #2a1a12, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.rtop .pole { fill: #a8b450; stroke: #2a1a12; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .node { stroke: #4e5a1e; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.rtop .lash { stroke: #7a5232; stroke-width: 3; vector-effect: non-scaling-stroke; }
+    svg.rtop .leaf { fill: #3f8a3e; stroke: #2a1a12; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .plq { fill: #8a5a34; stroke: #2a1a12; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .stamp { fill: #ffd84a; stroke: #2a1a12; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+    /* banana crates of pale wood with a green slat, the rarity color is the crate rim */
+    .rack lg-hero-bag { --bag-no: #6e4a32; --bag-en-tsh: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000, 0 0 4px #000; --gw-cell: linear-gradient(to bottom, transparent 0 74%, rgba(80, 140, 60, .32) 74% 80%, transparent 80%), linear-gradient(to bottom, transparent 0 40%, rgba(0, 0, 0, .1) 40% 43%, transparent 43%), #e2c690;
+      --gw-cell-common: #8a5a34; --gw-cell-r: 6px; --gw-cell-sh: 0 3px 0 rgba(0, 0, 0, .45);
+      --gw-cell-empty: rgba(0, 0, 0, .3); --gw-cell-empty-bd: 2px dashed rgba(168, 180, 80, .3); }
+
+    .chest { border-color: #c9a256; background: repeating-linear-gradient(90deg, rgba(201, 162, 86, .07) 0 6px, transparent 6px 14px), #1f160c;
+      box-shadow: inset 0 0 0 3px #2a1a12, inset 0 0 0 9px #8a6232, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.ctop .lid { fill: #c9a256; stroke: #2a1a12; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.ctop .weave { stroke: #8a6232; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.ctop .band { stroke: #a8b450; stroke-width: 3; vector-effect: non-scaling-stroke; }
+    svg.ctop .leaf { fill: #3f8a3e; stroke: #2a1a12; stroke-width: 1.5; vector-effect: non-scaling-stroke; } svg.ctop .knot { fill: #6e4a32; stroke: #2a1a12; stroke-width: 2; vector-effect: non-scaling-stroke; }
+
+    .desk { border-color: #2a1a12; background: #6e4a32; }
+    svg.dtop .bam { fill: #a8b450; stroke: #2a1a12; stroke-width: 2; stroke-linejoin: round; } svg.dtop .bn { stroke: #4e5a1e; stroke-width: 2; }
+    svg.dtop .base { fill: #8a5a34; stroke: #2a1a12; stroke-width: 2; }
+    svg.dtop .str { stroke: #c9a256; stroke-width: 1.5; } svg.dtop .pan { fill: #6e4a32; stroke: #2a1a12; stroke-width: 2.5; }
+    svg.dtop .bnn { fill: #ffd84a; stroke: #2a1a12; stroke-width: 1.6; stroke-linejoin: round; }
+    svg.dtop .coco { fill: #8a5a34; stroke: #2a1a12; stroke-width: 2; } svg.dtop .eye { fill: #2a1a12; }
+    svg.dtop .book { fill: #4f9a42; stroke: #2a1a12; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .rib { stroke: #2f6a2a; stroke-width: 2.5; }
+    svg.dtop .ln { fill: none; stroke: #c8e6a0; stroke-width: 1.5; }
+    svg.coin .gold { fill: #ffd84a; stroke: #7a5414; stroke-width: 2; } svg.coin .shell { fill: #6e4a32; stroke: #2a1a12; stroke-width: 3; }
+    svg.coin .hair { stroke: #a87a4e; stroke-width: 1.6; stroke-linecap: round; } svg.coin .rim { stroke: #f3e6c4; stroke-width: 3; }
+    svg.dfront .pan { fill: #5a3a26; stroke: #2a1a12; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.dfront .emb { fill: #ffd84a; stroke: #2a1a12; stroke-width: 1; vector-effect: non-scaling-stroke; }
+  
+/* ---- block ---- */
+
+    .room { --gw-st-wall: #33261a; --gw-st-floor: #4a3826; --gw-st-rack: #22190f; --gw-st-post: #8a6038; --gw-st-plank: #b8915c; --gw-st-plank-edge: #6e4c2a;
+      --gw-st-chest: #22190f; --gw-st-chest-line: #a8784a; --gw-st-plate: #f5ecd6; --gw-on-st-plate: #2b2118; --gw-st-trim: #9ad06a;
+      --gw-st-desk: #7a5434; --gw-st-desk-top: #a8784a; --gw-st-panel: #22190f; --gw-st-ore: #4a3826; --gw-st-bubble: #fff4dc; --gw-on-st-bubble: #2b2118;
+      background: radial-gradient(ellipse 34% 30% at 50% 30%, rgba(255, 200, 110, .07), transparent 70%),
+        repeating-linear-gradient(0deg, rgba(255, 230, 180, .025) 0 2px, transparent 2px 7px),
+        repeating-linear-gradient(90deg, rgba(0, 0, 0, .24) 0 3px, transparent 3px 70px, rgba(0, 0, 0, .1) 70px 72px, transparent 72px 130px), #33261a; }
+    .room::after { background: radial-gradient(circle at 30% 40%, rgba(0, 0, 0, .18) 0 3px, transparent 4px) 0 0 / 46px 22px,
+      repeating-linear-gradient(115deg, rgba(232, 200, 110, .14) 0 2px, transparent 2px 11px), #4a3826; box-shadow: inset 0 4px 0 #2b2118; }
+
+    svg.top .pa { fill: #8a6038; } svg.top .pb { fill: #7a5434; } svg.top .nail { fill: #5e5a52; }
+    svg.top .straw { stroke: #e0c070; stroke-width: 4; stroke-dasharray: 6 3; } svg.top .hook { stroke: #c9a56a; stroke-width: 2.5; }
+    svg .twine { fill: none; stroke: #d8b468; stroke-width: 3; stroke-linejoin: round; }
+    svg .onion { fill: #c97a32; stroke: #2b2118; stroke-width: 1.6; stroke-linejoin: round; } svg .orib { fill: none; stroke: #8a4a18; stroke-width: 1.2; }
+    svg .garlic { fill: #f2e6cc; stroke: #2b2118; stroke-width: 1.6; stroke-linejoin: round; } svg .grib { fill: none; stroke: #b8a07a; stroke-width: 1.2; }
+    svg.top .herb { fill: #6ab040; stroke: #2b2118; stroke-width: 1.2; stroke-linejoin: round; }
+    svg.wall .sway { transform-box: fill-box; transform-origin: 50% 0; animation: st-sway 5s ease-in-out infinite; }
+    svg.wall .sway.s2 { animation-delay: -2s; }
+
+    svg.wall .hook { stroke: #c9a56a; stroke-width: 3; }
+    svg.wall .shelf { fill: #a8784a; stroke: #2b2118; stroke-width: 2.5; } svg.wall .brk { fill: #6e4c2a; stroke: #2b2118; stroke-width: 2; }
+    svg.wall .brine { fill: #9aa84a; opacity: .55; } svg.wall .pick { stroke: #4f7a2a; stroke-width: 7; stroke-linecap: round; }
+    svg.wall .jam { fill: #c23a4a; }
+    svg.wall .glass { fill: rgba(220, 240, 230, .12); stroke: #2b2118; stroke-width: 2.5; stroke-linejoin: round; }
+    svg.wall .shine { stroke: rgba(255, 255, 255, .45); stroke-width: 2.5; stroke-linecap: round; }
+    svg.wall .lid { fill: #c9a56a; stroke: #2b2118; stroke-width: 2; }
+    svg.wall .cloth { fill: #f5ecd6; stroke: #2b2118; stroke-width: 2; stroke-linejoin: round; } svg.wall .tie { stroke: #d8455a; stroke-width: 2.5; }
+    svg.wall .cab { fill: #9ad06a; stroke: #2b2118; stroke-width: 2; stroke-linejoin: round; } svg.wall .cabv { fill: none; stroke: #4f8a2e; stroke-width: 1.8; }
+    svg.wall .sack { fill: #c9a56a; stroke: #2b2118; stroke-width: 3; stroke-linejoin: round; } svg.wall .sackt { stroke: #7a5434; stroke-width: 4; stroke-linecap: round; }
+    svg.wall .patch { fill: #b08a52; } svg.wall .stitch { fill: none; stroke: #7a5434; stroke-width: 2; stroke-dasharray: 4 3; }
+    svg.wall .pot { fill: #b8864a; stroke: #2b2118; stroke-width: 2; } svg.wall .eye { stroke: #6e4c2a; stroke-width: 2; stroke-linecap: round; }
+    svg.wall .beet { fill: #8a2a4a; stroke: #2b2118; stroke-width: 2; } svg.wall .lf, svg .lf { fill: #6ab040; stroke: #2b2118; stroke-width: 1.4; stroke-linejoin: round; }
+    svg.wall .crate { fill: #c9a06a; stroke: #2b2118; stroke-width: 2.5; } svg.wall .slat { stroke: #8a6038; stroke-width: 2; }
+    @keyframes st-sway { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+    :host([paused]) svg.wall .sway { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { svg.wall .sway { animation: none; } }
+
+    .rack { border-color: #8a6038; background: linear-gradient(rgba(0, 0, 0, .32), transparent 60px), #22190f; box-shadow: inset 0 0 0 3px #2b2118, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.rtop .beam { fill: #8a6038; stroke: #2b2118; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.rtop .grain { stroke: #6e4c2a; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.rtop .nail { fill: #5e5a52; } svg.rtop .card { fill: #c9a56a; stroke: #2b2118; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .stitch { fill: none; stroke: #7a5434; stroke-width: 1.5; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+    svg.rtop .stamp { fill: #f08a2a; stroke: #2b2118; stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    svg.rtop .tops { stroke: #4f9a3a; stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+    /* crates of light pine: two dark slats and a green stencil band, the rarity color is the crate rim */
+    .rack lg-hero-bag { --bag-no: #6e4c2a; --bag-en-tsh: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000, 0 0 4px #000; --gw-cell: linear-gradient(to bottom, transparent 0 31%, rgba(0, 0, 0, .13) 31% 34%, transparent 34% 66%, rgba(0, 0, 0, .13) 66% 69%, transparent 69% 84%, rgba(106, 176, 64, .32) 84% 90%, transparent 90%), #d6b27a;
+      --gw-cell-common: #7a5434; --gw-cell-r: 4px; --gw-cell-sh: 0 3px 0 rgba(0, 0, 0, .45);
+      --gw-cell-empty: rgba(0, 0, 0, .3); --gw-cell-empty-bd: 2px dashed rgba(216, 180, 104, .24); }
+
+    .chest { border-color: #a8784a; background: repeating-linear-gradient(0deg, rgba(168, 120, 74, .08) 0 3px, transparent 3px 34px), #22190f;
+      box-shadow: inset 0 0 0 3px #2b2118, inset 0 0 0 9px #8a6038, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.ctop .lid { fill: #a8784a; stroke: #2b2118; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.ctop .slat { stroke: #6e4c2a; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.ctop .nail { fill: #5e5a52; } svg.ctop .rope { fill: none; stroke: #d8b468; stroke-width: 4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+    svg.ctop .tag { fill: #c9a56a; stroke: #2b2118; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.ctop .lf { vector-effect: non-scaling-stroke; }
+
+    .desk { border-color: #2b2118; background: #7a5434; }
+    svg.dtop .base { fill: #a8784a; stroke: #2b2118; stroke-width: 2; } svg.dtop .post, svg.dtop .arm { stroke: #c9973a; stroke-width: 5; stroke-linecap: round; }
+    svg.dtop .knob { fill: #e8c77d; stroke: #2b2118; stroke-width: 2; } svg.dtop .str { stroke: #8a6a3a; stroke-width: 1.5; }
+    svg.dtop .pan { fill: #c9973a; stroke: #2b2118; stroke-width: 2.5; } svg.dtop .wt { fill: #e8c77d; stroke: #2b2118; stroke-width: 2; }
+    svg.dtop .tom { fill: #e0483a; stroke: #2b2118; stroke-width: 2; }
+    svg.dtop .book { fill: #4f8a2e; stroke: #2b2118; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .page { fill: #f5ecd6; stroke: #2b2118; stroke-width: 1.5; }
+    svg.dtop .ln { stroke: #a8987a; stroke-width: 1.5; } svg.dtop .soil { fill: #6e4c2a; } svg.dtop .sprout { stroke: #4f9a3a; stroke-width: 2; }
+    svg.dtop .pkt { fill: #e8c77d; stroke: #2b2118; stroke-width: 2; stroke-linejoin: round; } svg.dtop .pkw { fill: #f08a2a; stroke: #2b2118; stroke-width: 1.5; }
+    svg.dtop .seed { fill: #6e4c2a; }
+    svg.coin .gold { fill: #f2c94c; stroke: #7a5414; stroke-width: 2; } svg.coin .bask { fill: #c9a56a; stroke: #2b2118; stroke-width: 2.5; stroke-linejoin: round; }
+    svg.coin .weave { stroke: #8a6a3a; stroke-width: 1.8; } svg.coin .rim { fill: #a8784a; stroke: #2b2118; stroke-width: 2; }
+    svg.dfront .pan { fill: #6a4628; stroke: #2b2118; stroke-width: 2; vector-effect: non-scaling-stroke; } svg.dfront .nail { fill: #c9a56a; }
+    svg.dfront .emb { fill: #f08a2a; stroke: #2b2118; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+    svg.dfront .tops { stroke: #6ab040; stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  
+/* ---- block ---- */
+
+    .room { --gw-st-wall: #2e3040; --gw-st-floor: #3a3a44; --gw-st-rack: #1a1420; --gw-st-post: #4a4f62; --gw-st-plank: #ff8a3d; --gw-st-plank-edge: #a84e1a;
+      --gw-st-chest: #1a1420; --gw-st-chest-line: #ff8a3d; --gw-st-plate: #fff0f6; --gw-on-st-plate: #1c1022; --gw-st-trim: #ffc83d;
+      --gw-st-desk: #4a4f62; --gw-st-desk-top: #5ad1ff; --gw-st-panel: #1a1420; --gw-st-ore: #3a3a44; --gw-st-bubble: #fff0f6; --gw-on-st-bubble: #1c1022;
+      background: radial-gradient(ellipse 34% 30% at 82% 18%, rgba(255, 95, 162, .16), transparent 70%),
+        radial-gradient(ellipse 40% 50% at 10% 55%, rgba(90, 209, 255, .07), transparent 70%),
+        repeating-linear-gradient(90deg, #2e3040 0 9px, #3a3d50 9px 12px, #262836 12px 16px, #2e3040 16px 22px); }
+    .room::after { background: radial-gradient(ellipse 80px 14px at 30% 50%, rgba(0, 0, 0, .3), transparent 70%),
+        repeating-linear-gradient(90deg, #3a3a44 0 120px, #34343e 120px 240px); box-shadow: inset 0 4px 0 #1c1022, inset 0 7px 0 #ffc83d; }
+    svg .ng { fill: none; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; opacity: .28; }
+    svg .nt { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    svg .nc { fill: none; stroke: #fff6fb; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+    svg .np { stroke: #ff5fa2; } svg .nc2 { stroke: #5ad1ff; }
+    svg .hzb { fill: #ffc83d; stroke: #1c1022; stroke-width: 2.5; } svg .hz { fill: #1c1022; }
+    svg .snk { fill: #ff8a3d; stroke: #1c1022; stroke-width: 2.5; stroke-linejoin: round; } svg .slid { fill: #ffa766; stroke: #1c1022; stroke-width: 2; }
+    svg .sst { fill: #fff0f6; }
+
+    svg.top .cor { fill: #6f7488; } svg.top .rdg { stroke: #4a4f62; stroke-width: 5; }
+    svg.top .ng { stroke-width: 9; } svg.top .nt { stroke-width: 3.5; } svg.top .nc { stroke-width: 1.2; }
+    svg.top .lace { fill: none; stroke: #fff0f6; stroke-width: 1.6; opacity: .8; }
+    svg.top .up { fill: #8fe33a; stroke: #1c1022; stroke-width: 2; stroke-linejoin: round; } svg.top .sole { fill: #fff0f6; stroke: #1c1022; stroke-width: 1.6; }
+    svg.top .hang { transform-origin: 50% 0; animation: st-sway 5s ease-in-out infinite; }
+    svg.top .tag { fill: #fff0f6; stroke: #1c1022; stroke-width: 2; stroke-linejoin: round; } svg.top .t42 { fill: none; stroke: #ff5fa2; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+    svg.wall .chain { stroke: #9a9fb2; stroke-width: 3; stroke-dasharray: 3 2; } svg.wall .sign { fill: #1a1420; stroke: #6f7488; stroke-width: 3; stroke-linejoin: round; }
+    svg.wall .snail { fill: #9a9fb2; } svg.wall .ng { stroke-width: 14; } svg.wall .nt { stroke-width: 5; } svg.wall .nc { stroke-width: 1.8; }
+    svg.wall .flick { animation: st-flick 7s steps(1) infinite; }
+    svg.wall .post { fill: #5ad1ff; stroke: #1c1022; stroke-width: 2.5; } svg.wall .hole { stroke: #1c1022; stroke-width: 3; stroke-dasharray: 3 9; opacity: .6; }
+    svg.wall .shelf { fill: #ff8a3d; stroke: #1c1022; stroke-width: 2.5; }
+    svg.wall .cb { fill: #c99b62; stroke: #1c1022; stroke-width: 2.5; stroke-linejoin: round; } svg.wall .tape { stroke: #e8d29a; stroke-width: 7; opacity: .85; }
+    svg.wall .st { fill: none; stroke: #1c1022; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
+    svg.wall .pal { fill: #b88a54; stroke: #1c1022; stroke-width: 2.5; } svg.wall .palb { fill: #8a6236; stroke: #1c1022; stroke-width: 2; }
+    svg.wall .wrap { stroke: #fff; stroke-width: 2; opacity: .25; }
+    @keyframes st-flick { 0%, 100% { opacity: 1; } 90% { opacity: .4; } 92% { opacity: 1; } 94% { opacity: .5; } 95% { opacity: 1; } }
+    @keyframes st-sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(.4deg); } }
+    :host([paused]) svg.wall .flick, :host([paused]) svg.top .hang { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { svg.wall .flick, svg.top .hang { animation: none; } }
+
+    .rack { border-color: #4a4f62; background: linear-gradient(rgba(90, 209, 255, .1), transparent 60px), #1a1420; box-shadow: inset 0 0 0 3px #1c1022, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.rtop .beam { fill: #6f7488; stroke: #1c1022; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.rtop .hz { fill: #ffc83d; }
+    svg.rtop .bolt { fill: #c9ccd8; stroke: #1c1022; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .card { fill: #c99b62; stroke: #1c1022; stroke-width: 2.5; vector-effect: non-scaling-stroke; } svg.rtop .ctape { fill: #e8d29a; opacity: .7; }
+    svg.rtop .stamp { fill: none; stroke: #1c1022; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    /* cardboard crates with a tape strip across the top, the rarity color is the crate rim */
+    .rack lg-hero-bag { --bag-no: #4a2c14; --bag-en-tsh: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000, 0 0 4px #000; --gw-cell: linear-gradient(to bottom, rgba(232, 210, 154, .7) 0 14%, rgba(0, 0, 0, .14) 14% 17%, transparent 17%), #c99b62;
+      --gw-cell-common: #6e4a24; --gw-cell-r: 3px; --gw-cell-sh: 0 3px 0 rgba(0, 0, 0, .45);
+      --gw-cell-empty: rgba(0, 0, 0, .3); --gw-cell-empty-bd: 2px dashed rgba(90, 209, 255, .22); }
+
+    .chest { border-color: #ff8a3d; background: linear-gradient(rgba(0, 0, 0, .3), transparent 50px), #1a1420;
+      box-shadow: inset 0 0 0 3px #1c1022, inset 0 0 0 9px #ff8a3d, 0 6px 0 rgba(0, 0, 0, .45); }
+    svg.ctop .lid { fill: #ff8a3d; stroke: #1c1022; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.ctop .band { fill: #1c1022; }
+    svg.ctop .swoosh { fill: #fff0f6; stroke: #1c1022; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+    svg.ctop .lab { fill: #fff0f6; stroke: #1c1022; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.ctop .l42 { fill: none; stroke: #ff5fa2; stroke-width: 2; stroke-linecap: round; vector-effect: non-scaling-stroke; } svg.ctop .ln { stroke: #9a9fb2; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+
+    .desk { border-color: #1c1022; background: #4a4f62; }
+    svg.dtop .scl { fill: #c9ccd8; stroke: #1c1022; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .plat { fill: #e6e8f0; stroke: #1c1022; stroke-width: 2.5; }
+    svg.dtop .lcd { fill: #12201a; stroke: #1c1022; stroke-width: 2; } svg.dtop .dig { fill: none; stroke: #8fe33a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    svg.dtop .btn { fill: #ff5fa2; stroke: #1c1022; stroke-width: 1.5; }
+    svg.dtop .lab { fill: #fff0f6; stroke: #1c1022; stroke-width: 1.5; }
+    svg.dtop .board { fill: #b88a54; stroke: #1c1022; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .paper { fill: #fff0f6; stroke: #1c1022; stroke-width: 1.5; }
+    svg.dtop .ln { stroke: #9a9fb2; stroke-width: 2; } svg.dtop .chk { fill: none; stroke: #8fe33a; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    svg.dtop .clip { fill: #c9ccd8; stroke: #1c1022; stroke-width: 2.5; } svg.dtop .ring { fill: none; stroke: #1c1022; stroke-width: 2; }
+    svg.dtop .stamp { fill: none; stroke: #ff5fa2; stroke-width: 2; opacity: .85; } svg.dtop .s42 { fill: none; stroke: #ff5fa2; stroke-width: 1.8; stroke-linecap: round; opacity: .85; }
+    svg.dtop .pen { fill: #5ad1ff; stroke: #1c1022; stroke-width: 1.8; stroke-linejoin: round; }
+    svg.coin .gold { fill: #ffc83d; stroke: #7a5414; stroke-width: 2; } svg.coin .box { fill: #6f7488; stroke: #1c1022; stroke-width: 3; }
+    svg.coin .lidb { fill: #9a9fb2; stroke: #1c1022; stroke-width: 2; } svg.coin .han { stroke: #1c1022; stroke-width: 4; stroke-linecap: round; }
+    svg.coin .c42 { fill: none; stroke: #ffc83d; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    svg.dfront .dia { stroke: #6f7488; stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+    svg.dfront .hzb { fill: #ffc83d; stroke: #1c1022; stroke-width: 2; vector-effect: non-scaling-stroke; } svg.dfront .hz { fill: #1c1022; }
+  
+/* ---- block ---- */
+
+    .room { --gw-st-wall: #1a1014; --gw-st-floor: #1a0c10; --gw-st-rack: #120a0e; --gw-st-post: #3a3036; --gw-st-plank: #4a3038; --gw-st-plank-edge: #6b1022;
+      --gw-st-chest: #140a0e; --gw-st-chest-line: #3a3036; --gw-st-plate: #efe3c8; --gw-on-st-plate: #2a0d14; --gw-st-trim: #ffc83d;
+      --gw-st-desk: #c8b89a; --gw-st-desk-top: #e6d8bc; --gw-st-panel: #140a0e; --gw-st-ore: #2a161e; --gw-st-bubble: #fff4ec; --gw-on-st-bubble: #2a0d14;
+      background: radial-gradient(ellipse 30% 36% at 88% 30%, rgba(255, 150, 50, .14), transparent 70%),
+        radial-gradient(ellipse 40% 30% at 50% 100%, rgba(255, 90, 26, .12), transparent 70%),
+        repeating-linear-gradient(0deg, rgba(0, 0, 0, .4) 0 3px, transparent 3px 50px),
+        repeating-linear-gradient(90deg, rgba(0, 0, 0, .3) 0 3px, transparent 3px 96px) 0 0 / 96px 100px,
+        repeating-linear-gradient(90deg, rgba(0, 0, 0, .3) 0 3px, transparent 3px 96px) 48px 50px / 96px 100px, #1a1014; }
+    .room::after { background: repeating-conic-gradient(#22121a 0 25%, #120a0e 0 50%) 0 0 / 64px 64px; box-shadow: inset 0 4px 0 #93182f; }
+    svg.top .stone { fill: #1c1218; } svg.top .rim { stroke: #93182f; stroke-width: 4; }
+    svg.top .vein, svg.wall .vein, svg.rtop .vein { fill: none; stroke: #93182f; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+    svg.top .vglow, svg.wall .vglow { fill: none; stroke: #ff8a2a; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; animation: sv-pulse 3s ease-in-out infinite; }
+    svg.top .arch { fill: #120a0e; stroke: #2a0d14; stroke-width: 3; } svg.top .skull { fill: #e6d8bc; stroke: #2a0d14; stroke-width: 1.5; } svg.top .eye { fill: #2a0d14; }
+
+    svg.wall .blk { stroke: rgba(0, 0, 0, .45); stroke-width: 2; fill: none; }
+    svg.wall .niche { fill: #0e070a; stroke: #2a0d14; stroke-width: 3; } svg.wall .vous { fill: none; stroke: #3a2a30; stroke-width: 12; stroke-dasharray: 18 3; }
+    svg.wall .shelf { fill: #3a3036; stroke: #2a0d14; stroke-width: 2; }
+    svg.wall .jar { fill: rgba(120, 220, 200, .16); stroke: #2a0d14; stroke-width: 2.5; stroke-linejoin: round; } svg.wall .jlid { fill: #7a6e76; stroke: #2a0d14; stroke-width: 1.5; }
+    svg.wall .soul, svg.dtop .soul { fill: #b8f4e4; opacity: .8; animation: sv-soul 3.4s ease-in-out infinite alternate; }
+    svg.wall .cof { fill: #2e1a20; stroke: #2a0d14; stroke-width: 3; stroke-linejoin: round; } svg.wall .cband { stroke: #5a4e56; stroke-width: 5; }
+    svg.wall .chain, svg.rtop .chain, svg.ctop .chain { fill: none; stroke: #8a7e86; stroke-width: 3; stroke-dasharray: 4 2; }
+    svg.wall .seal { fill: #93182f; stroke: #2a0d14; stroke-width: 2; } svg.wall .seye { fill: #2a0d14; }
+    svg.wall .brk { fill: #4a3a3e; stroke: #2a0d14; stroke-width: 2; } svg.wall .wax { fill: #efe3c8; stroke: #2a0d14; stroke-width: 2; }
+    svg.wall .flame, svg.dtop .flame { fill: #ffc83d; stroke: #ff6a1a; stroke-width: 1; transform-box: fill-box; transform-origin: 50% 100%; animation: sv-flick 1.1s ease-in-out infinite; }
+    svg.wall .f2 { animation-delay: -.5s; }
+    svg.wall .glow, svg.dtop .glow { fill: #ff9a2a; opacity: .16; animation: sv-glow 2.4s ease-in-out infinite; }
+    @keyframes sv-pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    @keyframes sv-flick { 0%, 100% { transform: scale(1, 1); } 30% { transform: scale(.88, 1.14); } 60% { transform: scale(1.08, .9); } }
+    @keyframes sv-glow { 0%, 100% { opacity: .1; } 50% { opacity: .24; } }
+    @keyframes sv-soul { 0% { opacity: .5; transform: translateY(2px); } 100% { opacity: .9; transform: translateY(-3px); } }
+    :host([paused]) svg .vglow, :host([paused]) svg .flame, :host([paused]) svg .glow, :host([paused]) svg .soul { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { svg .vglow, svg .flame, svg .glow, svg .soul { animation: none; } }
+
+    .rack { border-color: #3a3036; background: linear-gradient(rgba(147, 24, 47, .18), transparent 60px), #120a0e; box-shadow: inset 0 0 0 3px #2a0d14, 0 6px 0 rgba(0, 0, 0, .55); }
+    svg.rtop .beam { fill: #2a2228; stroke: #2a0d14; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.rtop .vein { stroke-width: 3; vector-effect: non-scaling-stroke; }
+    svg.rtop .chain { vector-effect: non-scaling-stroke; }
+    svg.rtop .riv { fill: #5a4e56; stroke: #2a0d14; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.rtop .sealc { fill: #93182f; stroke: #2a0d14; stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+    svg.rtop .sk { fill: #e6d8bc; stroke: #2a0d14; stroke-width: 1.5; vector-effect: non-scaling-stroke; } svg.rtop .eye, svg.ctop .eye { fill: #2a0d14; }
+    /* crates of ashen wood: two iron bands, the rarity color is the crate rim */
+    .rack lg-hero-bag { --bag-no: #5a1a08; --bag-en-tsh: 0 0 2px #000, 0 0 2px #000, 0 0 3px #000, 0 0 4px #000; --gw-cell: linear-gradient(to bottom, transparent 0 20%, rgba(42, 13, 20, .3) 20% 25%, transparent 25% 75%, rgba(42, 13, 20, .3) 75% 80%, transparent 80%), #c9b09a;
+      --gw-cell-common: #6b1022; --gw-cell-r: 3px; --gw-cell-sh: 0 3px 0 rgba(0, 0, 0, .55);
+      --gw-cell-empty: rgba(0, 0, 0, .35); --gw-cell-empty-bd: 2px dashed rgba(255, 120, 60, .22); }
+
+    .chest { border-color: #3a3036; background: linear-gradient(rgba(0, 0, 0, .35), transparent 50px), #140a0e; box-shadow: inset 0 0 0 3px #2a0d14, inset 0 0 0 9px #2e2228, 0 6px 0 rgba(0, 0, 0, .55); }
+    svg.ctop .lid { fill: #2e2228; stroke: #2a0d14; stroke-width: 3; vector-effect: non-scaling-stroke; } svg.ctop .band { stroke: #5a4e56; stroke-width: 6; vector-effect: non-scaling-stroke; }
+    svg.ctop .chain { vector-effect: non-scaling-stroke; }
+    svg.ctop .lock { fill: #93182f; stroke: #2a0d14; stroke-width: 2; vector-effect: non-scaling-stroke; } svg.ctop .sk { fill: #e6d8bc; stroke: #2a0d14; stroke-width: 1; vector-effect: non-scaling-stroke; }
+
+    .desk { border-color: #2a0d14; background: #c8b89a; }
+    svg.dtop .post, svg.dtop .arm { stroke: #c9973a; stroke-width: 5; stroke-linecap: round; } svg.dtop .knob { fill: #e6d8bc; stroke: #2a0d14; stroke-width: 1.5; }
+    svg.dtop .str { stroke: #8a6a3a; stroke-width: 1.5; } svg.dtop .pan { fill: #c9973a; stroke: #2a0d14; stroke-width: 2.5; } svg.dtop .wt { fill: #4a3a3e; stroke: #2a0d14; stroke-width: 2; }
+    svg.dtop .cwax { fill: #efe3c8; stroke: #2a0d14; stroke-width: 2; }
+    svg.dtop .book { fill: #1c1218; stroke: #2a0d14; stroke-width: 2.5; stroke-linejoin: round; } svg.dtop .page { fill: #efe3c8; stroke: #2a0d14; stroke-width: 1.5; }
+    svg.dtop .ln { stroke: #93182f; stroke-width: 1.5; } svg.dtop .quill { fill: #93182f; stroke: #2a0d14; stroke-width: 2; } svg.dtop .qs { stroke: #2a0d14; stroke-width: 1.5; }
+    svg.coin .gold { fill: #ffc83d; stroke: #7a3a08; stroke-width: 2; } svg.coin .box { fill: #2e1a20; stroke: #2a0d14; stroke-width: 3; }
+    svg.coin .band { stroke: #5a4e56; stroke-width: 4; } svg.coin .lid { fill: #2e2228; stroke: #2a0d14; stroke-width: 2.5; stroke-linejoin: round; }
+    svg.coin .lock { fill: #e6d8bc; stroke: #2a0d14; stroke-width: 1.5; } svg.coin .eye { fill: #2a0d14; }
+    svg.dfront .pan { fill: #a8987a; stroke: #2a0d14; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    svg.dfront .bone { stroke: #efe3c8; stroke-width: 5; stroke-linecap: round; } svg.dfront .bknob { fill: #efe3c8; stroke: #2a0d14; stroke-width: 1; vector-effect: non-scaling-stroke; }
+    svg.dfront .sk { fill: #efe3c8; stroke: #2a0d14; stroke-width: 1.5; vector-effect: non-scaling-stroke; } svg.dfront .eye { fill: #2a0d14; }
+  
+/* ---- block ---- */
+}};var tz=a("c");a("U9"),a("PP"),a("cs"),a("pt"),a("Ju"),a("OY");class tS extends r.o{static properties={heading:{type:String},ok:{type:String},max:{type:Number},from:{type:String},_n:{state:!0}};static styles=[r.o.styles,s.A

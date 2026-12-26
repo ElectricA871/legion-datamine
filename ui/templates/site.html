@@ -1,0 +1,30 @@
+<section class="wl-hero" aria-labelledby="wl-hero-h">
+      <h2 id="wl-hero-h">Каким будет твой герой</h2>
+      <p class="wl-lead">Нажми «Играть» у стримера - и на его канале появится твой герой</p>
+      <div class="wl-pic"><lg-hero-art .hero=… size="220" gst=…></lg-hero-art></div>
+      <ul class="wl-kit" aria-label="Стартовый набор: оружие каждого класса">${eu.X.map(e=>(0,r.q)
+
+<!-- ===== fragment ===== -->
+
+<div class="wl">
+      …
+      <section class="wl-pick" aria-labelledby="wl-pick-h">
+        <h2 id="wl-pick-h">Выбери стримера <small>самые большие отряды</small></h2>
+        …
+        <form class="wl-search" role="search" @submit=${e=>{e.preventDefault();let t=new FormData(e.target).get("q");this.#e9="string"==typeof t?t.trim().toLowerCase():"",this.#tt(!1)}}>
+          <input name="q" type="search" autocomplete="off" spellcheck="false" maxlength="25" placeholder="Нет твоего стримера? Найди по нику"
+            aria-label="Ник стримера">
+          <button class="btn ghost" type="submit">Найти</button>
+        </form>
+        …
+      </section>
+    </div>
+
+<!-- ===== fragment ===== -->
+
+<lg-window open compact heading=… @lg-close=…}>
+      <p class="who"><b>…</b><small>… ур. · …</small></p>
+      <div class="bar" role="progressbar" aria-label="Время на ответ"><i></i></div>
+      <button class="btn" slot="actions" type="button" ?disabled=… @click=…}>…</button>
+      <button class="btn ghost" slot="actions" type="button" ?disabled=… @click=…}>…</button>
+    </lg-window>

@@ -1,0 +1,17 @@
+
+    lg-window { --lg-win-w: 300px; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; margin: 4px 0 0; padding: 0 6px; }
+    dt { color: var(--gw-mute); }
+    dd { margin: 0; color: var(--gw-ink); }
+    .stars { color: var(--gw-title); letter-spacing: 2px; }
+    .stars i { font-style: normal; opacity: .3; }
+    /* owner tag sits on its color (--own), letters dark or light by contrast (--own-on, ink.ts inkOn) */
+    .tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: var(--gw-rb, 6px); font: 700 14px/1.4 var(--gw-tx);
+      color: var(--own-on, var(--gw-ink)); background: var(--own, var(--gw-chip)); }
+    .note { margin: 14px 6px 0; }
+    .btn[aria-disabled="true"] { opacity: .6; cursor: default; }
+  
+/* ---- block ---- */
+}}customElements.get("lg-map-card")||customElements.define("lg-map-card",G),i("iJ");var X=i("h4");let K=new WeakMap;class Q extends r.o{static properties={ch:{type:String},marks:{attribute:!1},pick:{type:Boolean,reflect:!0},_sel:{state:!0},_busy:{state:!0},_err:{state:!0}};static styles=[r.o.styles,s.A
+/* ---- block ---- */
+}}customElements.get("lg-map-cross")||customElements.define("lg-map-cross",Q);let tt=[],te="(max-width: 560px)",ti=new Map,ts=new Map;function tr(t){let e=ts.get(t);return e||(e=d.O(t).then(t=>"down"===t||"none"===t||"slow"in t?null:t),ts.set(t,e)),e}globalThis.addEventListener("lg-hero-view",t=>{let e=t.detail;"string"==typeof e?.ch&&e.view&&ts.set(e.ch,Promise.resolve(e.view))});class tl extends r.o{static properties={ch:{type:String},router:{attribute:!1},pick:{type:Boolean},_fail:{state:!0},_card:{state:!0},_here:{state:!0},_marks:{state:!0},_dist:{state:!0}};static styles=[r.o.styles,I.u,s.A

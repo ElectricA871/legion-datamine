@@ -1,0 +1,162 @@
+﻿DISTRICTS: 159
+edge    |Ярмарочный Край               |draft=True  |reg=kraj    |star=1|nat=meadow  |zone=outer |town=edge 'Рябинень'/village
+tower   |Чёрная башня                  |draft=True  |reg=kraj    |star=1|nat=blight  |zone=outer | spot=blacktower 'Чёрная башня'
+d02     |Дубрава Скитальцев            |draft=True  |reg=kraj    |star=1|nat=meadow  |zone=outer |town=d02 'Ключино'/village
+d03     |Дубрава Старой клятвы         |draft=True  |reg=kraj    |star=2|nat=meadow  |zone=outer |town=d03 'Медовогорье'/village
+d04     |Склоны Сломанного меча        |draft=True  |reg=kraj    |star=1|nat=meadow  |zone=outer |town=d04 'Рябиново'/village
+d05     |Дол Медведя                   |draft=True  |reg=kraj    |star=4|nat=meadow  |zone=outer | spot=stones 'Камни'
+d06     |Долина Охотников              |draft=True  |reg=kraj    |star=2|nat=meadow  |zone=outer |town=d06 'Краеград'/capital
+d07     |Нивы Ветров                   |draft=True  |reg=kraj    |star=2|nat=meadow  |zone=outer |town=d07 'Рябиногорье'/village
+tree    |Мировое Древо                 |draft=True  |reg=pushcha |star=1|nat=taiga   |zone=outer | spot=worldtree 'Мировое древо'
+d09     |Распадок Змея                 |draft=True  |reg=pushcha |star=4|nat=taiga   |zone=outer | spot=stones 'Камни'
+d10     |Глушь Шёпота                  |draft=True  |reg=pushcha |star=3|nat=forest  |zone=outer |town=d10 'Дубино'/town
+d11     |Урочище Змея                  |draft=True  |reg=pushcha |star=3|nat=forest  |zone=outer |town=d11 'Ельополье'/town
+d12     |Глушь Сломанного меча         |draft=True  |reg=pushcha |star=1|nat=taiga   |zone=outer |town=d12 'Моховье'/village
+d13     |Чаща Старой клятвы            |draft=True  |reg=pushcha |star=2|nat=forest  |zone=outer |town=d13 'Древоград'/capital
+d14     |Бор Стражей                   |draft=True  |reg=pushcha |star=3|nat=forest  |zone=outer |town=d14 'Соснополье'/town
+d15     |Бор Клятвы                    |draft=True  |reg=pushcha |star=2|nat=taiga   |zone=outer |town=d15 'Кедрогорье'/village
+d16     |Наст Предков                  |draft=True  |reg=predel  |star=2|nat=ice     |zone=outer |town=d16 'Инейград'/capital
+d17     |Пики Лиса                     |draft=True  |reg=predel  |star=3|nat=ice     |zone=outer |town=d17 'Снежовка'/town
+d18     |Мыс Камней                    |draft=True  |reg=predel  |star=2|nat=ice     |zone=outer |town=d18 'Стужовье'/village
+d19     |Торосы Ворона                 |draft=True  |reg=predel  |star=3|nat=ice     |zone=outer |town=d19 'Хладогорье'/town
+d20     |Ледник Странников             |draft=True  |reg=predel  |star=2|nat=ice     |zone=outer |town=d20 'Снежогорье'/village
+d21     |Мыс Теней                     |draft=True  |reg=predel  |star=1|nat=ice     |zone=outer |town=d21 'Инейище'/village
+d22     |Снега Огней                   |draft=True  |reg=predel  |star=1|nat=ice     |zone=outer |town=d22 'Хладополье'/village
+d23     |Пики Знахаря                  |draft=True  |reg=predel  |star=3|nat=ice     |zone=outer |town=d23 'Снежино'/town
+d24     |Ледник Кузнеца                |draft=True  |reg=predel  |star=3|nat=ice     |zone=outer |town=d24 'Хладск'/town
+d25     |Мыс Сломанного меча           |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d25 'Стужец'/town
+d26     |Снега Знахаря                 |draft=True  |reg=venec   |star=1|nat=ice     |zone=outer |town=d26 'Стужово'/village
+d27     |Наст Девяти костров           |draft=True  |reg=venec   |star=2|nat=ice     |zone=outer |town=d27 'Стужогорье'/village
+d28     |Ледник Легиона                |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d28 'Инейово'/town
+d29     |Торосы Отшельника             |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d29 'Ледополье'/town
+d30     |Снега Пастухов                |draft=True  |reg=venec   |star=2|nat=ice     |zone=outer |town=d30 'Хладоград'/capital
+d31     |Ледник Эха                    |draft=True  |reg=venec   |star=2|nat=ice     |zone=outer |town=d31 'Морозск'/village
+d32     |Пики Ветров                   |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d32 'Ледовка'/town
+d33     |Наст Сломанного меча          |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d33 'Стужище'/town
+d34     |Пики Оленя                    |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d34 'Инейовка'/town
+d35     |Перевал Охотников             |draft=True  |reg=venec   |star=3|nat=ice     |zone=outer |town=d35 'Морозогорье'/town
+d36     |Ледник Клятвы                 |draft=True  |reg=venec   |star=2|nat=ice     |zone=outer |town=d36 'Стужск'/village
+d37     |Стужа Девяти костров          |draft=True  |reg=venec   |star=2|nat=ice     |zone=outer |town=d37 'Ледище'/village
+d38     |Наст Белого коня              |draft=True  |reg=venec   |star=1|nat=ice     |zone=outer |town=d38 'Инейень'/village
+d39     |Перевал Огней                 |draft=True  |reg=hrebet  |star=5|nat=mount   |zone=inner |town=d39 'Гранитовка'/town
+d40     |Перевал Порогов               |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d40 'Каменино'/town
+d41     |Седловина Пастухов            |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d41 'Железогорье'/town
+d42     |Кряж Истоков                  |draft=True  |reg=hrebet  |star=5|nat=mount   |zone=inner |town=d42 'Гранитень'/town
+d43     |Скалы Пахарей                 |draft=True  |reg=hrebet  |star=5|nat=mount   |zone=inner |town=d43 'Кремнень'/town
+d44     |Седловина Изгнанников         |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d44 'Каменец'/town
+d45     |Седловина Клятвы              |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d45 'Рудово'/town
+d46     |Перевал Медведя               |draft=True  |reg=hrebet  |star=5|nat=mount   |zone=inner |town=d46 'Горино'/town
+d47     |Копи Семи ключей              |draft=True  |reg=hrebet  |star=5|nat=mount   |zone=inner |town=d47 'Кремнополье'/town
+d48     |Пики Вепря                    |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d48 'Гранитный Оплот'/capital
+d49     |Седловина Лиса                |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d49 'Гранитополье'/town
+d50     |Ущелье Бури                   |draft=True  |reg=hrebet  |star=5|nat=mount   |zone=inner |town=d50 'Горск'/town
+d51     |Пики Ворона                   |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d51 'Железино'/town
+d52     |Копи Странников               |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d52 'Гранитогорье'/town
+d53     |Седловина Белого коня         |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=inner |town=d53 'Гранитово'/town
+d54     |Долина Ворона                 |draft=      |reg=doly    |star=3|nat=meadow  |zone=outer |town=d54 'Ручейск'/capital
+d55     |Нивы Эха                      |draft=True  |reg=doly    |star=2|nat=meadow  |zone=outer |town=d55 'Ярень'/village
+d56     |Пустошь Старой клятвы         |draft=True  |reg=doly    |star=3|nat=meadow  |zone=outer |town=d56 'Клёнище'/town
+d57     |Долина Белого коня            |draft=      |reg=doly    |star=3|nat=meadow  |zone=outer |town=d57 'Медовень'/town
+d58     |Склоны Странников             |draft=True  |reg=doly    |star=4|nat=meadow  |zone=outer | spot=stones 'Камни'
+d59     |Долина девяти костров         |draft=      |reg=doly    |star=3|nat=meadow  |zone=outer |town=d59 'Клёнень'/town
+d60     |Заводи Лиса                   |draft=True  |reg=topi    |star=2|nat=swamp   |zone=outer |town=d60 'Тинистый Брод'/capital
+d61     |Мшары Ворона                  |draft=True  |reg=topi    |star=2|nat=swamp   |zone=outer |town=d61 'Топовье'/village
+d62     |Трясина Старой клятвы         |draft=True  |reg=topi    |star=1|nat=swamp   |zone=outer |town=d62 'Моховка'/village
+d63     |Зыбь Мельника                 |draft=True  |reg=topi    |star=3|nat=swamp   |zone=outer |town=d63 'Мохово'/town
+d64     |Гать Изгнанников              |draft=True  |reg=topi    |star=2|nat=swamp   |zone=outer |town=d64 'Гнилино'/village
+d65     |Заводи Теней                  |draft=True  |reg=topi    |star=1|nat=swamp   |zone=outer |town=d65 'Ряскень'/village
+d66     |Зыбь Семи ключей              |draft=True  |reg=topi    |star=3|nat=swamp   |zone=outer |town=d66 'Камышогорье'/town
+d67     |Зыбь Изгнанников              |draft=True  |reg=topi    |star=3|nat=swamp   |zone=outer |town=d67 'Ряскино'/town
+d68     |Гать Лиса                     |draft=True  |reg=topi    |star=1|nat=swamp   |zone=outer |town=d68 'Ряскогорье'/village
+d69     |Заводи Странников             |draft=True  |reg=topi    |star=2|nat=swamp   |zone=outer |town=d69 'Тиновье'/village
+d70     |Заводи Отшельника             |draft=True  |reg=topi    |star=1|nat=swamp   |zone=outer |town=d70 'Мохище'/village
+d71     |Заводи Ворона                 |draft=True  |reg=topi    |star=1|nat=swamp   |zone=outer |town=d71 'Камышец'/village
+d72     |Топь Вепря                    |draft=True  |reg=topi    |star=2|nat=swamp   |zone=outer |town=d72 'Гниловка'/village
+d73     |Топь Кузнеца                  |draft=True  |reg=topi    |star=3|nat=swamp   |zone=outer |town=d73 'Гнилово'/town
+d74     |Гать Отшельника               |draft=True  |reg=topi    |star=2|nat=swamp   |zone=outer |town=d74 'Топище'/village
+volcano |Огненная Гора                 |draft=True  |reg=vyzhzh  |star=4|nat=ash     |zone=outer | spot=volcano 'Вулкан'
+d76     |Шлаки Предков                 |draft=True  |reg=vyzhzh  |star=1|nat=ash     |zone=outer |town=d76 'Пеплень'/village
+d77     |Огненные поля Бури            |draft=True  |reg=vyzhzh  |star=3|nat=ash     |zone=outer |town=d77 'Чадск'/town
+d78     |Гарь Туманов                  |draft=True  |reg=vyzhzh  |star=1|nat=ash     |zone=outer |town=d78 'Дымино'/village
+d79     |Пустошь Охотников             |draft=True  |reg=vyzhzh  |star=1|nat=ash     |zone=outer |town=d79 'Гарогорье'/village
+d80     |Лавовые склоны Эха            |draft=True  |reg=vyzhzh  |star=3|nat=ash     |zone=outer |town=d80 'Гарск'/town
+d81     |Огненные поля Изгнанников     |draft=True  |reg=vyzhzh  |star=2|nat=ash     |zone=outer |town=d81 'Чадовка'/village
+d82     |Гарь Лиса                     |draft=True  |reg=vyzhzh  |star=2|nat=ash     |zone=outer |town=d82 'Углино'/village
+d83     |Пустошь Сломанного меча       |draft=True  |reg=vyzhzh  |star=2|nat=ash     |zone=outer |town=d83 'Чадец'/village
+d84     |Шлаки Сломанного меча         |draft=True  |reg=vyzhzh  |star=3|nat=ash     |zone=outer |town=d84 'Углище'/town
+d85     |Пустошь Оленя                 |draft=True  |reg=vyzhzh  |star=1|nat=ash     |zone=outer |town=d85 'Ржавовье'/village
+d86     |Лавовые склоны Бури           |draft=True  |reg=vyzhzh  |star=3|nat=ash     |zone=outer |town=d86 'Гарище'/town
+d87     |Гарь Сокола                   |draft=True  |reg=vyzhzh  |star=2|nat=ash     |zone=outer |town=d87 'Пеплогорск'/capital
+d88     |Пустошь Девяти костров        |draft=True  |reg=vyzhzh  |star=1|nat=ash     |zone=outer |town=d88 'Углополье'/village
+abyss   |Алый Разлом                   |draft=True  |reg=more    |star=4|nat=ash     |zone=inner | spot=abyss 'Бездна'
+d90     |Гавань Волков                 |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d90 'Волновье'/town
+d91     |Гавань Сокола                 |draft=True  |reg=more    |star=4|nat=coast   |zone=inner |town=d91 'Рыбище'/town
+d92     |Отмели Эха                    |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d92 'Якорище'/town
+d93     |Плёсы Ведьмы                  |draft=True  |reg=more    |star=4|nat=coast   |zone=inner |town=d93 'Чайковье'/town
+d94     |Отмели Дозора                 |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d94 'Прибрище'/town
+d95     |Гавань Вепря                  |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d95 'Рыбец'/town
+d96     |Бухта Шёпота                  |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d96 'Чайково'/town
+d97     |Плёсы Огней                   |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d97 'Солеград'/capital
+d98     |Плёсы Бури                    |draft=True  |reg=more    |star=5|nat=coast   |zone=inner |town=d98 'Чайкогорье'/town
+d99     |Мыс Кузнеца                   |draft=True  |reg=more    |star=4|nat=coast   |zone=inner |town=d99 'Чайкец'/town
+throne  |Престольный Берег             |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=throne 'Престольград'/grand
+burnt   |Сожжённый город               |draft=True  |reg=serdce  |star=5|nat=ruin    |zone=inner | spot=burnt 'Выжженное место'
+d102    |Холмы Медведя                 |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d102 'Заровка'/town
+d103    |Поля Пахарей                  |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d103 'Клёново'/town
+d104    |Склоны Королей                |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d104 'Ольхогорье'/town
+d105    |Брод Курганов                 |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d105 'Берёзово'/town
+d106    |Дол Камней                    |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d106 'Медовище'/town
+d107    |Поля Змея                     |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d107 'Зарень'/town
+d108    |Долина Стражей                |draft=True  |reg=serdce  |star=5|nat=meadow  |zone=inner |town=d108 'Ключовка'/town
+d109    |Солончак Порогов              |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer |town=d109 'Песчск'/village
+pyramids|Долина Пирамид                |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer | spot=pyramids 'Пирамиды'
+bones   |Кости Великана                |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer | spot=bones 'Кладбище костей'
+d112    |Каньон Ветров                 |draft=True  |reg=peski   |star=1|nat=desert  |zone=outer |town=d112 'Сухополье'/village
+d113    |Плато Камней                  |draft=True  |reg=peski   |star=1|nat=desert  |zone=outer |town=d113 'Соляновье'/village
+d114    |Оазис Белого коня             |draft=True  |reg=peski   |star=3|nat=desert  |zone=outer |town=d114 'Солянино'/town
+d115    |Барханы Сокола                |draft=True  |reg=peski   |star=1|nat=desert  |zone=outer |town=d115 'Песчово'/village
+d116    |Барханы Скитальцев            |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer |town=d116 'Знойогорье'/village
+d117    |Пески Теней                   |draft=True  |reg=peski   |star=3|nat=desert  |zone=outer |town=d117 'Зноебор'/capital
+d118    |Дюны Бури                     |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer |town=d118 'Песчище'/village
+d119    |Оазис Туманов                 |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer |town=d119 'Сухец'/village
+d120    |Плато Ведьмы                  |draft=True  |reg=peski   |star=3|nat=desert  |zone=outer |town=d120 'Сухск'/town
+d121    |Каньон Стражей                |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer |town=d121 'Солянополье'/village
+d122    |Дюны Клятвы                   |draft=True  |reg=peski   |star=2|nat=desert  |zone=outer |town=d122 'Знойовка'/village
+d123    |Пески Мельника                |draft=True  |reg=peski   |star=3|nat=desert  |zone=outer |town=d123 'Жарск'/town
+d124    |Плато Скитальцев              |draft=True  |reg=peski   |star=1|nat=desert  |zone=outer |town=d124 'Песчень'/village
+d125    |Пески Старой клятвы           |draft=True  |reg=peski   |star=1|nat=desert  |zone=outer |town=d125 'Жарец'/village
+d126    |Чаща Отшельника               |draft=True  |reg=sredina |star=4|nat=forest  |zone=outer | spot=stones 'Камни'
+d127    |Дебри Совы                    |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d127 'Дубец'/town
+d128    |Дебри Камней                  |draft=True  |reg=sredina |star=2|nat=forest  |zone=outer |town=d128 'Медвежогорье'/village
+d129    |Роща Лиса                     |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d129 'Перекрёсток'/capital
+d130    |Урочище Отшельника            |draft=True  |reg=sredina |star=2|nat=forest  |zone=outer |town=d130 'Мохино'/village
+d131    |Лесная падь Бури              |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d131 'Вязск'/town
+d132    |Глушь Мельника                |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d132 'Лисень'/town
+d133    |Пуща Вепря                    |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d133 'Тёрнополье'/town
+d134    |Бор Совы                      |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d134 'Дубск'/town
+d135    |Опушка Легиона                |draft=True  |reg=sredina |star=2|nat=forest  |zone=outer |town=d135 'Тёрногорье'/village
+d136    |Лесная падь Тишины            |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d136 'Дубовка'/town
+d137    |Урочище Дозора                |draft=True  |reg=sredina |star=3|nat=forest  |zone=outer |town=d137 'Ельогорье'/town
+d138    |Чаща Белого коня              |draft=True  |reg=sredina |star=2|nat=forest  |zone=outer |town=d138 'Тёрнск'/village
+d139    |Бор Дозора                    |draft=True  |reg=sredina |star=1|nat=forest  |zone=outer |town=d139 'Дубень'/village
+d140    |Брод Ведьмы                   |draft=True  |reg=marka   |star=2|nat=meadow  |zone=outer |town=d140 'Ясеногорье'/village
+d141    |Дол Ветров                    |draft=True  |reg=marka   |star=1|nat=meadow  |zone=outer |town=d141 'Ясенище'/village
+d142    |Поля Скитальцев               |draft=True  |reg=marka   |star=1|nat=meadow  |zone=outer |town=d142 'Берёзовье'/village
+d143    |Дол Пахарей                   |draft=True  |reg=marka   |star=1|nat=meadow  |zone=outer |town=d143 'Ключень'/village
+d144    |Пустошь Отшельника            |draft=True  |reg=marka   |star=2|nat=meadow  |zone=outer |town=d144 'Ярогорье'/village
+d145    |Нивы Волков                   |draft=True  |reg=marka   |star=3|nat=meadow  |zone=outer |town=d145 'Медововка'/town
+d146    |Пустошь Вепря                 |draft=True  |reg=marka   |star=1|nat=meadow  |zone=outer |town=d146 'Луговка'/village
+d147    |Нивы Легиона                  |draft=True  |reg=marka   |star=2|nat=meadow  |zone=outer |town=d147 'Зарск'/village
+d148    |Дол Странников                |draft=True  |reg=marka   |star=1|nat=meadow  |zone=outer |town=d148 'Ярище'/village
+d149    |Нивы Огней                    |draft=True  |reg=marka   |star=2|nat=meadow  |zone=outer |town=d149 'Маркград'/capital
+gate_n  |Северные врата                |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=gate  | spot=gate 'Врата'
+gate_e  |Восточные врата               |draft=True  |reg=more    |star=4|nat=coast   |zone=gate  | spot=gate 'Врата'
+gate_s  |Южные врата                   |draft=True  |reg=serdce  |star=4|nat=meadow  |zone=gate  | spot=gate 'Врата'
+gate_w  |Западные врата                |draft=True  |reg=hrebet  |star=4|nat=mount   |zone=gate  | spot=gate 'Врата'
+frost   |Застава Инея                  |draft=True  |reg=predel  |star=4|nat=blight  |zone=outer | spot=tower 'Башня'
+spire   |Шпиль Теней                   |draft=True  |reg=venec   |star=4|nat=blight  |zone=outer | spot=spire 'Шпиль'
+citadel |Цитадель Пепла                |draft=True  |reg=marka   |star=4|nat=blight  |zone=outer | spot=citadel 'Цитадель'
+skull   |Мёртвый Череп                 |draft=True  |reg=peski   |star=4|nat=blight  |zone=outer | spot=skull 'Череп'
+bastion |Бастион Тлена                 |draft=True  |reg=topi    |star=4|nat=blight  |zone=outer | spot=tower 'Башня'
+ROADS: 158
+LANDMARKS(12): bastion, burnt, citadel, frost, gate_e, gate_n, gate_s, gate_w, skull, spire, tower, tree

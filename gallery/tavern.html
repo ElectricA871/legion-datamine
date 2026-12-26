@@ -1,0 +1,70 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Таверна Рябинень (интерьер, NPC, marks)</title><style>
+body{background:#141414;color:#ddd;font:14px Verdana,sans-serif;margin:0;padding:14px}
+h1{font-size:20px}
+a{color:#8fc;text-decoration:none}a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.card{background:#1e1e1e;border:1px solid #3a3a3a;border-radius:8px;padding:8px;text-align:center;cursor:zoom-in}
+.card img{width:100%;height:160px;object-fit:contain;background:#000;border-radius:4px;image-rendering:pixelated}
+.card div{font-size:11px;word-break:break-all;color:#9a9;margin-top:6px}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.95);display:none;z-index:9;overflow:auto;cursor:zoom-out}
+#wrap{min-width:100%;min-height:100%;display:flex;align-items:center;justify-content:center}
+#ovi{max-width:none;image-rendering:pixelated}
+#ovf{position:fixed;top:6px;left:10px;color:#aaa;font-size:13px;background:rgba(0,0,0,.7);padding:4px 10px;border-radius:6px;z-index:10}
+#ovz{position:fixed;top:6px;right:10px;color:#fc6;font-size:13px;background:rgba(0,0,0,.7);padding:4px 10px;border-radius:6px;z-index:10}
+.bar{position:sticky;top:0;background:#141414;padding:10px 0;border-bottom:1px solid #333;z-index:5;margin-bottom:12px}
+button{background:#2c2c2c;color:#ddd;border:1px solid #555;border-radius:6px;padding:8px 18px;cursor:pointer;margin-right:8px;font-size:14px}
+.hint{color:#888;font-size:12px}
+.nav{columns:2;font-size:14px;line-height:1.9}
+</style></head><body>
+<div class="bar"><a href="index.html">← все категории</a> &nbsp; <b>Таверна Рябинень (интерьер, NPC, marks)</b> &nbsp; <span id="cnt"></span> &nbsp; <button id="more">ещё…</button> &nbsp; <span class="hint">клик по картинке — полноэкранный просмотр, колесо мыши — зум до 12x</span></div>
+<div id="grid" class="grid"></div>
+<div id="overlay"><div id="ovf"></div><div id="ovz"></div><div id="wrap"><img id="ovi"></div></div>
+<script>const DATA=["../assets/tavern/tavern/00/5c/005c54ec5d283e5d.webp", "../assets/tavern/tavern/00/a0/00a08479d449d96b.webp", "../assets/tavern/tavern/00/d1/00d1256a4c1ddf18.webp", "../assets/tavern/tavern/01/37/01378c26aee0e28b.webp", "../assets/tavern/tavern/02/97/0297804069d8ee85.webp", "../assets/tavern/tavern/03/36/033622550dd67243.webp", "../assets/tavern/tavern/04/70/0470d3fdd0741b96.webp", "../assets/tavern/tavern/05/67/05677d399e2cee3d.webp", "../assets/tavern/tavern/09/17/09172e1d430a8fdc.webp", "../assets/tavern/tavern/0a/86/0a86499f2e763345.webp", "../assets/tavern/tavern/0a/a5/0aa5fda5549c7f76.webp", "../assets/tavern/tavern/0d/90/0d905b997d6af9be.webp", "../assets/tavern/tavern/0d/b9/0db9e177e0724777.webp", "../assets/tavern/tavern/11/df/11df5277b975d0a3.webp", "../assets/tavern/tavern/13/3a/133a5ab0079b04e4.webp", "../assets/tavern/tavern/14/d4/14d449e5c1060258.webp", "../assets/tavern/tavern/15/f3/15f38ba39c3e783c.webp", "../assets/tavern/tavern/16/44/164437d13fd2a0f9.webp", "../assets/tavern/tavern/17/2b/172b39553c7394a2.webp", "../assets/tavern/tavern/17/58/1758dfb23c6162cb.webp", "../assets/tavern/tavern/18/62/18622573670a406e.webp", "../assets/tavern/tavern/19/b7/19b7e820a1c130de.webp", "../assets/tavern/tavern/1a/7e/1a7e2bb88c28c8f0.webp", "../assets/tavern/tavern/1a/a0/1aa06209ea5beefe.webp", "../assets/tavern/tavern/1c/69/1c696bd6139dd6a1.webp", "../assets/tavern/tavern/1c/9c/1c9c52e8d983df6c.webp", "../assets/tavern/tavern/1d/d3/1dd38389db32fbc3.webp", "../assets/tavern/tavern/20/9c/209c24e1bfbcd055.webp", "../assets/tavern/tavern/22/bc/22bc080ecbb9488d.webp", "../assets/tavern/tavern/23/bc/23bcd2deb2c85c27.webp", "../assets/tavern/tavern/23/fa/23faf9dbeb5e84a8.webp", "../assets/tavern/tavern/24/bf/24bf5081cc10ab16.webp", "../assets/tavern/tavern/26/96/2696a37b52dcc435.webp", "../assets/tavern/tavern/27/5f/275fc86785a6ecc0.webp", "../assets/tavern/tavern/27/b1/27b17a7dd5ea8c99.webp", "../assets/tavern/tavern/28/74/2874059453d4c08f.webp", "../assets/tavern/tavern/28/fe/28fec26fa9d1f859.webp", "../assets/tavern/tavern/2a/2b/2a2baf2564602195.webp", "../assets/tavern/tavern/2c/e6/2ce6ca6d6fefbd8e.webp", "../assets/tavern/tavern/2e/3c/2e3c4e09e649cfcb.webp", "../assets/tavern/tavern/33/2e/332e5897f386016b.webp", "../assets/tavern/tavern/35/26/3526788353276da7.webp", "../assets/tavern/tavern/37/d2/37d2b31ee5260cf5.webp", "../assets/tavern/tavern/39/32/3932e20f3facd3e9.webp", "../assets/tavern/tavern/39/85/3985db3e48ffdf58.webp", "../assets/tavern/tavern/3b/be/3bbe033d987a85d2.webp", "../assets/tavern/tavern/3c/58/3c5856c0a225de75.webp", "../assets/tavern/tavern/52/c8/52c862e9ce3a17a5.webp", "../assets/tavern/tavern/53/99/53993c9753902572.webp", "../assets/tavern/tavern/55/20/5520d83ee9eecae9.webp", "../assets/tavern/tavern/56/93/5693e87d22b0ad15.webp", "../assets/tavern/tavern/57/59/57596cbe606c4d55.webp", "../assets/tavern/tavern/59/fb/59fb45f5ed2f65e2.webp", "../assets/tavern/tavern/5c/91/5c913af4d38e7843.webp", "../assets/tavern/tavern/5f/e5/5fe50b39c0952375.webp", "../assets/tavern/tavern/60/e7/60e70755250b6cec.webp", "../assets/tavern/tavern/62/84/628441a0fa43d5b5.webp", "../assets/tavern/tavern/63/0d/630d5ea963635aa7.webp", "../assets/tavern/tavern/67/46/674632efbd00a2ec.webp", "../assets/tavern/tavern/69/2d/692db303798ac485.webp", "../assets/tavern/tavern/69/40/694002569a39a155.webp", "../assets/tavern/tavern/6c/12/6c125f247840221d.webp", "../assets/tavern/tavern/6c/31/6c3171e3c98f57c2.webp", "../assets/tavern/tavern/6d/29/6d29b157b49b9206.webp", "../assets/tavern/tavern/6e/75/6e75b7c3f05a3081.webp", "../assets/tavern/tavern/6e/7e/6e7e2c3621de4be1.webp", "../assets/tavern/tavern/70/53/70531f31acf000eb.webp", "../assets/tavern/tavern/71/b3/71b39296212d57f7.webp", "../assets/tavern/tavern/72/12/72126d64e3679305.webp", "../assets/tavern/tavern/79/79/79797ffc80d8dfd0.webp", "../assets/tavern/tavern/7a/70/7a70bf56f91a2707.webp", "../assets/tavern/tavern/7a/b3/7ab3df5312d7547c.webp", "../assets/tavern/tavern/7d/4b/7d4bcfc21e8c1c6e.webp", "../assets/tavern/tavern/81/03/81034a369683b642.webp", "../assets/tavern/tavern/82/32/8232f13acb2c4360.webp", "../assets/tavern/tavern/87/9a/879a79097982fd1e.webp", "../assets/tavern/tavern/8a/f9/8af91dfab8e75a25.webp", "../assets/tavern/tavern/92/ad/92ad33b13ef16c80.webp", "../assets/tavern/tavern/94/87/948726b138511bce.webp", "../assets/tavern/tavern/96/6a/966a365cc1b8c2b6.webp", "../assets/tavern/tavern/98/41/9841d169fc6502c6.webp", "../assets/tavern/tavern/98/c0/98c026a2ba5e97cc.webp", "../assets/tavern/tavern/9c/01/9c012f717cd3bf7b.webp", "../assets/tavern/tavern/a0/5d/a05d41a0cc148719.webp", "../assets/tavern/tavern/a4/83/a4838a78f8c75d21.webp", "../assets/tavern/tavern/a4/f4/a4f416914843f9d7.webp", "../assets/tavern/tavern/aa/0b/aa0bb29abb5f678a.webp", "../assets/tavern/tavern/aa/17/aa1776a8637bd4cc.webp", "../assets/tavern/tavern/aa/94/aa94e8fa831f8724.webp", "../assets/tavern/tavern/ad/93/ad9327b3dc55fc2b.webp", "../assets/tavern/tavern/ae/58/ae588af429d0e591.webp", "../assets/tavern/tavern/af/7b/af7bc9cbc4068954.webp", "../assets/tavern/tavern/af/ce/afce06388a1af7f4.webp", "../assets/tavern/tavern/b2/e6/b2e67c9fd22d36a9.webp", "../assets/tavern/tavern/b4/34/b434a0ffcfe18648.webp", "../assets/tavern/tavern/b6/28/b628db81f8299f0c.webp", "../assets/tavern/tavern/b7/ee/b7ee21473ead6077.webp", "../assets/tavern/tavern/b8/7a/b87a19c7da57a7ac.webp", "../assets/tavern/tavern/b9/3e/b93e9cbf7ac4857b.webp", "../assets/tavern/tavern/b9/d4/b9d4e3e4d995bf4f.webp", "../assets/tavern/tavern/ba/db/badb9a4c72783f67.webp", "../assets/tavern/tavern/bc/ba/bcbae372cff9378d.webp", "../assets/tavern/tavern/bc/d6/bcd62d10c05a726c.webp", "../assets/tavern/tavern/be/d7/bed7640ad389cf94.webp", "../assets/tavern/tavern/c2/46/c246fd9ace35ea9a.webp", "../assets/tavern/tavern/c5/58/c558713df4a410ee.webp", "../assets/tavern/tavern/c6/24/c6245acb266bd0cf.webp", "../assets/tavern/tavern/ca/88/ca883bf2b4512b85.webp", "../assets/tavern/tavern/cd/8a/cd8a20b0cc049e17.webp", "../assets/tavern/tavern/cd/d9/cdd9dd44873ac274.webp", "../assets/tavern/tavern/d2/8e/d28ed722ca9c6a8a.webp", "../assets/tavern/tavern/d8/fd/d8fd883e03e009ef.webp", "../assets/tavern/tavern/da/6d/da6df9ceaeb54cf3.webp", "../assets/tavern/tavern/da/fd/dafda6ce26f32b58.webp", "../assets/tavern/tavern/dc/2f/dc2f6764043ad7b0.webp", "../assets/tavern/tavern/df/15/df15d5eda0d0b774.webp", "../assets/tavern/tavern/df/5d/df5d144ba6e1e523.webp", "../assets/tavern/tavern/e0/1d/e01d12666f4444b2.webp", "../assets/tavern/tavern/e2/00/e200df83173087a8.webp", "../assets/tavern/tavern/e4/6f/e46f25976b2c8757.webp", "../assets/tavern/tavern/e4/78/e478ad8e340d15b8.webp", "../assets/tavern/tavern/e5/95/e59500ac167a0521.webp", "../assets/tavern/tavern/e6/7b/e67b5d981dea51a1.webp", "../assets/tavern/tavern/e6/e9/e6e91c707cdd6d44.webp", "../assets/tavern/tavern/e7/4f/e74f026bb7bf4fa0.webp", "../assets/tavern/tavern/ea/8a/ea8a0a90c3bdccbe.webp", "../assets/tavern/tavern/ea/b0/eab0590cf4da176f.webp", "../assets/tavern/tavern/ec/31/ec3156a45bc02d01.webp", "../assets/tavern/tavern/f1/c7/f1c7874f0b526b29.webp", "../assets/tavern/tavern/f3/12/f3126d6bde0da230.webp", "../assets/tavern/tavern/f5/7d/f57d5de85e8b04c7.webp", "../assets/tavern/tavern/f6/dd/f6dd603191e13584.webp", "../assets/tavern/tavern/f6/f6/f6f680c7e9900f18.webp", "../assets/tavern/tavern/fa/28/fa2848976cb1465a.webp", "../assets/tavern/tavern/fd/23/fd23af35f0fb1634.webp"];</script>
+<script>
+const FILES = DATA;
+const PAGE = 240;
+let shown = 0;
+let scale = 1;
+function name(p){return p.split('/').pop()}
+function render(){
+  const g = document.getElementById('grid');
+  const frag = document.createDocumentFragment();
+  const slice = FILES.slice(shown, shown+PAGE); shown += slice.length;
+  for(const p of slice){
+    const d = document.createElement('div'); d.className='card';
+    d.innerHTML = '<img loading="lazy" src="'+p+'"><div>'+name(p)+'</div>';
+    d.onclick = ()=>openImg(p);
+    frag.appendChild(d);
+  }
+  g.appendChild(frag);
+  document.getElementById('cnt').textContent = 'показано '+shown+' из '+FILES.length;
+  document.getElementById('more').style.display = shown<FILES.length?'inline-block':'none';
+}
+function openImg(p){
+  scale = 1;
+  const ov = document.getElementById('overlay');
+  const im = document.getElementById('ovi');
+  im.src = p;
+  im.style.width = Math.round(window.innerWidth * 0.9) + 'px';
+  document.getElementById('ovf').textContent = p.replace('../','');
+  document.getElementById('ovz').textContent = 'зум: колесо мыши';
+  ov.style.display = 'block';
+}
+document.getElementById('overlay').addEventListener('wheel', e=>{
+  e.preventDefault();
+  const im = document.getElementById('ovi');
+  const cur = parseFloat(im.style.width) || 90;
+  const vw = window.innerWidth;
+  let next = cur * (e.deltaY < 0 ? 1.25 : 0.8);
+  next = Math.max(20, Math.min(vw*12, next));
+  im.style.width = next + 'px';
+  document.getElementById('ovz').textContent = 'ширина: ' + Math.round(next) + 'px · колесо = зум';
+}, {passive:false});
+document.getElementById('overlay').addEventListener('click', e=>{
+  if(e.target.id!=='ovi') document.getElementById('overlay').style.display='none';
+});
+document.getElementById('more').onclick = render;
+render();
+</script>
+<script src="zoomer.js"></script>
+</body></html>
